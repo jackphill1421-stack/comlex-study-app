@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/palm` — ANATOMY/UE 09_Palm (with voiceover).pptx
-- **Next in queue:** `anatomy/posterior-forearm-dorsal-hand` (UE 10), then `anatomy/upper-limb-joints` (UE 11), then `anatomy/understanding-peripheral-neuropathy-in-the-ue` (UE 12)
-- **Upper Limb still pending:** UE 01 intro, UE 02 shoulder muscles, UE 03 pectoral region & breast, UE 04 shoulder joints, UE 10–12.
+- **Last completed lecture:** `anatomy/upper-limb-joints` — ANATOMY/UE 11_Joints (with voiceover).pptx
+- **Next in queue:** `anatomy/understanding-peripheral-neuropathy-in-the-ue` (UE 12), then `anatomy/upper-limb-intro` (UE 01), then `anatomy/muscles-of-the-shoulder` (UE 02)
+- **Upper Limb still pending:** UE 01 intro, UE 02 shoulder muscles, UE 03 pectoral region & breast, UE 04 shoulder joints, UE 12.
 - **Queue plan:** finish the Upper Limb group in order (UE 01–12), interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
 ## Session checklist
@@ -41,15 +41,16 @@ Read this first at the start of every session.
 - 2026-12-08 — Lectures 1–2: Brachial Plexus, Somatic Dysfunction.
 - 2026-12-08 — Batch 2: Axilla, Arm & Cubital Fossa. User confirmed Netlify `dev` branch previews are on (previews are private; sign in to Netlify on the phone to view).
 - 2026-12-08 — Batch 3: Anterior Forearm, Palm.
+- 2026-12-08 — Batch 4: Posterior Forearm & Dorsal Hand, Upper Limb Joints.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 6 · Pending: 206
+**Total lectures: 212** · Completed: 8 · Pending: 204
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 5 |
+| anatomy | 52 | 7 |
 | fmm1 | 35 | 0 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
@@ -176,9 +177,9 @@ Read this first at the start of every session.
   <sub>UE 08_AnteriorForearm (with voiceover).pptx</sub>
 - [x] `anatomy/palm` — Palm  
   <sub>UE 09_Palm (with voiceover).pptx</sub>
-- [ ] `anatomy/posterior-forearm-dorsal-hand` — Posterior Forearm Dorsal Hand  
+- [x] `anatomy/posterior-forearm-dorsal-hand` — Posterior Forearm Dorsal Hand  
   <sub>UE 10_PosteriorForearmDorsalHand (with voiceover) (1).pptx</sub>
-- [ ] `anatomy/upper-limb-joints` — Upper Limb Joints (Elbow, Wrist, Hand)  
+- [x] `anatomy/upper-limb-joints` — Upper Limb Joints (Elbow, Wrist, Hand)  
   <sub>UE 11_Joints (with voiceover).pptx</sub>
 - [ ] `anatomy/understanding-peripheral-neuropathy-in-the-ue` — Understanding Peripheral Neuropathy in the UE  
   <sub>UE 12_Understanding Peripheral Neuropathy in the UE (with voiceover) (1).pptx</sub>
