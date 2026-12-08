@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `opp/palpation-of-landmarks` — OPP/Palpation of Landmarks F26.pptx (batch 7 also did Philosophy and Physiology of OMT)
-- **Next in queue:** OPP — `OPP/Postural Exam F26 - EW .pptx`, `OPP/F26 Intro to Spinal Biomechanics - Thoracic and Lumbar Regions EBW.pptx`, `OPP/OPP, OMT or OMM.pdf`
-- **Then:** OPP technique series (MFR, soft tissue, MET, articulatory, lymphatics, Spencer) or whichever course the user picks.
+- **Last completed lecture:** `opp/spinal-biomechanics-thoracic-lumbar` — OPP/F26 Intro to Spinal Biomechanics (batch 8 also did Postural Exam and the OPP/OMT/OMM glossary)
+- **Next in queue:** OPP techniques — `OPP/F26 Principles of Myofascial Release (MFR).pptx`, `OPP/F26 Soft Tissue- Thoracic and Lumbar .pptx`, `OPP/F26 MFR- Thoracic and Lumbar  (3).pptx`
+- **Then:** rest of OPP (MET series, articulatory, lymphatics, ribs, Spencer, AGR sequencing, 22 Things) or whichever course the user picks.
 - **Merging:** the user asked NOT to merge to `main` until much more content is done (saving Netlify credits). Keep pushing to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -46,11 +46,12 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 5: Peripheral Neuropathy in the UE, Upper Limb Intro.
 - 2026-12-08 — Batch 6: Muscles of the Shoulder, Pectoral Region & Breast, Joints of the Shoulder Region (finishes Upper Limb). Lecture discrepancies flagged: greater tubercle hits the "supraglenoid tubercle" at 90° (texts: acromion/arch); scapular rotation "around the coracoacromial ligament" (texts: AC joint/coracoclavicular ligament).
 - 2026-12-08 — Batch 7: OPP Philosophy of Osteopathic Medicine, Physiology of OMT, Palpation of Landmarks. Flags: lecture pairs spindle→MET and GTO→counterstrain (board sources: MET↔GTO/reciprocal inhibition, counterstrain↔spindle); TART "at least one" vs two; umbilicus/iliac crest levels.
+- 2026-12-08 — Batch 8: OPP Postural Exam (+scoliosis), Spinal Biomechanics T/L (Fryette, nomenclature, rule of 3s), OPP/OMT/OMM terminology glossary (PDF, no slides).
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 16 · Pending: 196
+**Total lectures: 212** · Completed: 19 · Pending: 193
 
 | Course | Lectures | Done |
 |---|---|---|
@@ -59,7 +60,7 @@ Read this first at the start of every session.
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
-| opp | 23 | 4 |
+| opp | 23 | 7 |
 | pop-health | 11 | 0 |
 
 
@@ -496,7 +497,7 @@ Read this first at the start of every session.
 
 - [ ] `opp/22-things` — 22 Things to Know Now and Forever  
   <sub>22 Things to Know Now and Forever OPP.pdf</sub>
-- [ ] `opp/spinal-biomechanics-thoracic-lumbar` — Intro to Spinal Biomechanics - Thoracic & Lumbar  
+- [x] `opp/spinal-biomechanics-thoracic-lumbar` — Intro to Spinal Biomechanics - Thoracic & Lumbar  
   <sub>F26 Intro to Spinal Biomechanics - Thoracic and Lumbar Regions EBW.pptx</sub>
 - [x] `opp/philosophy-of-osteopathic-medicine` — Philosophy of Osteopathic Medicine  
   <sub>F26 Philosophy of Osteopathic Medicine - TW.pptx</sub>
@@ -504,11 +505,11 @@ Read this first at the start of every session.
   <sub>F26 Sequencing a Treatment Using AGR - EW.pptx</sub>
 - [x] `opp/physiology-of-omt` — Physiology of OMT  
   <sub>KMP26 - Physiology of OMT.pptx</sub>
-- [ ] `opp/opp-omt-or-omm` — OPP, OMT or OMM  
+- [x] `opp/opp-omt-or-omm` — OPP, OMT or OMM  
   <sub>OPP, OMT or OMM.pdf</sub>
 - [x] `opp/palpation-of-landmarks` — Palpation of Landmarks  
   <sub>Palpation of Landmarks F26.pptx</sub>
-- [ ] `opp/postural-exam` — Postural Exam  
+- [x] `opp/postural-exam` — Postural Exam  
   <sub>Postural Exam F26 - EW .pptx</sub>
 - [x] `opp/somatic-dysfunction` — Somatic Dysfunction  
   <sub>Somatic Dysfunction F26.pptx</sub>
