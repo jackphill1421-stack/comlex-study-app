@@ -7,7 +7,7 @@ Read this first at the start of every session.
 - **Last completed lecture:** `opp/spinal-biomechanics-thoracic-lumbar` — OPP/F26 Intro to Spinal Biomechanics (batch 8 also did Postural Exam and the OPP/OMT/OMM glossary)
 - **Next in queue:** OPP techniques — `OPP/F26 Principles of Myofascial Release (MFR).pptx`, `OPP/F26 Soft Tissue- Thoracic and Lumbar .pptx`, `OPP/F26 MFR- Thoracic and Lumbar  (3).pptx`
 - **Then:** rest of OPP (MET series, articulatory, lymphatics, ribs, Spencer, AGR sequencing, 22 Things) or whichever course the user picks.
-- **Merging:** the user asked NOT to merge to `main` until much more content is done (saving Netlify credits). Keep pushing to `dev` only.
+- **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial build only. When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
 ## Session checklist
