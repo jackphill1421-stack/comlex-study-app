@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `opp/mfr-thoracic-and-lumbar` — OPP/F26 MFR- Thoracic and Lumbar (batch 9 also did Principles of MFR and Soft Tissue T/L). 22 blocks done.
-- **Next in queue:** finish the OPP MFR/soft-tissue group — `OPP/F26 MFR- Lumbosacral .pptx`, `OPP/Cervical MFR and ST F26.pptx`, `OPP/UE MFR and ST.pptx`
-- **Then:** OPP muscle energy group (History & Principles of MET + Thoracic, MET Lumbar, Cervical MET, Rib Dx & MET, MET UE + Spencer, MET LE), articulatory, lymphatics, AGR sequencing, 22 Things.
+- **Last completed lecture:** `opp/ue-mfr-and-st` — OPP/UE MFR and ST.pptx (batch 10 also did MFR Lumbosacral and Cervical MFR & ST). 25 blocks done; MFR/soft-tissue group complete.
+- **Next in queue:** OPP muscle energy group — `OPP/F26 History and Principles of Muscle Energy and Thoracic MET - EW.pptx`, `OPP/KMP - MET Lumbar-1 (1).pptx`, `OPP/S26 Cervical MET Canvas (1).pptx`
+- **Then:** Rib Dx & MET, MET UE + Spencer, MET LE; articulatory, lymphatics, AGR sequencing, 22 Things. Next merge at ~50 blocks.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -48,11 +48,12 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 7: OPP Philosophy of Osteopathic Medicine, Physiology of OMT, Palpation of Landmarks. Flags: lecture pairs spindle→MET and GTO→counterstrain (board sources: MET↔GTO/reciprocal inhibition, counterstrain↔spindle); TART "at least one" vs two; umbilicus/iliac crest levels.
 - 2026-12-08 — Batch 8: OPP Postural Exam (+scoliosis), Spinal Biomechanics T/L (Fryette, nomenclature, rule of 3s), OPP/OMT/OMM terminology glossary (PDF, no slides).
 - 2026-12-08 — Batch 9: OPP Principles of MFR, Soft Tissue T/L, MFR T/L (incl. thoracic inlet + Sibson's fascia). Flags: lecture calls Sibson's fascia "deep cervical fascia" (texts: suprapleural thickening of endothoracic fascia); lecture chart draws BLT/LAS across direct/indirect (many sources: indirect).
+- 2026-12-08 — Batch 10: OPP MFR Lumbosacral (+ SI decompression, respiratory sacral motion), Cervical MFR & ST (barriers, position of danger, VA test, 5 ST techniques), UE MFR & ST (scapular/shoulder MFR, forearm/IOM, carpal tunnel, epicondylitis, levator). Flag: lecture lumps Guyon's canal into cubital tunnel.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 22 · Pending: 190
+**Total lectures: 212** · Completed: 25 · Pending: 187
 
 | Course | Lectures | Done |
 |---|---|---|
@@ -61,7 +62,7 @@ Read this first at the start of every session.
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
-| opp | 23 | 10 |
+| opp | 23 | 13 |
 | pop-health | 11 | 0 |
 
 
@@ -517,9 +518,9 @@ Read this first at the start of every session.
 
 ### opp / mfr-soft-tissue
 
-- [ ] `opp/cervical-mfr-and-st` — Cervical MFR and ST  
+- [x] `opp/cervical-mfr-and-st` — Cervical MFR and ST  
   <sub>Cervical MFR and ST F26.pptx</sub>
-- [ ] `opp/mfr-lumbosacral` — MFR- Lumbosacral  
+- [x] `opp/mfr-lumbosacral` — MFR- Lumbosacral  
   <sub>F26 MFR- Lumbosacral .pptx</sub>
 - [x] `opp/mfr-thoracic-and-lumbar` — MFR- Thoracic and Lumbar  
   <sub>F26 MFR- Thoracic and Lumbar  (3).pptx</sub>
@@ -527,7 +528,7 @@ Read this first at the start of every session.
   <sub>F26 Principles of Myofascial Release (MFR).pptx</sub>
 - [x] `opp/soft-tissue-thoracic-and-lumbar` — Soft Tissue- Thoracic and Lumbar  
   <sub>F26 Soft Tissue- Thoracic and Lumbar .pptx</sub>
-- [ ] `opp/ue-mfr-and-st` — UE MFR and ST  
+- [x] `opp/ue-mfr-and-st` — UE MFR and ST  
   <sub>UE MFR and ST.pptx</sub>
 
 ### opp / muscle-energy
