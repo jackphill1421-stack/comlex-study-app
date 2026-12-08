@@ -4,8 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `opp/somatic-dysfunction` — OPP/Somatic Dysfunction F26.pptx
-- **Next in queue:** `anatomy/axilla` (UE 05), then `anatomy/arm-cubital-fossa` (UE 07), then `opp/history-and-principles-of-muscle-energy-and-thoracic-met`
+- **Last completed lecture:** `anatomy/arm-cubital-fossa` — ANATOMY/UE 07_ArmCubitalFossa (with voiceover).pptx
+- **Next in queue:** `anatomy/anterior-forearm` (UE 08), then `anatomy/palm` (UE 09), then `opp/history-and-principles-of-muscle-energy-and-thoracic-met`
+- **Upper Limb still pending:** UE 01 intro, UE 02 shoulder muscles, UE 03 pectoral region & breast, UE 04 shoulder joints, UE 08–12.
 - **Queue plan:** finish the Upper Limb group in order (UE 01–12), interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
 ## Session checklist
@@ -38,15 +39,16 @@ Read this first at the start of every session.
 
 - 2026-12-08 — Initial build: Vite + React + Tailwind PWA (offline via vite-plugin-pwa), Library (by course / by system, pending lectures shown greyed), block study guide with accordions, slide images with zoom, inline SVG diagrams, Quiz Hub (block foundation/clinical quizzes, practice exam builder with course/system/lecture filters and pool filters, tutor/timed modes, strike-through, sentence highlighting, flags, review grid), SM-2-style spaced repetition with Due-today queue, Analytics (streak, accuracy, 7-day review forecast, mastery by course/system, missed queue, reported issues, export/import backup), dark mode, Netlify config.
 - 2026-12-08 — Lectures 1–2: Brachial Plexus, Somatic Dysfunction.
+- 2026-12-08 — Batch 2: Axilla, Arm & Cubital Fossa. User confirmed Netlify `dev` branch previews are on (previews are private; sign in to Netlify on the phone to view).
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 2 · Pending: 210
+**Total lectures: 212** · Completed: 4 · Pending: 208
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 1 |
+| anatomy | 52 | 3 |
 | fmm1 | 35 | 0 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
@@ -163,11 +165,11 @@ Read this first at the start of every session.
   <sub>UE 03_Pectoral Region & Breast (with voiceover).pptx</sub>
 - [ ] `anatomy/joints-of-the-shoulder-region` — Joints of the shoulder region  
   <sub>UE 04_Joints of the shoulder region (with voiceover).pptx</sub>
-- [ ] `anatomy/axilla` — Axilla  
+- [x] `anatomy/axilla` — Axilla  
   <sub>UE 05_Axilla (with voiceover).pptx</sub>
 - [x] `anatomy/brachial-plexus` — Brachial Plexus  
   <sub>UE 06_Brachial Plexus (with voiceover).pptx</sub>
-- [ ] `anatomy/arm-cubital-fossa` — Arm Cubital Fossa  
+- [x] `anatomy/arm-cubital-fossa` — Arm Cubital Fossa  
   <sub>UE 07_ArmCubitalFossa (with voiceover).pptx</sub>
 - [ ] `anatomy/anterior-forearm` — Anterior Forearm  
   <sub>UE 08_AnteriorForearm (with voiceover).pptx</sub>

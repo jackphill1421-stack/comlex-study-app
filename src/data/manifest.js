@@ -64,6 +64,30 @@ export const SYSTEMS = [
 
 export const BLOCKS = [
   {
+    id: 'anatomy/axilla',
+    course: 'anatomy',
+    group: 'upper-limb',
+    title: 'Axilla',
+    lecturer: 'Kamal Abouzaid, MD, PhD',
+    source: 'ANATOMY/UE 05_Axilla (with voiceover).pptx',
+    systems: ['Musculoskeletal', 'Cardiovascular', 'Blood & Lymphatic'],
+    discipline: 'Gross Anatomy',
+    added: '2026-12-08',
+    load: () => import('./blocks/anatomy/axilla.js'),
+  },
+  {
+    id: 'anatomy/arm-cubital-fossa',
+    course: 'anatomy',
+    group: 'upper-limb',
+    title: 'Arm & Cubital Fossa',
+    lecturer: 'Kamal Abouzaid, MD, PhD',
+    source: 'ANATOMY/UE 07_ArmCubitalFossa (with voiceover).pptx',
+    systems: ['Musculoskeletal', 'Nervous'],
+    discipline: 'Gross Anatomy',
+    added: '2026-12-08',
+    load: () => import('./blocks/anatomy/arm-cubital-fossa.js'),
+  },
+  {
     id: 'anatomy/brachial-plexus',
     course: 'anatomy',
     group: 'upper-limb',
