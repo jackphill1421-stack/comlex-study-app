@@ -1,0 +1,214 @@
+# Every source lecture. Loose files: "FOLDER/file". Inside a Canvas zip: "FOLDER/Zip.zip::file".
+# Real filenames on disk have " (1)" / "_export (1)" in the zip names: FMM1/Biochemistry_export (1).zip etc.
+ANATOMY/01 Thoracic Wall_ PPT (with voiceover) (1).pptx
+ANATOMY/01_LowerLimbOrganization (with voiceover) (1).pptx
+ANATOMY/01&02 Neck-Fascial Organization & Posterior riangle (with voiceover).pptx
+ANATOMY/01EMB_Inroduction to Human Development..pptx
+ANATOMY/02_Anterior Compartment of The Thigh (with voiceover).pptx
+ANATOMY/02EMB_Week  1..pptx
+ANATOMY/03 Neck-Anterior Triangle (with voiceover).pptx
+ANATOMY/03_Medial Compartment of The Thigh (with voiceover).pptx
+ANATOMY/03EMB_Weeks 2-3..pptx
+ANATOMY/04 Neck-Great Vs & Prevertebral Ms (with voiceover).pptx
+ANATOMY/04_Gluteal Region (with voiceover).pptx
+ANATOMY/04EMB_Weeks 3-8..pptx
+ANATOMY/05_PosteriorThighPoplitealFossa (with voiceover).pptx
+ANATOMY/05EMB_3rd Month to Birth_fetus and placenta..pptx
+ANATOMY/06_PosteriorLeg (with voiceover).pptx
+ANATOMY/06EMB_Birth Defects and Prenatal Diagnosis..pptx
+ANATOMY/07_SoleOfFoot (with voiceover).pptx
+ANATOMY/08_Anterior&LateralLegAndDorsumFoot (with voiceover).pptx
+ANATOMY/09_Hip Joint (with voiceover).pptx
+ANATOMY/10_KneeJoint (with voiceover).pptx
+ANATOMY/11_Ankle&FootJoints (with voiceover).pptx
+ANATOMY/Abdominal wall, Inguinal canal and spermatic cord with (voice over).pptx
+ANATOMY/ANATOMY OF BONY PELVIS, JOINTS, AND SUPPORTING LIGAMENTS (WITH VOICEOVER).pptx
+ANATOMY/Back Region Correlations with voice over.pptx
+ANATOMY/CAI 2021 Abdomen introduction (with voiceover).pptx
+ANATOMY/Development of face, palate & nasal cavities_PPT.pptx
+ANATOMY/Development of the cranium.pptx
+ANATOMY/Developmet of the Musculosketeal System and the Limbs.pptx
+ANATOMY/Fall 2021 Introduction to medical imaging (with voiceover) (2).pptx
+ANATOMY/Fall 2021 Suboccipital region (with voiceover).pptx
+ANATOMY/Fall 2021 Vertebral Column (with voiceover).pptx
+ANATOMY/OMS MSK An Overview on the Anatomy of the Skull, Cervical Vertebrae and Cranial nerves (With Voiceover).pptx
+ANATOMY/OMS1 General Introduction to Anatomy.pptx
+ANATOMY/OMS1 Overview of system-based Anatomy.pptx
+ANATOMY/Perineum part 1 (with voiceover).pptx
+ANATOMY/Perineum part 2 OMS (with voiceover).pptx
+ANATOMY/Pharyngeal Arches, Development of the Tongue and Thyroid.pptx
+ANATOMY/Posterior Abdominal wall and Diaphragm (with voiceover).pptx
+ANATOMY/Scalp, Face and parotid (with voice over).pptx
+ANATOMY/Temporal, Infratemporal and Pterygopalatine fossae (with voiceover).pptx
+ANATOMY/UE 01_IntroConceptualOverveiw (with voiceover).pptx
+ANATOMY/UE 02_Muscles of The Shoulder (with voiceover).pptx
+ANATOMY/UE 03_Pectoral Region & Breast (with voiceover).pptx
+ANATOMY/UE 04_Joints of the shoulder region (with voiceover).pptx
+ANATOMY/UE 05_Axilla (with voiceover).pptx
+ANATOMY/UE 06_Brachial Plexus (with voiceover).pptx
+ANATOMY/UE 07_ArmCubitalFossa (with voiceover).pptx
+ANATOMY/UE 08_AnteriorForearm (with voiceover).pptx
+ANATOMY/UE 09_Palm (with voiceover).pptx
+ANATOMY/UE 10_PosteriorForearmDorsalHand (with voiceover) (1).pptx
+ANATOMY/UE 11_Joints (with voiceover).pptx
+ANATOMY/UE 12_Understanding Peripheral Neuropathy in the UE (with voiceover) (1).pptx
+FMM3/Hemoglobin Disorder (Genetics) (1).pptx
+OPP/22 Things to Know Now and Forever OPP.pdf
+OPP/Cervical MFR and ST F26.pptx
+OPP/F26 - MET Lower Extremity - TW.pptx
+OPP/F26 Articulatory - Cervical, Thoracic and Lumbar -Updated-1-1-1 (1).pptx
+OPP/F26 History and Principles of Muscle Energy and Thoracic MET - EW.pptx
+OPP/F26 Intro to Spinal Biomechanics - Thoracic and Lumbar Regions EBW.pptx
+OPP/F26 MFR- Lumbosacral .pptx
+OPP/F26 MFR- Thoracic and Lumbar  (3).pptx
+OPP/F26 Philosophy of Osteopathic Medicine - TW.pptx
+OPP/F26 Principles of Myofascial Release (MFR).pptx
+OPP/F26 Sequencing a Treatment Using AGR - EW.pptx
+OPP/F26 Soft Tissue- Thoracic and Lumbar .pptx
+OPP/KMP - Lymphatics (1).pptx
+OPP/KMP - MET Lumbar-1 (1).pptx
+OPP/KMP - Rib Diagnosis and Muscle Energy Technique (1).pptx
+OPP/KMP26 - Physiology of OMT.pptx
+OPP/Muscle Energy Upper Extremity and Spencer Technique-1 (1).pptx
+OPP/OPP, OMT or OMM.pdf
+OPP/Palpation of Landmarks F26.pptx
+OPP/Postural Exam F26 - EW .pptx
+OPP/S26 Cervical MET Canvas (1).pptx
+OPP/Somatic Dysfunction F26.pptx
+OPP/UE MFR and ST.pptx
+POP HEALTH/Hall Health Care Providers - Reference.pptx
+POP HEALTH/Hall SOC Reference.pptx
+POP HEALTH/Lesson 2, Part 1_Foundations of Population Health and Osteopathic Perspective_Reference Version.pptx
+POP HEALTH/Module 13 - Digital Health, Data, and Population Analytics - slide deck.pptx
+POP HEALTH/Module 3 - Behavior Change - slide deck.pptx
+POP HEALTH/Module 5 - Special Populations - slide deck.pptx
+POP HEALTH/Module 6 - Environmental Health - slide deck.pptx
+POP HEALTH/Module 9 - Health Care Payors - slide deck.pptx
+POP HEALTH/Osteopathic Medicine from a Population Health Perspective.pptx
+POP HEALTH/PPT Policy, Advocacy, and Population Health Leadership.pptx
+POP HEALTH/Week 3, Module 4, Injury and Violence Prevention, Dr Hall.pptx
+FMM1/Biochemistry.zip::Clinical Correlations Glucose Metabolism Disorders & Glycogen Storage Diseases (Wednesday, 8-12 11AM).pptx
+FMM1/Biochemistry.zip::Enzyme- Kinetics and Regulation (Wednesday, 8-5 10AM).pptx
+FMM1/Biochemistry.zip::Fatty Acid Oxidation - disorders (Wednesday 8-19 11AM).pptx
+FMM1/Biochemistry.zip::Fatty Acid Oxidation - preparatory lecture DSR (Thursday, 8-13 9AM).pptx
+FMM1/Biochemistry.zip::Fibrous Proteins-DSR (Thursday, 8-13 8am).pptx
+FMM1/Biochemistry.zip::Glucose Metabolism 1-Hexose Metabolism DSR (Thursday, 8-6 9AM).pptx
+FMM1/Biochemistry.zip::Glucose Metabolism 2-PPP and Gluconeogenesis DSR (Monday, 8-10 9AM).pptx
+FMM1/Biochemistry.zip::Glycogen Metabolism DSR (Wednesday, 8-12 9AM).pptx
+FMM1/Biochemistry.zip::LSD typical clinical presentations (supplemental).pptx
+FMM1/Biochemistry.zip::Lysosomal Storage Diseases (Wednesday 8-19 9am).pptx
+FMM1/Biochemistry.zip::Membrane Transport Disorders- DSR (Wednesday 8-19 8am).pptx
+FMM1/Biochemistry.zip::Metabolic Case Workshop with pedigrees.pptx
+FMM1/Biochemistry.zip::Regulation of Glucose Metabolism-Introduction to the Feed-Fast Cycle LG (Wednesday, 8-12 10AM).pptx
+FMM1/Biochemistry.zip::TCA and Ox Phos- (Monday, 8-17 9am).pptx
+FMM1/Genetics.zip::Autosomal Inheritance - Roark.pptx
+FMM1/Genetics.zip::Developmental Genetics - Roark.pptx
+FMM1/Genetics.zip::Gene Regulation and Epigenetics  -  Roark.pptx
+FMM1/Genetics.zip::Genetics Drill Session.pdf
+FMM1/Genetics.zip::Linkage and Gene Mapping -  EAR-1.pptx
+FMM1/Genetics.zip::Pedigree Practice Problems.pptx
+FMM1/Genetics.zip::Population Genetics - Roark.pptx
+FMM1/Genetics.zip::Sex-Linkage and Non-traditional Inheritance.pptx
+FMM1/Histology.zip::Cartilage_and_Bone_Histology_Fall_2026_August_19_2pm.pdf
+FMM1/Histology.zip::Connective_Tissue_Histology_Fall_2026_August_13_11am.pptx
+FMM1/Histology.zip::Epithelium_Histology_I_Fall_2026_August_06_11am.pptx
+FMM1/Histology.zip::Epithelium_Histology_II_Fall_2026_August_13_10am.pptx
+FMM1/Histology.zip::Introduction_to_Histology_Fall_2026_August_06_10am.pptx
+FMM1/Histology.zip::Muscle_Histology_Fall_2026_August_19_3pm.pdf
+FMM1/Physiology.zip::PHY#1 - Intro to regulatory systems, fluid compartments Fall 2026.pptx
+FMM1/Physiology.zip::PHY#2 - Transmembrane signaling, cell membrane transport Fall 2026.pptx
+FMM1/Physiology.zip::PHY#3 - Resting membrane potential, excitable membranes Fall 2026 DSR.pptx
+FMM1/Physiology.zip::PHY#5 -  Autonomic Nervous System.pptx
+FMM1/Physiology.zip::PHY#6 - Skeletal muscle Fall 2026.pptx
+FMM1/Physiology.zip::PHY#7 - Smooth muscle DSR OMS Fall 2026.pptx
+FMM1/Physiology.zip::Visceral (autonomic) nervous system overview (Wednesday 8-19 1pm).pptx
+FMM2/Biochemistry.zip::Coagulation and Fibrinolysis1 FA26 CANVAS.pptx
+FMM2/Biochemistry.zip::Coagulation and Fibrinolysis2 FA26 CANVAS.pptx
+FMM2/Biochemistry.zip::Coagulation case book with clinical pearls.pdf
+FMM2/Biochemistry.zip::Diet & Cardiovascular Risk DSR (Wednesday, 9-2 8AM).pptx
+FMM2/Biochemistry.zip::Lipoprotein Metabolism Disorders I (Monday, 8-31 8AM).pptx
+FMM2/Biochemistry.zip::Lipoprotein Metabolism Disorders II (Monday, 8-31 9AM).pptx
+FMM2/Biochemistry.zip::Oxidative Stress- (Wednesday 8-26 8am).pptx
+FMM2/Genetics.zip::Cytogenetics.pptx
+FMM2/Genetics.zip::Multifactorial Inheritance - Roark.pptx
+FMM2/Histology.zip::Skin_Histology_Fall_2026_September_24_10am (1).pdf
+FMM2/Histology.zip::Nervous_Tissue_Histology_Fall_2026_August_27_10am (1).pdf
+FMM2/Histology.zip::Lymphoid_Immune_Histology_Fall_2026_September_24_9am.pdf
+FMM2/Histology.zip::Cardiovascular_Histology_(Thursday 9-10 11am)
+FMM2/Histology.zip::Blood_Histology_Fall_2026_August_27_11am.pdf
+FMM2/Histology.zip::Blood_Formation_Histology_(Thursday 9-10 10am)
+FMM2/Physiology.zip::Cardiac and Vascular Curves.pptx
+FMM2/Physiology.zip::Cardiac cycle.pptx
+FMM2/Physiology.zip::Cardiac force Frank-Starling and contractility.pptx
+FMM2/Physiology.zip::CV Curve Lab SG.pptx
+FMM2/Physiology.zip::ECG axis explanation.pptx
+FMM2/Physiology.zip::Factors that affect cardiac contractility.pptx
+FMM2/Physiology.zip::Microcirculation & Lymphatics 2026.pptx
+FMM2/Physiology.zip::PHY#8 - Overview  of the Cardiovascular System.pptx
+FMM2/Physiology.zip::PHY#9 - Hemodynamics 2026.pptx
+FMM2/Physiology.zip::PHY#10- The arterial system 2026.pptx
+FMM2/Physiology.zip::PHY#13 - Cardiac muscle Fall 2026 DSR.pptx
+FMM2/Physiology.zip::PHY#14 - Regulation of the Peripheral Circulation - Intrinsic control 2026.pptx
+FMM2/Physiology.zip::PHY#15 - Regulation of the Peripheral Circulation - extrinsic control 2026.pptx
+FMM2/Physiology.zip::PHY#16 - Cardiac action potentials Fall 2026.pptx
+FMM2/Physiology.zip::PHY#20 - ECG approach to analysis.pptx
+FMM2/Physiology.zip::PHY^N19 - Introduction to ECG Fall 2026 revised.pptx
+FMM2/Physiology.zip::Pressure volume loops.pptx
+FMM2/Physiology.zip::Renin Angiotensin System.pptx
+FMM2/Physiology.zip::Special circulations.pptx
+FMM2/Physiology.zip::Venous System 2026.pptx
+FMM3/Biochemistry.zip::ABG_Analysis.pdf
+FMM3/Biochemistry.zip::Acidoses and alkaloses LG (10-22 11am).pptx
+FMM3/Biochemistry.zip::Amino Acid Metabolism DSR (10-6 8am).pptx
+FMM3/Biochemistry.zip::Erythrocyte metabolism LG (Monday, 10-5 10AM).pptx
+FMM3/Biochemistry.zip::Hb and O Transport DSR (Monday, 9-28 8AM.pptx
+FMM3/Biochemistry.zip::Heme metabolism F26 CANVAS.pptx
+FMM3/Biochemistry.zip::Hemoglobinapathies LG (Monday, 9-28 9AM).pptx
+FMM3/Biochemistry.zip::Iron and copper metabolism F26 CANVAS.pptx
+FMM3/Biochemistry.zip::Nitrogen metabolism disorders CANVAS.pptx
+FMM3/Biochemistry.zip::Nitrogen metabolism DSR (Wednesday 9-30 10am).pptx
+FMM3/Biochemistry.zip::Nucleotide Metabolism - FA26.pptx
+FMM3/Biochemistry.zip::Single Carbon Metabolism LG (10-12 9am).pptx
+FMM3/Histology.zip::Urinary_Histology_Fall_2026_October_15_11am.pdf
+FMM3/Histology.zip::Respiratory_Histology_Fall_2026_October_01_8am.pdf
+FMM3/Histology.zip::Oral_GI_Histology_Fall_2026_October_01_9am.pdf
+FMM3/Histology.zip::Liver_Pancreas_Histology_Fall_2026_October_15_10am.pdf
+FMM3/Physiology.zip::L#31 Urinary tract overviewFunctional anatomy of the kidneys .pptx
+FMM3/Physiology.zip::L#32 Assessment of renal function - clearance and GFR .pptx
+FMM3/Physiology.zip::L#33 Renal blood flow.pptx
+FMM3/Physiology.zip::L#34 - Tubular functions I.pptx
+FMM3/Physiology.zip::L#34 (2) - Tubular functions 2 (1).pptx
+FMM3/Physiology.zip::L#35 -Control of extracellular volume.pptx
+FMM3/Physiology.zip::L#36- Control of extracellular osmolarity.pptx
+FMM3/Physiology.zip::L#37 - Potassium and magnesium homeostasis.pptx
+FMM3/Physiology.zip::L#38 - Calcium and phosphate homeostasis.pptx
+FMM3/Physiology.zip::PHY L#29 - Ventilation (V) -perfusion (Q) relationships Fall 2026.pptx
+FMM3/Physiology.zip::PHY L#30 - Diffusion, gas transport and control of breathing Fall 2026.pptx
+FMM3/Physiology.zip::PHY#26 - Lung volumes and alveolar ventilation Fall 2026.pptx
+FMM3/Physiology.zip::PHY#27 - Mechanics I and II - respiratory pressures and elastic properties Fall 2026.pptx
+FMM3/Physiology.zip::PHY#28 - Mechanics III - Airway resistance and work of breathing Fall 2026.pptx
+FMM3/Physiology.zip::PHY#39 - Renal regulation of acid-base balance Fall 2026.pptx
+FMM4/Biochemistry.zip::Alcohol metabolism (Wednesday 11-4 11am).pptx
+FMM4/Biochemistry.zip::DSR_Micronutrients_1_(Monday 11-2 8am).pptx
+FMM4/Biochemistry.zip::DSR_Micronutrients_2_(Monday 11-2 9am).pptx
+FMM4/Biochemistry.zip::DSR_Micronutrients_3_(Wednesday 11-4 8am).pptx
+FMM4/Biochemistry.zip::DSR- Biosynthesis of fats, membrane lipids, eicosanoids (Monday 11-9 8am).pptx
+FMM4/Biochemistry.zip::DSR-Mississippi newborn screen (Wednesday 11-11 8am).pptx
+FMM4/Biochemistry.zip::Micronutrients_4_(Wednesday 11-4 9am).pptx
+FMM4/Histology.zip::Endocrine_Histology_Fall_2026_October_29_10am.pdf
+FMM4/Histology.zip::Female_Pregnancy_Histology_Fall_2026_November_12_10am_11am.pdf
+FMM4/Histology.zip::Male_Histology_Fall_2026_October_29_11am.pptx
+FMM4/Physiology.zip::Endocrine overview.pptx
+FMM4/Physiology.zip::PHY#40 - GI tract overview and regulation of GI functions.pptx
+FMM4/Physiology.zip::PHY#41 - Gastrointestinal motility - Fall 2026.pptx
+FMM4/Physiology.zip::PHY#42 - Gastrointestinal secretions - Fall 2026.pptx
+FMM4/Physiology.zip::PHY#43 - Pancreatic and bile secretions Fall 2026.pptx
+FMM4/Physiology.zip::PHY#44 - Digestion and absorption - Fall 2026.pptx
+FMM4/Physiology.zip::PHY#45 - Liver functions - Fall 2026.pptx
+FMM4/Physiology.zip::PHY#47 - Calcium regulating hormones Fall 2026.pptx
+FMM4/Physiology.zip::PHY#48 - Pituitary gland Fall 2026.pptx
+FMM4/Physiology.zip::PHY#49 -  Adrenal cortex Fall 2026.pptx
+FMM4/Physiology.zip::PHY#50 - Endocrine pancreas - Fall 2026.pptx
+FMM4/Physiology.zip::PHY#52 Endocrine regulation of male sexual function.pptx
+FMM4/Physiology.zip::PHY#53 - Endocrine regulation of femal sexual function Fall 2026.pptx
+FMM4/Physiology.zip::Thyroid function.pptx

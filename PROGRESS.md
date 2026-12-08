@@ -1,0 +1,562 @@
+# PROGRESS — COMLEX L1 Study App
+
+Read this first at the start of every session.
+
+## Where we are
+
+- **Last completed lecture:** `opp/somatic-dysfunction` — OPP/Somatic Dysfunction F26.pptx
+- **Next in queue:** `anatomy/axilla` (UE 05), then `anatomy/arm-cubital-fossa` (UE 07), then `opp/history-and-principles-of-muscle-energy-and-thoracic-met`
+- **Queue plan:** finish the Upper Limb group in order (UE 01–12), interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
+
+## Session checklist
+
+1. Clone the repo, `git checkout dev`, `npm install`.
+2. Read this file. Tell the user where we left off.
+3. Stage the next 2–3 lectures from `C:\Users\jackp\Med School Powerpoints` (FMM lectures live inside the Canvas `.zip` files; see `tools/lectures.txt` for the exact zip and inner filename).
+4. Extract: `python3 -I tools/extract_pptx.py <file.pptx> out.md` (text + speaker notes + picture count per slide).
+   PDFs: `pdftotext -layout`. Render slides: `soffice --headless --convert-to pdf`, then `pdftoppm` to look at them.
+5. Write `src/data/blocks/<course>/<slug>.js` (copy the structure of an existing block) and add an entry to `BLOCKS` in `src/data/manifest.js`. The id must match `src/data/inventory.js`.
+6. Render chosen slide images: `python3 -I tools/render_slides.py <lecture.pdf> public/slides/<course>/<slug> <slide numbers…>`
+7. `python3 -I tools/inventory.py` (regenerates `src/data/inventory.js` and the table below).
+8. `npm run build` must pass. Open the block in the preview and check it.
+9. Commit and push to `dev`. Merge to `main` only when the user asks (Netlify free plan: 15 credits per production deploy, 300/month).
+
+## Conventions
+
+- **Block file shape:** `summary[]`, `sections[{id,title,beyondLecture?,nodes[]}]`, `foundation[]`, `clinical[]`.
+- **Node types:** `p`, `heading`, `list` (items can be strings or `{text, beyondLecture, sub}`), `table` (`head`, `rows`, `caption`), `callout` (`variant`: boards | mechanism | omm | warn | mnemonic | note), `svg` (inline SVG string; use CSS vars `--ink --muted --paper --line --c1…--c6 --fill1…--fill5` so dark mode works, and prefix CSS class names per diagram), `slide` (`n`, `caption`, `identify[]`).
+- **Text formatting:** `**bold**`, `*italic*` only.
+- **Questions:** `{id, stem, choices:[{text, why}] ×5, answer (0-based index), explanation, omm, beyondLecture?}`. Question ids are `f1…` (foundation) and `c1…` (clinical). Never renumber an existing question: its id is the key for the user's saved progress and spaced-repetition schedule.
+- **Beyond lecture:** anything not on the slides gets `beyondLecture: true` (node, list item, section or question).
+- **Mechanism before facts:** lead sections with a `mechanism` callout explaining the why.
+- **Lecture discrepancies:** flag with a `warn` callout quoting what the lecture says vs. standard references.
+- **Slide images:** only slides with photos, radiographs, histology or complex figures; `public/slides/<course>/<slug>/slide-NN.webp`. Source `.pptx`/`.zip`/`.pdf` files are never committed (`.gitignore` blocks them).
+- **Timed mode:** 90 s per question (COMLEX Level 1: 320 questions, 8 × 40-question sections, 1 hour each).
+- **Reported issues:** the user pastes them from Analytics → "Copy issues for Claude". Add the block id to `tools/needs_review.txt` until fixed.
+
+## App changes log
+
+- 2026-12-08 — Initial build: Vite + React + Tailwind PWA (offline via vite-plugin-pwa), Library (by course / by system, pending lectures shown greyed), block study guide with accordions, slide images with zoom, inline SVG diagrams, Quiz Hub (block foundation/clinical quizzes, practice exam builder with course/system/lecture filters and pool filters, tutor/timed modes, strike-through, sentence highlighting, flags, review grid), SM-2-style spaced repetition with Due-today queue, Analytics (streak, accuracy, 7-day review forecast, mastery by course/system, missed queue, reported issues, export/import backup), dark mode, Netlify config.
+- 2026-12-08 — Lectures 1–2: Brachial Plexus, Somatic Dysfunction.
+
+## Lecture inventory
+
+<!-- AUTO:START -->
+**Total lectures: 212** · Completed: 2 · Pending: 210
+
+| Course | Lectures | Done |
+|---|---|---|
+| anatomy | 52 | 1 |
+| fmm1 | 35 | 0 |
+| fmm2 | 35 | 0 |
+| fmm3 | 32 | 0 |
+| fmm4 | 24 | 0 |
+| opp | 23 | 1 |
+| pop-health | 11 | 0 |
+
+
+### anatomy / back
+
+- [ ] `anatomy/back-region-correlations` — Back Region Correlations  
+  <sub>Back Region Correlations with voice over.pptx</sub>
+- [ ] `anatomy/suboccipital-region` — Suboccipital region  
+  <sub>Fall 2021 Suboccipital region (with voiceover).pptx</sub>
+- [ ] `anatomy/vertebral-column` — Vertebral Column  
+  <sub>Fall 2021 Vertebral Column (with voiceover).pptx</sub>
+
+### anatomy / embryology
+
+- [ ] `anatomy/introduction-to-human-development` — Introduction to Human Development  
+  <sub>01EMB_Inroduction to Human Development..pptx</sub>
+- [ ] `anatomy/week-1` — Week 1  
+  <sub>02EMB_Week  1..pptx</sub>
+- [ ] `anatomy/weeks-2-3` — Weeks 2-3  
+  <sub>03EMB_Weeks 2-3..pptx</sub>
+- [ ] `anatomy/weeks-3-8` — Weeks 3-8  
+  <sub>04EMB_Weeks 3-8..pptx</sub>
+- [ ] `anatomy/3rd-month-to-birth-fetus-and-placenta` — 3rd Month to Birth fetus and placenta  
+  <sub>05EMB_3rd Month to Birth_fetus and placenta..pptx</sub>
+- [ ] `anatomy/birth-defects-and-prenatal-diagnosis` — Birth Defects and Prenatal Diagnosis  
+  <sub>06EMB_Birth Defects and Prenatal Diagnosis..pptx</sub>
+- [ ] `anatomy/development-of-face-palate-nasal-cavities-ppt` — Development of face, palate & nasal cavities PPT  
+  <sub>Development of face, palate & nasal cavities_PPT.pptx</sub>
+- [ ] `anatomy/development-of-the-cranium` — Development of the cranium  
+  <sub>Development of the cranium.pptx</sub>
+- [ ] `anatomy/development-of-the-musculoskeletal-system-and-the-limbs` — Development of the Musculoskeletal System and the Limbs  
+  <sub>Developmet of the Musculosketeal System and the Limbs.pptx</sub>
+- [ ] `anatomy/pharyngeal-arches-development-of-the-tongue-and-thyroid` — Pharyngeal Arches, Development of the Tongue and Thyroid  
+  <sub>Pharyngeal Arches, Development of the Tongue and Thyroid.pptx</sub>
+
+### anatomy / head-neck
+
+- [ ] `anatomy/neck-fascial-organization-posterior-triangle` — Neck-Fascial Organization & Posterior Triangle  
+  <sub>01&02 Neck-Fascial Organization & Posterior riangle (with voiceover).pptx</sub>
+- [ ] `anatomy/neck-anterior-triangle` — Neck-Anterior Triangle  
+  <sub>03 Neck-Anterior Triangle (with voiceover).pptx</sub>
+- [ ] `anatomy/neck-great-vs-prevertebral-ms` — Neck-Great Vs & Prevertebral Ms  
+  <sub>04 Neck-Great Vs & Prevertebral Ms (with voiceover).pptx</sub>
+- [ ] `anatomy/skull-cervical-vertebrae-cranial-nerves` — Skull, Cervical Vertebrae & Cranial Nerves Overview  
+  <sub>OMS MSK An Overview on the Anatomy of the Skull, Cervical Vertebrae and Cranial nerves (With Voiceover).pptx</sub>
+- [ ] `anatomy/scalp-face-and-parotid` — Scalp, Face and parotid  
+  <sub>Scalp, Face and parotid (with voice over).pptx</sub>
+- [ ] `anatomy/temporal-infratemporal-and-pterygopalatine-fossae` — Temporal, Infratemporal and Pterygopalatine fossae  
+  <sub>Temporal, Infratemporal and Pterygopalatine fossae (with voiceover).pptx</sub>
+
+### anatomy / intro
+
+- [ ] `anatomy/introduction-to-medical-imaging` — Introduction to medical imaging  
+  <sub>Fall 2021 Introduction to medical imaging (with voiceover) (2).pptx</sub>
+- [ ] `anatomy/general-introduction-to-anatomy` — General Introduction to Anatomy  
+  <sub>OMS1 General Introduction to Anatomy.pptx</sub>
+- [ ] `anatomy/overview-of-system-based-anatomy` — Overview of System-Based Anatomy  
+  <sub>OMS1 Overview of system-based Anatomy.pptx</sub>
+
+### anatomy / lower-limb
+
+- [ ] `anatomy/lower-limb-organization` — Lower Limb Organization  
+  <sub>01_LowerLimbOrganization (with voiceover) (1).pptx</sub>
+- [ ] `anatomy/anterior-compartment-of-the-thigh` — Anterior Compartment of The Thigh  
+  <sub>02_Anterior Compartment of The Thigh (with voiceover).pptx</sub>
+- [ ] `anatomy/medial-compartment-of-the-thigh` — Medial Compartment of The Thigh  
+  <sub>03_Medial Compartment of The Thigh (with voiceover).pptx</sub>
+- [ ] `anatomy/gluteal-region` — Gluteal Region  
+  <sub>04_Gluteal Region (with voiceover).pptx</sub>
+- [ ] `anatomy/posterior-thigh-popliteal-fossa` — Posterior Thigh Popliteal Fossa  
+  <sub>05_PosteriorThighPoplitealFossa (with voiceover).pptx</sub>
+- [ ] `anatomy/posterior-leg` — Posterior Leg  
+  <sub>06_PosteriorLeg (with voiceover).pptx</sub>
+- [ ] `anatomy/sole-of-foot` — Sole Of Foot  
+  <sub>07_SoleOfFoot (with voiceover).pptx</sub>
+- [ ] `anatomy/anterior-lateral-leg-and-dorsum-foot` — Anterior&Lateral Leg And Dorsum Foot  
+  <sub>08_Anterior&LateralLegAndDorsumFoot (with voiceover).pptx</sub>
+- [ ] `anatomy/hip-joint` — Hip Joint  
+  <sub>09_Hip Joint (with voiceover).pptx</sub>
+- [ ] `anatomy/knee-joint` — Knee Joint  
+  <sub>10_KneeJoint (with voiceover).pptx</sub>
+- [ ] `anatomy/ankle-foot-joints` — Ankle&Foot Joints  
+  <sub>11_Ankle&FootJoints (with voiceover).pptx</sub>
+
+### anatomy / trunk
+
+- [ ] `anatomy/thoracic-wall` — Thoracic Wall  
+  <sub>01 Thoracic Wall_ PPT (with voiceover) (1).pptx</sub>
+- [ ] `anatomy/bony-pelvis` — Bony Pelvis, Joints & Supporting Ligaments  
+  <sub>ANATOMY OF BONY PELVIS, JOINTS, AND SUPPORTING LIGAMENTS (WITH VOICEOVER).pptx</sub>
+- [ ] `anatomy/abdominal-wall-inguinal-canal-and-spermatic-cord` — Abdominal wall, Inguinal canal and spermatic cord  
+  <sub>Abdominal wall, Inguinal canal and spermatic cord with (voice over).pptx</sub>
+- [ ] `anatomy/abdomen-introduction` — Abdomen introduction  
+  <sub>CAI 2021 Abdomen introduction (with voiceover).pptx</sub>
+- [ ] `anatomy/perineum-part-1` — Perineum part 1  
+  <sub>Perineum part 1 (with voiceover).pptx</sub>
+- [ ] `anatomy/perineum-part-2` — Perineum part 2  
+  <sub>Perineum part 2 OMS (with voiceover).pptx</sub>
+- [ ] `anatomy/posterior-abdominal-wall-and-diaphragm` — Posterior Abdominal wall and Diaphragm  
+  <sub>Posterior Abdominal wall and Diaphragm (with voiceover).pptx</sub>
+
+### anatomy / upper-limb
+
+- [ ] `anatomy/upper-limb-intro` — Upper Limb Intro & Conceptual Overview  
+  <sub>UE 01_IntroConceptualOverveiw (with voiceover).pptx</sub>
+- [ ] `anatomy/muscles-of-the-shoulder` — Muscles of The Shoulder  
+  <sub>UE 02_Muscles of The Shoulder (with voiceover).pptx</sub>
+- [ ] `anatomy/pectoral-region-breast` — Pectoral Region & Breast  
+  <sub>UE 03_Pectoral Region & Breast (with voiceover).pptx</sub>
+- [ ] `anatomy/joints-of-the-shoulder-region` — Joints of the shoulder region  
+  <sub>UE 04_Joints of the shoulder region (with voiceover).pptx</sub>
+- [ ] `anatomy/axilla` — Axilla  
+  <sub>UE 05_Axilla (with voiceover).pptx</sub>
+- [x] `anatomy/brachial-plexus` — Brachial Plexus  
+  <sub>UE 06_Brachial Plexus (with voiceover).pptx</sub>
+- [ ] `anatomy/arm-cubital-fossa` — Arm Cubital Fossa  
+  <sub>UE 07_ArmCubitalFossa (with voiceover).pptx</sub>
+- [ ] `anatomy/anterior-forearm` — Anterior Forearm  
+  <sub>UE 08_AnteriorForearm (with voiceover).pptx</sub>
+- [ ] `anatomy/palm` — Palm  
+  <sub>UE 09_Palm (with voiceover).pptx</sub>
+- [ ] `anatomy/posterior-forearm-dorsal-hand` — Posterior Forearm Dorsal Hand  
+  <sub>UE 10_PosteriorForearmDorsalHand (with voiceover) (1).pptx</sub>
+- [ ] `anatomy/upper-limb-joints` — Upper Limb Joints (Elbow, Wrist, Hand)  
+  <sub>UE 11_Joints (with voiceover).pptx</sub>
+- [ ] `anatomy/understanding-peripheral-neuropathy-in-the-ue` — Understanding Peripheral Neuropathy in the UE  
+  <sub>UE 12_Understanding Peripheral Neuropathy in the UE (with voiceover) (1).pptx</sub>
+
+### fmm1 / biochemistry
+
+- [ ] `fmm1/clinical-correlations-glucose-metabolism-disorders-glycogen` — Clinical Correlations Glucose Metabolism Disorders & Glycogen Storage Diseases  
+  <sub>Biochemistry.zip › Clinical Correlations Glucose Metabolism Disorders & Glycogen Storage Diseases (Wednesday, 8-12 11AM).pptx</sub>
+- [ ] `fmm1/enzyme-kinetics-and-regulation` — Enzyme- Kinetics and Regulation  
+  <sub>Biochemistry.zip › Enzyme- Kinetics and Regulation (Wednesday, 8-5 10AM).pptx</sub>
+- [ ] `fmm1/fatty-acid-oxidation-disorders` — Fatty Acid Oxidation - disorders  
+  <sub>Biochemistry.zip › Fatty Acid Oxidation - disorders (Wednesday 8-19 11AM).pptx</sub>
+- [ ] `fmm1/fatty-acid-oxidation-preparatory-lecture` — Fatty Acid Oxidation - preparatory lecture  
+  <sub>Biochemistry.zip › Fatty Acid Oxidation - preparatory lecture DSR (Thursday, 8-13 9AM).pptx</sub>
+- [ ] `fmm1/fibrous-proteins` — Fibrous Proteins  
+  <sub>Biochemistry.zip › Fibrous Proteins-DSR (Thursday, 8-13 8am).pptx</sub>
+- [ ] `fmm1/glucose-metabolism-1-hexose-metabolism` — Glucose Metabolism 1-Hexose Metabolism  
+  <sub>Biochemistry.zip › Glucose Metabolism 1-Hexose Metabolism DSR (Thursday, 8-6 9AM).pptx</sub>
+- [ ] `fmm1/glucose-metabolism-2-ppp-and-gluconeogenesis` — Glucose Metabolism 2-PPP and Gluconeogenesis  
+  <sub>Biochemistry.zip › Glucose Metabolism 2-PPP and Gluconeogenesis DSR (Monday, 8-10 9AM).pptx</sub>
+- [ ] `fmm1/glycogen-metabolism` — Glycogen Metabolism  
+  <sub>Biochemistry.zip › Glycogen Metabolism DSR (Wednesday, 8-12 9AM).pptx</sub>
+- [ ] `fmm1/lsd-typical-clinical-presentations` — LSD typical clinical presentations  
+  <sub>Biochemistry.zip › LSD typical clinical presentations (supplemental).pptx</sub>
+- [ ] `fmm1/lysosomal-storage-diseases` — Lysosomal Storage Diseases  
+  <sub>Biochemistry.zip › Lysosomal Storage Diseases (Wednesday 8-19 9am).pptx</sub>
+- [ ] `fmm1/membrane-transport-disorders` — Membrane Transport Disorders  
+  <sub>Biochemistry.zip › Membrane Transport Disorders- DSR (Wednesday 8-19 8am).pptx</sub>
+- [ ] `fmm1/metabolic-case-workshop-with-pedigrees` — Metabolic Case Workshop with pedigrees  
+  <sub>Biochemistry.zip › Metabolic Case Workshop with pedigrees.pptx</sub>
+- [ ] `fmm1/feed-fast-cycle` — Regulation of Glucose Metabolism & the Feed-Fast Cycle  
+  <sub>Biochemistry.zip › Regulation of Glucose Metabolism-Introduction to the Feed-Fast Cycle LG (Wednesday, 8-12 10AM).pptx</sub>
+- [ ] `fmm1/tca-and-ox-phos` — TCA and Ox Phos  
+  <sub>Biochemistry.zip › TCA and Ox Phos- (Monday, 8-17 9am).pptx</sub>
+
+### fmm1 / genetics
+
+- [ ] `fmm1/autosomal-inheritance` — Autosomal Inheritance  
+  <sub>Genetics.zip › Autosomal Inheritance - Roark.pptx</sub>
+- [ ] `fmm1/developmental-genetics` — Developmental Genetics  
+  <sub>Genetics.zip › Developmental Genetics - Roark.pptx</sub>
+- [ ] `fmm1/gene-regulation-epigenetics` — Gene Regulation and Epigenetics  
+  <sub>Genetics.zip › Gene Regulation and Epigenetics  -  Roark.pptx</sub>
+- [ ] `fmm1/genetics-drill-session` — Genetics Drill Session  
+  <sub>Genetics.zip › Genetics Drill Session.pdf</sub>
+- [ ] `fmm1/linkage-and-gene-mapping` — Linkage and Gene Mapping  
+  <sub>Genetics.zip › Linkage and Gene Mapping -  EAR-1.pptx</sub>
+- [ ] `fmm1/pedigree-practice-problems` — Pedigree Practice Problems  
+  <sub>Genetics.zip › Pedigree Practice Problems.pptx</sub>
+- [ ] `fmm1/population-genetics` — Population Genetics  
+  <sub>Genetics.zip › Population Genetics - Roark.pptx</sub>
+- [ ] `fmm1/sex-linkage-and-non-traditional-inheritance` — Sex-Linkage and Non-traditional Inheritance  
+  <sub>Genetics.zip › Sex-Linkage and Non-traditional Inheritance.pptx</sub>
+
+### fmm1 / histology
+
+- [ ] `fmm1/cartilage-and-bone-histology` — Cartilage and Bone Histology  
+  <sub>Histology.zip › Cartilage_and_Bone_Histology_Fall_2026_August_19_2pm.pdf</sub>
+- [ ] `fmm1/connective-tissue-histology` — Connective Tissue Histology  
+  <sub>Histology.zip › Connective_Tissue_Histology_Fall_2026_August_13_11am.pptx</sub>
+- [ ] `fmm1/epithelium-histology-ii` — Epithelium Histology II  
+  <sub>Histology.zip › Epithelium_Histology_II_Fall_2026_August_13_10am.pptx</sub>
+- [ ] `fmm1/epithelium-histology-i` — Epithelium Histology I  
+  <sub>Histology.zip › Epithelium_Histology_I_Fall_2026_August_06_11am.pptx</sub>
+- [ ] `fmm1/introduction-to-histology` — Introduction to Histology  
+  <sub>Histology.zip › Introduction_to_Histology_Fall_2026_August_06_10am.pptx</sub>
+- [ ] `fmm1/muscle-histology` — Muscle Histology  
+  <sub>Histology.zip › Muscle_Histology_Fall_2026_August_19_3pm.pdf</sub>
+
+### fmm1 / physiology
+
+- [ ] `fmm1/intro-to-regulatory-systems-fluid-compartments` — Intro to regulatory systems, fluid compartments  
+  <sub>Physiology.zip › PHY#1 - Intro to regulatory systems, fluid compartments Fall 2026.pptx</sub>
+- [ ] `fmm1/transmembrane-signaling-cell-membrane-transport` — Transmembrane signaling, cell membrane transport  
+  <sub>Physiology.zip › PHY#2 - Transmembrane signaling, cell membrane transport Fall 2026.pptx</sub>
+- [ ] `fmm1/resting-membrane-potential-excitable-membranes` — Resting membrane potential, excitable membranes  
+  <sub>Physiology.zip › PHY#3 - Resting membrane potential, excitable membranes Fall 2026 DSR.pptx</sub>
+- [ ] `fmm1/autonomic-nervous-system` — Autonomic Nervous System  
+  <sub>Physiology.zip › PHY#5 -  Autonomic Nervous System.pptx</sub>
+- [ ] `fmm1/skeletal-muscle` — Skeletal muscle  
+  <sub>Physiology.zip › PHY#6 - Skeletal muscle Fall 2026.pptx</sub>
+- [ ] `fmm1/smooth-muscle` — Smooth muscle  
+  <sub>Physiology.zip › PHY#7 - Smooth muscle DSR OMS Fall 2026.pptx</sub>
+- [ ] `fmm1/visceral-autonomic-nervous-system-overview` — Visceral (autonomic) nervous system overview  
+  <sub>Physiology.zip › Visceral (autonomic) nervous system overview (Wednesday 8-19 1pm).pptx</sub>
+
+### fmm2 / biochemistry
+
+- [ ] `fmm2/coagulation-fibrinolysis-1` — Coagulation and Fibrinolysis 1  
+  <sub>Biochemistry.zip › Coagulation and Fibrinolysis1 FA26 CANVAS.pptx</sub>
+- [ ] `fmm2/coagulation-fibrinolysis-2` — Coagulation and Fibrinolysis 2  
+  <sub>Biochemistry.zip › Coagulation and Fibrinolysis2 FA26 CANVAS.pptx</sub>
+- [ ] `fmm2/coagulation-case-book-with-clinical-pearls` — Coagulation case book with clinical pearls  
+  <sub>Biochemistry.zip › Coagulation case book with clinical pearls.pdf</sub>
+- [ ] `fmm2/diet-cardiovascular-risk` — Diet & Cardiovascular Risk  
+  <sub>Biochemistry.zip › Diet & Cardiovascular Risk DSR (Wednesday, 9-2 8AM).pptx</sub>
+- [ ] `fmm2/lipoprotein-metabolism-disorders-i` — Lipoprotein Metabolism Disorders I  
+  <sub>Biochemistry.zip › Lipoprotein Metabolism Disorders I (Monday, 8-31 8AM).pptx</sub>
+- [ ] `fmm2/lipoprotein-metabolism-disorders-ii` — Lipoprotein Metabolism Disorders II  
+  <sub>Biochemistry.zip › Lipoprotein Metabolism Disorders II (Monday, 8-31 9AM).pptx</sub>
+- [ ] `fmm2/oxidative-stress` — Oxidative Stress  
+  <sub>Biochemistry.zip › Oxidative Stress- (Wednesday 8-26 8am).pptx</sub>
+
+### fmm2 / genetics
+
+- [ ] `fmm2/cytogenetics` — Cytogenetics  
+  <sub>Genetics.zip › Cytogenetics.pptx</sub>
+- [ ] `fmm2/multifactorial-inheritance` — Multifactorial Inheritance  
+  <sub>Genetics.zip › Multifactorial Inheritance - Roark.pptx</sub>
+
+### fmm2 / histology
+
+- [ ] `fmm2/blood-formation-histology` — Blood Formation Histology  
+  <sub>Histology.zip › Blood_Formation_Histology_(Thursday 9-10 10am)</sub>
+- [ ] `fmm2/blood-histology` — Blood Histology  
+  <sub>Histology.zip › Blood_Histology_Fall_2026_August_27_11am.pdf</sub>
+- [ ] `fmm2/cardiovascular-histology` — Cardiovascular Histology  
+  <sub>Histology.zip › Cardiovascular_Histology_(Thursday 9-10 11am)</sub>
+- [ ] `fmm2/lymphoid-immune-histology` — Lymphoid Immune Histology  
+  <sub>Histology.zip › Lymphoid_Immune_Histology_Fall_2026_September_24_9am.pdf</sub>
+- [ ] `fmm2/nervous-tissue-histology` — Nervous Tissue Histology  
+  <sub>Histology.zip › Nervous_Tissue_Histology_Fall_2026_August_27_10am (1).pdf</sub>
+- [ ] `fmm2/skin-histology` — Skin Histology  
+  <sub>Histology.zip › Skin_Histology_Fall_2026_September_24_10am (1).pdf</sub>
+
+### fmm2 / physiology
+
+- [ ] `fmm2/cv-curve-lab` — CV Curve Lab  
+  <sub>Physiology.zip › CV Curve Lab SG.pptx</sub>
+- [ ] `fmm2/cardiac-and-vascular-curves` — Cardiac and Vascular Curves  
+  <sub>Physiology.zip › Cardiac and Vascular Curves.pptx</sub>
+- [ ] `fmm2/cardiac-cycle` — Cardiac cycle  
+  <sub>Physiology.zip › Cardiac cycle.pptx</sub>
+- [ ] `fmm2/cardiac-force-frank-starling-and-contractility` — Cardiac force Frank-Starling and contractility  
+  <sub>Physiology.zip › Cardiac force Frank-Starling and contractility.pptx</sub>
+- [ ] `fmm2/ecg-axis-explanation` — ECG axis explanation  
+  <sub>Physiology.zip › ECG axis explanation.pptx</sub>
+- [ ] `fmm2/factors-that-affect-cardiac-contractility` — Factors that affect cardiac contractility  
+  <sub>Physiology.zip › Factors that affect cardiac contractility.pptx</sub>
+- [ ] `fmm2/microcirculation-lymphatics` — Microcirculation & Lymphatics  
+  <sub>Physiology.zip › Microcirculation & Lymphatics 2026.pptx</sub>
+- [ ] `fmm2/the-arterial-system` — The arterial system  
+  <sub>Physiology.zip › PHY#10- The arterial system 2026.pptx</sub>
+- [ ] `fmm2/cardiac-muscle` — Cardiac muscle  
+  <sub>Physiology.zip › PHY#13 - Cardiac muscle Fall 2026 DSR.pptx</sub>
+- [ ] `fmm2/regulation-of-the-peripheral-circulation-intrinsic-control` — Regulation of the Peripheral Circulation - Intrinsic control  
+  <sub>Physiology.zip › PHY#14 - Regulation of the Peripheral Circulation - Intrinsic control 2026.pptx</sub>
+- [ ] `fmm2/regulation-of-the-peripheral-circulation-extrinsic-control` — Regulation of the Peripheral Circulation - extrinsic control  
+  <sub>Physiology.zip › PHY#15 - Regulation of the Peripheral Circulation - extrinsic control 2026.pptx</sub>
+- [ ] `fmm2/cardiac-action-potentials` — Cardiac action potentials  
+  <sub>Physiology.zip › PHY#16 - Cardiac action potentials Fall 2026.pptx</sub>
+- [ ] `fmm2/ecg-approach-to-analysis` — ECG approach to analysis  
+  <sub>Physiology.zip › PHY#20 - ECG approach to analysis.pptx</sub>
+- [ ] `fmm2/overview-of-the-cardiovascular-system` — Overview of the Cardiovascular System  
+  <sub>Physiology.zip › PHY#8 - Overview  of the Cardiovascular System.pptx</sub>
+- [ ] `fmm2/hemodynamics` — Hemodynamics  
+  <sub>Physiology.zip › PHY#9 - Hemodynamics 2026.pptx</sub>
+- [ ] `fmm2/introduction-to-ecg-revised` — Introduction to ECG revised  
+  <sub>Physiology.zip › PHY^N19 - Introduction to ECG Fall 2026 revised.pptx</sub>
+- [ ] `fmm2/pressure-volume-loops` — Pressure volume loops  
+  <sub>Physiology.zip › Pressure volume loops.pptx</sub>
+- [ ] `fmm2/renin-angiotensin-system` — Renin Angiotensin System  
+  <sub>Physiology.zip › Renin Angiotensin System.pptx</sub>
+- [ ] `fmm2/special-circulations` — Special circulations  
+  <sub>Physiology.zip › Special circulations.pptx</sub>
+- [ ] `fmm2/venous-system` — Venous System  
+  <sub>Physiology.zip › Venous System 2026.pptx</sub>
+
+### fmm3 / biochemistry
+
+- [ ] `fmm3/abg-analysis` — ABG Analysis  
+  <sub>Biochemistry.zip › ABG_Analysis.pdf</sub>
+- [ ] `fmm3/acidoses-and-alkaloses` — Acidoses and alkaloses  
+  <sub>Biochemistry.zip › Acidoses and alkaloses LG (10-22 11am).pptx</sub>
+- [ ] `fmm3/amino-acid-metabolism` — Amino Acid Metabolism  
+  <sub>Biochemistry.zip › Amino Acid Metabolism DSR (10-6 8am).pptx</sub>
+- [ ] `fmm3/erythrocyte-metabolism` — Erythrocyte metabolism  
+  <sub>Biochemistry.zip › Erythrocyte metabolism LG (Monday, 10-5 10AM).pptx</sub>
+- [ ] `fmm3/hb-and-o-transport` — Hb and O Transport  
+  <sub>Biochemistry.zip › Hb and O Transport DSR (Monday, 9-28 8AM.pptx</sub>
+- [ ] `fmm3/heme-metabolism` — Heme metabolism  
+  <sub>Biochemistry.zip › Heme metabolism F26 CANVAS.pptx</sub>
+- [ ] `fmm3/hemoglobinopathies` — Hemoglobinopathies  
+  <sub>Biochemistry.zip › Hemoglobinapathies LG (Monday, 9-28 9AM).pptx</sub>
+- [ ] `fmm3/iron-and-copper-metabolism` — Iron and copper metabolism  
+  <sub>Biochemistry.zip › Iron and copper metabolism F26 CANVAS.pptx</sub>
+- [ ] `fmm3/nitrogen-metabolism` — Nitrogen metabolism  
+  <sub>Biochemistry.zip › Nitrogen metabolism DSR (Wednesday 9-30 10am).pptx</sub>
+- [ ] `fmm3/nitrogen-metabolism-disorders` — Nitrogen metabolism disorders  
+  <sub>Biochemistry.zip › Nitrogen metabolism disorders CANVAS.pptx</sub>
+- [ ] `fmm3/nucleotide-metabolism` — Nucleotide Metabolism  
+  <sub>Biochemistry.zip › Nucleotide Metabolism - FA26.pptx</sub>
+- [ ] `fmm3/single-carbon-metabolism` — Single Carbon Metabolism  
+  <sub>Biochemistry.zip › Single Carbon Metabolism LG (10-12 9am).pptx</sub>
+
+### fmm3 / genetics
+
+- [ ] `fmm3/hemoglobin-disorder` — Hemoglobin Disorder  
+  <sub>Hemoglobin Disorder (Genetics) (1).pptx</sub>
+
+### fmm3 / histology
+
+- [ ] `fmm3/liver-pancreas-histology` — Liver Pancreas Histology  
+  <sub>Histology.zip › Liver_Pancreas_Histology_Fall_2026_October_15_10am.pdf</sub>
+- [ ] `fmm3/oral-gi-histology` — Oral GI Histology  
+  <sub>Histology.zip › Oral_GI_Histology_Fall_2026_October_01_9am.pdf</sub>
+- [ ] `fmm3/respiratory-histology` — Respiratory Histology  
+  <sub>Histology.zip › Respiratory_Histology_Fall_2026_October_01_8am.pdf</sub>
+- [ ] `fmm3/urinary-histology` — Urinary Histology  
+  <sub>Histology.zip › Urinary_Histology_Fall_2026_October_15_11am.pdf</sub>
+
+### fmm3 / physiology
+
+- [ ] `fmm3/urinary-tract-overview-functional-anatomy-of-the-kidneys` — Urinary tract overview Functional anatomy of the kidneys  
+  <sub>Physiology.zip › L#31 Urinary tract overviewFunctional anatomy of the kidneys .pptx</sub>
+- [ ] `fmm3/assessment-of-renal-function-clearance-and-gfr` — Assessment of renal function - clearance and GFR  
+  <sub>Physiology.zip › L#32 Assessment of renal function - clearance and GFR .pptx</sub>
+- [ ] `fmm3/renal-blood-flow` — Renal blood flow  
+  <sub>Physiology.zip › L#33 Renal blood flow.pptx</sub>
+- [ ] `fmm3/tubular-functions-2` — Tubular functions 2  
+  <sub>Physiology.zip › L#34 (2) - Tubular functions 2 (1).pptx</sub>
+- [ ] `fmm3/tubular-functions-i` — Tubular functions I  
+  <sub>Physiology.zip › L#34 - Tubular functions I.pptx</sub>
+- [ ] `fmm3/control-of-extracellular-volume` — Control of extracellular volume  
+  <sub>Physiology.zip › L#35 -Control of extracellular volume.pptx</sub>
+- [ ] `fmm3/control-of-extracellular-osmolarity` — Control of extracellular osmolarity  
+  <sub>Physiology.zip › L#36- Control of extracellular osmolarity.pptx</sub>
+- [ ] `fmm3/potassium-and-magnesium-homeostasis` — Potassium and magnesium homeostasis  
+  <sub>Physiology.zip › L#37 - Potassium and magnesium homeostasis.pptx</sub>
+- [ ] `fmm3/calcium-and-phosphate-homeostasis` — Calcium and phosphate homeostasis  
+  <sub>Physiology.zip › L#38 - Calcium and phosphate homeostasis.pptx</sub>
+- [ ] `fmm3/ventilation-v-perfusion-q-relationships` — Ventilation (V) -perfusion (Q) relationships  
+  <sub>Physiology.zip › PHY L#29 - Ventilation (V) -perfusion (Q) relationships Fall 2026.pptx</sub>
+- [ ] `fmm3/diffusion-gas-transport-and-control-of-breathing` — Diffusion, gas transport and control of breathing  
+  <sub>Physiology.zip › PHY L#30 - Diffusion, gas transport and control of breathing Fall 2026.pptx</sub>
+- [ ] `fmm3/lung-volumes-and-alveolar-ventilation` — Lung volumes and alveolar ventilation  
+  <sub>Physiology.zip › PHY#26 - Lung volumes and alveolar ventilation Fall 2026.pptx</sub>
+- [ ] `fmm3/mechanics-i-and-ii-respiratory-pressures-and-elastic-propert` — Mechanics I and II - respiratory pressures and elastic properties  
+  <sub>Physiology.zip › PHY#27 - Mechanics I and II - respiratory pressures and elastic properties Fall 2026.pptx</sub>
+- [ ] `fmm3/mechanics-iii-airway-resistance-and-work-of-breathing` — Mechanics III - Airway resistance and work of breathing  
+  <sub>Physiology.zip › PHY#28 - Mechanics III - Airway resistance and work of breathing Fall 2026.pptx</sub>
+- [ ] `fmm3/renal-regulation-of-acid-base-balance` — Renal regulation of acid-base balance  
+  <sub>Physiology.zip › PHY#39 - Renal regulation of acid-base balance Fall 2026.pptx</sub>
+
+### fmm4 / biochemistry
+
+- [ ] `fmm4/alcohol-metabolism` — Alcohol metabolism  
+  <sub>Biochemistry.zip › Alcohol metabolism (Wednesday 11-4 11am).pptx</sub>
+- [ ] `fmm4/biosynthesis-of-fats-membrane-lipids-eicosanoids` — Biosynthesis of fats, membrane lipids, eicosanoids  
+  <sub>Biochemistry.zip › DSR- Biosynthesis of fats, membrane lipids, eicosanoids (Monday 11-9 8am).pptx</sub>
+- [ ] `fmm4/mississippi-newborn-screen` — Mississippi newborn screen  
+  <sub>Biochemistry.zip › DSR-Mississippi newborn screen (Wednesday 11-11 8am).pptx</sub>
+- [ ] `fmm4/micronutrients-1` — Micronutrients 1  
+  <sub>Biochemistry.zip › DSR_Micronutrients_1_(Monday 11-2 8am).pptx</sub>
+- [ ] `fmm4/micronutrients-2` — Micronutrients 2  
+  <sub>Biochemistry.zip › DSR_Micronutrients_2_(Monday 11-2 9am).pptx</sub>
+- [ ] `fmm4/micronutrients-3` — Micronutrients 3  
+  <sub>Biochemistry.zip › DSR_Micronutrients_3_(Wednesday 11-4 8am).pptx</sub>
+- [ ] `fmm4/micronutrients-4` — Micronutrients 4  
+  <sub>Biochemistry.zip › Micronutrients_4_(Wednesday 11-4 9am).pptx</sub>
+
+### fmm4 / histology
+
+- [ ] `fmm4/endocrine-histology` — Endocrine Histology  
+  <sub>Histology.zip › Endocrine_Histology_Fall_2026_October_29_10am.pdf</sub>
+- [ ] `fmm4/female-pregnancy-histology` — Female Pregnancy Histology  
+  <sub>Histology.zip › Female_Pregnancy_Histology_Fall_2026_November_12_10am_11am.pdf</sub>
+- [ ] `fmm4/male-histology` — Male Histology  
+  <sub>Histology.zip › Male_Histology_Fall_2026_October_29_11am.pptx</sub>
+
+### fmm4 / physiology
+
+- [ ] `fmm4/endocrine-overview` — Endocrine overview  
+  <sub>Physiology.zip › Endocrine overview.pptx</sub>
+- [ ] `fmm4/gi-tract-overview-and-regulation-of-gi-functions` — GI tract overview and regulation of GI functions  
+  <sub>Physiology.zip › PHY#40 - GI tract overview and regulation of GI functions.pptx</sub>
+- [ ] `fmm4/gastrointestinal-motility` — Gastrointestinal motility  
+  <sub>Physiology.zip › PHY#41 - Gastrointestinal motility - Fall 2026.pptx</sub>
+- [ ] `fmm4/gastrointestinal-secretions` — Gastrointestinal secretions  
+  <sub>Physiology.zip › PHY#42 - Gastrointestinal secretions - Fall 2026.pptx</sub>
+- [ ] `fmm4/pancreatic-and-bile-secretions` — Pancreatic and bile secretions  
+  <sub>Physiology.zip › PHY#43 - Pancreatic and bile secretions Fall 2026.pptx</sub>
+- [ ] `fmm4/digestion-and-absorption` — Digestion and absorption  
+  <sub>Physiology.zip › PHY#44 - Digestion and absorption - Fall 2026.pptx</sub>
+- [ ] `fmm4/liver-functions` — Liver functions  
+  <sub>Physiology.zip › PHY#45 - Liver functions - Fall 2026.pptx</sub>
+- [ ] `fmm4/calcium-regulating-hormones` — Calcium regulating hormones  
+  <sub>Physiology.zip › PHY#47 - Calcium regulating hormones Fall 2026.pptx</sub>
+- [ ] `fmm4/pituitary-gland` — Pituitary gland  
+  <sub>Physiology.zip › PHY#48 - Pituitary gland Fall 2026.pptx</sub>
+- [ ] `fmm4/adrenal-cortex` — Adrenal cortex  
+  <sub>Physiology.zip › PHY#49 -  Adrenal cortex Fall 2026.pptx</sub>
+- [ ] `fmm4/endocrine-pancreas` — Endocrine pancreas  
+  <sub>Physiology.zip › PHY#50 - Endocrine pancreas - Fall 2026.pptx</sub>
+- [ ] `fmm4/endocrine-regulation-of-male-sexual-function` — Endocrine regulation of male sexual function  
+  <sub>Physiology.zip › PHY#52 Endocrine regulation of male sexual function.pptx</sub>
+- [ ] `fmm4/endocrine-regulation-of-female-sexual-function` — Endocrine regulation of female sexual function  
+  <sub>Physiology.zip › PHY#53 - Endocrine regulation of femal sexual function Fall 2026.pptx</sub>
+- [ ] `fmm4/thyroid-function` — Thyroid function  
+  <sub>Physiology.zip › Thyroid function.pptx</sub>
+
+### opp / articulatory-lymphatics
+
+- [ ] `opp/articulatory-cervical-thoracic-lumbar` — Articulatory - Cervical, Thoracic & Lumbar  
+  <sub>F26 Articulatory - Cervical, Thoracic and Lumbar -Updated-1-1-1 (1).pptx</sub>
+- [ ] `opp/lymphatics` — Lymphatics  
+  <sub>KMP - Lymphatics (1).pptx</sub>
+
+### opp / foundations
+
+- [ ] `opp/22-things` — 22 Things to Know Now and Forever  
+  <sub>22 Things to Know Now and Forever OPP.pdf</sub>
+- [ ] `opp/spinal-biomechanics-thoracic-lumbar` — Intro to Spinal Biomechanics - Thoracic & Lumbar  
+  <sub>F26 Intro to Spinal Biomechanics - Thoracic and Lumbar Regions EBW.pptx</sub>
+- [ ] `opp/philosophy-of-osteopathic-medicine` — Philosophy of Osteopathic Medicine  
+  <sub>F26 Philosophy of Osteopathic Medicine - TW.pptx</sub>
+- [ ] `opp/sequencing-a-treatment-using-agr` — Sequencing a Treatment Using AGR  
+  <sub>F26 Sequencing a Treatment Using AGR - EW.pptx</sub>
+- [ ] `opp/physiology-of-omt` — Physiology of OMT  
+  <sub>KMP26 - Physiology of OMT.pptx</sub>
+- [ ] `opp/opp-omt-or-omm` — OPP, OMT or OMM  
+  <sub>OPP, OMT or OMM.pdf</sub>
+- [ ] `opp/palpation-of-landmarks` — Palpation of Landmarks  
+  <sub>Palpation of Landmarks F26.pptx</sub>
+- [ ] `opp/postural-exam` — Postural Exam  
+  <sub>Postural Exam F26 - EW .pptx</sub>
+- [x] `opp/somatic-dysfunction` — Somatic Dysfunction  
+  <sub>Somatic Dysfunction F26.pptx</sub>
+
+### opp / mfr-soft-tissue
+
+- [ ] `opp/cervical-mfr-and-st` — Cervical MFR and ST  
+  <sub>Cervical MFR and ST F26.pptx</sub>
+- [ ] `opp/mfr-lumbosacral` — MFR- Lumbosacral  
+  <sub>F26 MFR- Lumbosacral .pptx</sub>
+- [ ] `opp/mfr-thoracic-and-lumbar` — MFR- Thoracic and Lumbar  
+  <sub>F26 MFR- Thoracic and Lumbar  (3).pptx</sub>
+- [ ] `opp/principles-of-myofascial-release-mfr` — Principles of Myofascial Release (MFR)  
+  <sub>F26 Principles of Myofascial Release (MFR).pptx</sub>
+- [ ] `opp/soft-tissue-thoracic-and-lumbar` — Soft Tissue- Thoracic and Lumbar  
+  <sub>F26 Soft Tissue- Thoracic and Lumbar .pptx</sub>
+- [ ] `opp/ue-mfr-and-st` — UE MFR and ST  
+  <sub>UE MFR and ST.pptx</sub>
+
+### opp / muscle-energy
+
+- [ ] `opp/met-lower-extremity` — MET Lower Extremity  
+  <sub>F26 - MET Lower Extremity - TW.pptx</sub>
+- [ ] `opp/history-and-principles-of-muscle-energy-and-thoracic-met` — History and Principles of Muscle Energy and Thoracic MET  
+  <sub>F26 History and Principles of Muscle Energy and Thoracic MET - EW.pptx</sub>
+- [ ] `opp/met-lumbar` — MET Lumbar  
+  <sub>KMP - MET Lumbar-1 (1).pptx</sub>
+- [ ] `opp/rib-diagnosis-and-muscle-energy-technique` — Rib Diagnosis and Muscle Energy Technique  
+  <sub>KMP - Rib Diagnosis and Muscle Energy Technique (1).pptx</sub>
+- [ ] `opp/met-upper-extremity-spencer` — Muscle Energy Upper Extremity & Spencer Technique  
+  <sub>Muscle Energy Upper Extremity and Spencer Technique-1 (1).pptx</sub>
+- [ ] `opp/cervical-met` — Cervical MET  
+  <sub>S26 Cervical MET Canvas (1).pptx</sub>
+
+### pop-health / pop-health
+
+- [ ] `pop-health/hall-health-care-providers` — Hall Health Care Providers  
+  <sub>Hall Health Care Providers - Reference.pptx</sub>
+- [ ] `pop-health/hall-soc-reference` — Hall SOC Reference  
+  <sub>Hall SOC Reference.pptx</sub>
+- [ ] `pop-health/foundations-of-population-health-and-osteopathic-perspective` — Foundations of Population Health and Osteopathic Perspective  
+  <sub>Lesson 2, Part 1_Foundations of Population Health and Osteopathic Perspective_Reference Version.pptx</sub>
+- [ ] `pop-health/digital-health-data-and-population-analytics` — Digital Health, Data, and Population Analytics  
+  <sub>Module 13 - Digital Health, Data, and Population Analytics - slide deck.pptx</sub>
+- [ ] `pop-health/behavior-change` — Behavior Change  
+  <sub>Module 3 - Behavior Change - slide deck.pptx</sub>
+- [ ] `pop-health/special-populations` — Special Populations  
+  <sub>Module 5 - Special Populations - slide deck.pptx</sub>
+- [ ] `pop-health/environmental-health` — Environmental Health  
+  <sub>Module 6 - Environmental Health - slide deck.pptx</sub>
+- [ ] `pop-health/health-care-payors` — Health Care Payors  
+  <sub>Module 9 - Health Care Payors - slide deck.pptx</sub>
+- [ ] `pop-health/osteopathic-medicine-from-a-population-health-perspective` — Osteopathic Medicine from a Population Health Perspective  
+  <sub>Osteopathic Medicine from a Population Health Perspective.pptx</sub>
+- [ ] `pop-health/policy-advocacy-and-population-health-leadership` — Policy, Advocacy, and Population Health Leadership  
+  <sub>PPT Policy, Advocacy, and Population Health Leadership.pptx</sub>
+- [ ] `pop-health/injury-and-violence-prevention` — Injury and Violence Prevention  
+  <sub>Week 3, Module 4, Injury and Violence Prevention, Dr Hall.pptx</sub>
+<!-- AUTO:END -->

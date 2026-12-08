@@ -1,0 +1,9 @@
+node_modules
+dist
+dev-dist
+.DS_Store
+*.local
+# Never commit source lectures (large, and school material)
+*.pptx
+*.zip
+*.pdf

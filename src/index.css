@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Colors used inside block SVG diagrams so they follow light/dark mode. */
+  --ink: #0f172a;
+  --muted: #475569;
+  --paper: #ffffff;
+  --line: #94a3b8;
+  --c1: #e11d48; /* roots / alerts */
+  --c2: #2563eb; /* trunks */
+  --c3: #16a34a; /* anterior divisions */
+  --c4: #9333ea; /* posterior divisions */
+  --c5: #d97706; /* cords / highlights */
+  --c6: #0d9488; /* teal accents */
+  --fill1: #fee2e2;
+  --fill2: #dbeafe;
+  --fill3: #dcfce7;
+  --fill4: #f3e8ff;
+  --fill5: #fef3c7;
+}
+
+.dark {
+  --ink: #f1f5f9;
+  --muted: #94a3b8;
+  --paper: #0f172a;
+  --line: #475569;
+  --c1: #fb7185;
+  --c2: #60a5fa;
+  --c3: #4ade80;
+  --c4: #c084fc;
+  --c5: #fbbf24;
+  --c6: #2dd4bf;
+  --fill1: #4c0519;
+  --fill2: #172554;
+  --fill3: #052e16;
+  --fill4: #3b0764;
+  --fill5: #451a03;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  overscroll-behavior-y: none;
+}
+
+.diagram svg {
+  width: 100%;
+  height: auto;
+  min-width: 560px;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
