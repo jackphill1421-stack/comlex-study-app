@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `opp/spinal-biomechanics-thoracic-lumbar` — OPP/F26 Intro to Spinal Biomechanics (batch 8 also did Postural Exam and the OPP/OMT/OMM glossary)
-- **Next in queue:** OPP techniques — `OPP/F26 Principles of Myofascial Release (MFR).pptx`, `OPP/F26 Soft Tissue- Thoracic and Lumbar .pptx`, `OPP/F26 MFR- Thoracic and Lumbar  (3).pptx`
-- **Then:** rest of OPP (MET series, articulatory, lymphatics, ribs, Spencer, AGR sequencing, 22 Things) or whichever course the user picks.
+- **Last completed lecture:** `opp/mfr-thoracic-and-lumbar` — OPP/F26 MFR- Thoracic and Lumbar (batch 9 also did Principles of MFR and Soft Tissue T/L). 22 blocks done.
+- **Next in queue:** finish the OPP MFR/soft-tissue group — `OPP/F26 MFR- Lumbosacral .pptx`, `OPP/Cervical MFR and ST F26.pptx`, `OPP/UE MFR and ST.pptx`
+- **Then:** OPP muscle energy group (History & Principles of MET + Thoracic, MET Lumbar, Cervical MET, Rib Dx & MET, MET UE + Spencer, MET LE), articulatory, lymphatics, AGR sequencing, 22 Things.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -47,11 +47,12 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 6: Muscles of the Shoulder, Pectoral Region & Breast, Joints of the Shoulder Region (finishes Upper Limb). Lecture discrepancies flagged: greater tubercle hits the "supraglenoid tubercle" at 90° (texts: acromion/arch); scapular rotation "around the coracoacromial ligament" (texts: AC joint/coracoclavicular ligament).
 - 2026-12-08 — Batch 7: OPP Philosophy of Osteopathic Medicine, Physiology of OMT, Palpation of Landmarks. Flags: lecture pairs spindle→MET and GTO→counterstrain (board sources: MET↔GTO/reciprocal inhibition, counterstrain↔spindle); TART "at least one" vs two; umbilicus/iliac crest levels.
 - 2026-12-08 — Batch 8: OPP Postural Exam (+scoliosis), Spinal Biomechanics T/L (Fryette, nomenclature, rule of 3s), OPP/OMT/OMM terminology glossary (PDF, no slides).
+- 2026-12-08 — Batch 9: OPP Principles of MFR, Soft Tissue T/L, MFR T/L (incl. thoracic inlet + Sibson's fascia). Flags: lecture calls Sibson's fascia "deep cervical fascia" (texts: suprapleural thickening of endothoracic fascia); lecture chart draws BLT/LAS across direct/indirect (many sources: indirect).
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 19 · Pending: 193
+**Total lectures: 212** · Completed: 22 · Pending: 190
 
 | Course | Lectures | Done |
 |---|---|---|
@@ -60,7 +61,7 @@ Read this first at the start of every session.
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
-| opp | 23 | 7 |
+| opp | 23 | 10 |
 | pop-health | 11 | 0 |
 
 
@@ -520,11 +521,11 @@ Read this first at the start of every session.
   <sub>Cervical MFR and ST F26.pptx</sub>
 - [ ] `opp/mfr-lumbosacral` — MFR- Lumbosacral  
   <sub>F26 MFR- Lumbosacral .pptx</sub>
-- [ ] `opp/mfr-thoracic-and-lumbar` — MFR- Thoracic and Lumbar  
+- [x] `opp/mfr-thoracic-and-lumbar` — MFR- Thoracic and Lumbar  
   <sub>F26 MFR- Thoracic and Lumbar  (3).pptx</sub>
-- [ ] `opp/principles-of-myofascial-release-mfr` — Principles of Myofascial Release (MFR)  
+- [x] `opp/principles-of-myofascial-release-mfr` — Principles of Myofascial Release (MFR)  
   <sub>F26 Principles of Myofascial Release (MFR).pptx</sub>
-- [ ] `opp/soft-tissue-thoracic-and-lumbar` — Soft Tissue- Thoracic and Lumbar  
+- [x] `opp/soft-tissue-thoracic-and-lumbar` — Soft Tissue- Thoracic and Lumbar  
   <sub>F26 Soft Tissue- Thoracic and Lumbar .pptx</sub>
 - [ ] `opp/ue-mfr-and-st` — UE MFR and ST  
   <sub>UE MFR and ST.pptx</sub>
