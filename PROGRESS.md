@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/joints-of-the-shoulder-region` — ANATOMY/UE 04 (Upper Limb group complete: UE 01–12 + Brachial Plexus)
-- **Next in queue:** OPP Foundations — `OPP/F26 Philosophy of Osteopathic Medicine - TW.pptx`, `OPP/KMP26 - Physiology of OMT.pptx`, `OPP/Palpation of Landmarks F26.pptx`
-- **Then:** more OPP (Postural Exam, Spinal Biomechanics, MFR/ST/MET series, Spencer) or whichever course the user picks.
+- **Last completed lecture:** `opp/palpation-of-landmarks` — OPP/Palpation of Landmarks F26.pptx (batch 7 also did Philosophy and Physiology of OMT)
+- **Next in queue:** OPP — `OPP/Postural Exam F26 - EW .pptx`, `OPP/F26 Intro to Spinal Biomechanics - Thoracic and Lumbar Regions EBW.pptx`, `OPP/OPP, OMT or OMM.pdf`
+- **Then:** OPP technique series (MFR, soft tissue, MET, articulatory, lymphatics, Spencer) or whichever course the user picks.
 - **Merging:** the user asked NOT to merge to `main` until much more content is done (saving Netlify credits). Keep pushing to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -45,11 +45,12 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 4: Posterior Forearm & Dorsal Hand, Upper Limb Joints.
 - 2026-12-08 — Batch 5: Peripheral Neuropathy in the UE, Upper Limb Intro.
 - 2026-12-08 — Batch 6: Muscles of the Shoulder, Pectoral Region & Breast, Joints of the Shoulder Region (finishes Upper Limb). Lecture discrepancies flagged: greater tubercle hits the "supraglenoid tubercle" at 90° (texts: acromion/arch); scapular rotation "around the coracoacromial ligament" (texts: AC joint/coracoclavicular ligament).
+- 2026-12-08 — Batch 7: OPP Philosophy of Osteopathic Medicine, Physiology of OMT, Palpation of Landmarks. Flags: lecture pairs spindle→MET and GTO→counterstrain (board sources: MET↔GTO/reciprocal inhibition, counterstrain↔spindle); TART "at least one" vs two; umbilicus/iliac crest levels.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 13 · Pending: 199
+**Total lectures: 212** · Completed: 16 · Pending: 196
 
 | Course | Lectures | Done |
 |---|---|---|
@@ -58,7 +59,7 @@ Read this first at the start of every session.
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
-| opp | 23 | 1 |
+| opp | 23 | 4 |
 | pop-health | 11 | 0 |
 
 
@@ -497,15 +498,15 @@ Read this first at the start of every session.
   <sub>22 Things to Know Now and Forever OPP.pdf</sub>
 - [ ] `opp/spinal-biomechanics-thoracic-lumbar` — Intro to Spinal Biomechanics - Thoracic & Lumbar  
   <sub>F26 Intro to Spinal Biomechanics - Thoracic and Lumbar Regions EBW.pptx</sub>
-- [ ] `opp/philosophy-of-osteopathic-medicine` — Philosophy of Osteopathic Medicine  
+- [x] `opp/philosophy-of-osteopathic-medicine` — Philosophy of Osteopathic Medicine  
   <sub>F26 Philosophy of Osteopathic Medicine - TW.pptx</sub>
 - [ ] `opp/sequencing-a-treatment-using-agr` — Sequencing a Treatment Using AGR  
   <sub>F26 Sequencing a Treatment Using AGR - EW.pptx</sub>
-- [ ] `opp/physiology-of-omt` — Physiology of OMT  
+- [x] `opp/physiology-of-omt` — Physiology of OMT  
   <sub>KMP26 - Physiology of OMT.pptx</sub>
 - [ ] `opp/opp-omt-or-omm` — OPP, OMT or OMM  
   <sub>OPP, OMT or OMM.pdf</sub>
-- [ ] `opp/palpation-of-landmarks` — Palpation of Landmarks  
+- [x] `opp/palpation-of-landmarks` — Palpation of Landmarks  
   <sub>Palpation of Landmarks F26.pptx</sub>
 - [ ] `opp/postural-exam` — Postural Exam  
   <sub>Postural Exam F26 - EW .pptx</sub>
