@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/arm-cubital-fossa` — ANATOMY/UE 07_ArmCubitalFossa (with voiceover).pptx
-- **Next in queue:** `anatomy/anterior-forearm` (UE 08), then `anatomy/palm` (UE 09), then `opp/history-and-principles-of-muscle-energy-and-thoracic-met`
-- **Upper Limb still pending:** UE 01 intro, UE 02 shoulder muscles, UE 03 pectoral region & breast, UE 04 shoulder joints, UE 08–12.
+- **Last completed lecture:** `anatomy/palm` — ANATOMY/UE 09_Palm (with voiceover).pptx
+- **Next in queue:** `anatomy/posterior-forearm-dorsal-hand` (UE 10), then `anatomy/upper-limb-joints` (UE 11), then `anatomy/understanding-peripheral-neuropathy-in-the-ue` (UE 12)
+- **Upper Limb still pending:** UE 01 intro, UE 02 shoulder muscles, UE 03 pectoral region & breast, UE 04 shoulder joints, UE 10–12.
 - **Queue plan:** finish the Upper Limb group in order (UE 01–12), interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
 ## Session checklist
@@ -40,15 +40,16 @@ Read this first at the start of every session.
 - 2026-12-08 — Initial build: Vite + React + Tailwind PWA (offline via vite-plugin-pwa), Library (by course / by system, pending lectures shown greyed), block study guide with accordions, slide images with zoom, inline SVG diagrams, Quiz Hub (block foundation/clinical quizzes, practice exam builder with course/system/lecture filters and pool filters, tutor/timed modes, strike-through, sentence highlighting, flags, review grid), SM-2-style spaced repetition with Due-today queue, Analytics (streak, accuracy, 7-day review forecast, mastery by course/system, missed queue, reported issues, export/import backup), dark mode, Netlify config.
 - 2026-12-08 — Lectures 1–2: Brachial Plexus, Somatic Dysfunction.
 - 2026-12-08 — Batch 2: Axilla, Arm & Cubital Fossa. User confirmed Netlify `dev` branch previews are on (previews are private; sign in to Netlify on the phone to view).
+- 2026-12-08 — Batch 3: Anterior Forearm, Palm.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 4 · Pending: 208
+**Total lectures: 212** · Completed: 6 · Pending: 206
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 3 |
+| anatomy | 52 | 5 |
 | fmm1 | 35 | 0 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
@@ -171,9 +172,9 @@ Read this first at the start of every session.
   <sub>UE 06_Brachial Plexus (with voiceover).pptx</sub>
 - [x] `anatomy/arm-cubital-fossa` — Arm Cubital Fossa  
   <sub>UE 07_ArmCubitalFossa (with voiceover).pptx</sub>
-- [ ] `anatomy/anterior-forearm` — Anterior Forearm  
+- [x] `anatomy/anterior-forearm` — Anterior Forearm  
   <sub>UE 08_AnteriorForearm (with voiceover).pptx</sub>
-- [ ] `anatomy/palm` — Palm  
+- [x] `anatomy/palm` — Palm  
   <sub>UE 09_Palm (with voiceover).pptx</sub>
 - [ ] `anatomy/posterior-forearm-dorsal-hand` — Posterior Forearm Dorsal Hand  
   <sub>UE 10_PosteriorForearmDorsalHand (with voiceover) (1).pptx</sub>
