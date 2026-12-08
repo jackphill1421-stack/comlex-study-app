@@ -64,6 +64,18 @@ export const SYSTEMS = [
 
 export const BLOCKS = [
   {
+    id: 'anatomy/upper-limb-intro',
+    course: 'anatomy',
+    group: 'upper-limb',
+    title: 'Upper Limb Intro & Conceptual Overview',
+    lecturer: 'Kamal Abouzaid, MD, PhD',
+    source: 'ANATOMY/UE 01_IntroConceptualOverveiw (with voiceover).pptx',
+    systems: ['Musculoskeletal', 'Nervous', 'Cardiovascular'],
+    discipline: 'Gross Anatomy',
+    added: '2026-12-08',
+    load: () => import('./blocks/anatomy/upper-limb-intro.js'),
+  },
+  {
     id: 'anatomy/axilla',
     course: 'anatomy',
     group: 'upper-limb',
@@ -134,6 +146,18 @@ export const BLOCKS = [
     discipline: 'Gross Anatomy',
     added: '2026-12-08',
     load: () => import('./blocks/anatomy/upper-limb-joints.js'),
+  },
+  {
+    id: 'anatomy/understanding-peripheral-neuropathy-in-the-ue',
+    course: 'anatomy',
+    group: 'upper-limb',
+    title: 'Peripheral Neuropathy in the UE',
+    lecturer: 'Kamal Abouzaid, MD, PhD',
+    source: 'ANATOMY/UE 12_Understanding Peripheral Neuropathy in the UE (with voiceover) (1).pptx',
+    systems: ['Nervous', 'Musculoskeletal'],
+    discipline: 'Gross Anatomy',
+    added: '2026-12-08',
+    load: () => import('./blocks/anatomy/understanding-peripheral-neuropathy-in-the-ue.js'),
   },
   {
     id: 'anatomy/brachial-plexus',

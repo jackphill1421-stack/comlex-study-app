@@ -4,10 +4,10 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/upper-limb-joints` — ANATOMY/UE 11_Joints (with voiceover).pptx
-- **Next in queue:** `anatomy/understanding-peripheral-neuropathy-in-the-ue` (UE 12), then `anatomy/upper-limb-intro` (UE 01), then `anatomy/muscles-of-the-shoulder` (UE 02)
-- **Upper Limb still pending:** UE 01 intro, UE 02 shoulder muscles, UE 03 pectoral region & breast, UE 04 shoulder joints, UE 12.
-- **Queue plan:** finish the Upper Limb group in order (UE 01–12), interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
+- **Last completed lecture:** `anatomy/understanding-peripheral-neuropathy-in-the-ue` — ANATOMY/UE 12 (and UE 01 intro in the same batch)
+- **Next in queue:** `anatomy/muscles-of-the-shoulder` (UE 02), `anatomy/pectoral-region-breast` (UE 03), `anatomy/joints-of-the-shoulder-region` (UE 04) — finishes Upper Limb
+- **Then:** OPP Foundations (`opp/philosophy-of-osteopathic-medicine`, `opp/physiology-of-omt`, `opp/palpation-of-landmarks`, ...) or whichever course the user picks.
+- **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
 ## Session checklist
 
@@ -42,15 +42,16 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 2: Axilla, Arm & Cubital Fossa. User confirmed Netlify `dev` branch previews are on (previews are private; sign in to Netlify on the phone to view).
 - 2026-12-08 — Batch 3: Anterior Forearm, Palm.
 - 2026-12-08 — Batch 4: Posterior Forearm & Dorsal Hand, Upper Limb Joints.
+- 2026-12-08 — Batch 5: Peripheral Neuropathy in the UE, Upper Limb Intro.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 8 · Pending: 204
+**Total lectures: 212** · Completed: 10 · Pending: 202
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 7 |
+| anatomy | 52 | 9 |
 | fmm1 | 35 | 0 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
@@ -159,7 +160,7 @@ Read this first at the start of every session.
 
 ### anatomy / upper-limb
 
-- [ ] `anatomy/upper-limb-intro` — Upper Limb Intro & Conceptual Overview  
+- [x] `anatomy/upper-limb-intro` — Upper Limb Intro & Conceptual Overview  
   <sub>UE 01_IntroConceptualOverveiw (with voiceover).pptx</sub>
 - [ ] `anatomy/muscles-of-the-shoulder` — Muscles of The Shoulder  
   <sub>UE 02_Muscles of The Shoulder (with voiceover).pptx</sub>
@@ -181,7 +182,7 @@ Read this first at the start of every session.
   <sub>UE 10_PosteriorForearmDorsalHand (with voiceover) (1).pptx</sub>
 - [x] `anatomy/upper-limb-joints` — Upper Limb Joints (Elbow, Wrist, Hand)  
   <sub>UE 11_Joints (with voiceover).pptx</sub>
-- [ ] `anatomy/understanding-peripheral-neuropathy-in-the-ue` — Understanding Peripheral Neuropathy in the UE  
+- [x] `anatomy/understanding-peripheral-neuropathy-in-the-ue` — Understanding Peripheral Neuropathy in the UE  
   <sub>UE 12_Understanding Peripheral Neuropathy in the UE (with voiceover) (1).pptx</sub>
 
 ### fmm1 / biochemistry
