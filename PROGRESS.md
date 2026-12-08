@@ -4,9 +4,10 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/understanding-peripheral-neuropathy-in-the-ue` — ANATOMY/UE 12 (and UE 01 intro in the same batch)
-- **Next in queue:** `anatomy/muscles-of-the-shoulder` (UE 02), `anatomy/pectoral-region-breast` (UE 03), `anatomy/joints-of-the-shoulder-region` (UE 04) — finishes Upper Limb
-- **Then:** OPP Foundations (`opp/philosophy-of-osteopathic-medicine`, `opp/physiology-of-omt`, `opp/palpation-of-landmarks`, ...) or whichever course the user picks.
+- **Last completed lecture:** `anatomy/joints-of-the-shoulder-region` — ANATOMY/UE 04 (Upper Limb group complete: UE 01–12 + Brachial Plexus)
+- **Next in queue:** OPP Foundations — `OPP/F26 Philosophy of Osteopathic Medicine - TW.pptx`, `OPP/KMP26 - Physiology of OMT.pptx`, `OPP/Palpation of Landmarks F26.pptx`
+- **Then:** more OPP (Postural Exam, Spinal Biomechanics, MFR/ST/MET series, Spencer) or whichever course the user picks.
+- **Merging:** the user asked NOT to merge to `main` until much more content is done (saving Netlify credits). Keep pushing to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
 ## Session checklist
@@ -43,15 +44,16 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 3: Anterior Forearm, Palm.
 - 2026-12-08 — Batch 4: Posterior Forearm & Dorsal Hand, Upper Limb Joints.
 - 2026-12-08 — Batch 5: Peripheral Neuropathy in the UE, Upper Limb Intro.
+- 2026-12-08 — Batch 6: Muscles of the Shoulder, Pectoral Region & Breast, Joints of the Shoulder Region (finishes Upper Limb). Lecture discrepancies flagged: greater tubercle hits the "supraglenoid tubercle" at 90° (texts: acromion/arch); scapular rotation "around the coracoacromial ligament" (texts: AC joint/coracoclavicular ligament).
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 10 · Pending: 202
+**Total lectures: 212** · Completed: 13 · Pending: 199
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 9 |
+| anatomy | 52 | 12 |
 | fmm1 | 35 | 0 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
@@ -162,11 +164,11 @@ Read this first at the start of every session.
 
 - [x] `anatomy/upper-limb-intro` — Upper Limb Intro & Conceptual Overview  
   <sub>UE 01_IntroConceptualOverveiw (with voiceover).pptx</sub>
-- [ ] `anatomy/muscles-of-the-shoulder` — Muscles of The Shoulder  
+- [x] `anatomy/muscles-of-the-shoulder` — Muscles of The Shoulder  
   <sub>UE 02_Muscles of The Shoulder (with voiceover).pptx</sub>
-- [ ] `anatomy/pectoral-region-breast` — Pectoral Region & Breast  
+- [x] `anatomy/pectoral-region-breast` — Pectoral Region & Breast  
   <sub>UE 03_Pectoral Region & Breast (with voiceover).pptx</sub>
-- [ ] `anatomy/joints-of-the-shoulder-region` — Joints of the shoulder region  
+- [x] `anatomy/joints-of-the-shoulder-region` — Joints of the shoulder region  
   <sub>UE 04_Joints of the shoulder region (with voiceover).pptx</sub>
 - [x] `anatomy/axilla` — Axilla  
   <sub>UE 05_Axilla (with voiceover).pptx</sub>
