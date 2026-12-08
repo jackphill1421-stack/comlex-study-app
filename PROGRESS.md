@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `opp/ue-mfr-and-st` — OPP/UE MFR and ST.pptx (batch 10 also did MFR Lumbosacral and Cervical MFR & ST). 25 blocks done; MFR/soft-tissue group complete.
-- **Next in queue:** OPP muscle energy group — `OPP/F26 History and Principles of Muscle Energy and Thoracic MET - EW.pptx`, `OPP/KMP - MET Lumbar-1 (1).pptx`, `OPP/S26 Cervical MET Canvas (1).pptx`
-- **Then:** Rib Dx & MET, MET UE + Spencer, MET LE; articulatory, lymphatics, AGR sequencing, 22 Things. Next merge at ~50 blocks.
+- **Last completed lecture:** `opp/cervical-met` — OPP/S26 Cervical MET Canvas (batch 11 also did MET History/Principles + Thoracic and MET Lumbar). 28 blocks done.
+- **Next in queue:** finish OPP muscle energy — `OPP/KMP - Rib Diagnosis and Muscle Energy Technique (1).pptx`, `OPP/Muscle Energy Upper Extremity and Spencer Technique-1 (1).pptx`, `OPP/F26 - MET Lower Extremity - TW.pptx`
+- **Then:** OPP articulatory, lymphatics, AGR sequencing, 22 Things (finishes OPP at 32), then another course. Next merge at ~50 blocks.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -49,11 +49,12 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 8: OPP Postural Exam (+scoliosis), Spinal Biomechanics T/L (Fryette, nomenclature, rule of 3s), OPP/OMT/OMM terminology glossary (PDF, no slides).
 - 2026-12-08 — Batch 9: OPP Principles of MFR, Soft Tissue T/L, MFR T/L (incl. thoracic inlet + Sibson's fascia). Flags: lecture calls Sibson's fascia "deep cervical fascia" (texts: suprapleural thickening of endothoracic fascia); lecture chart draws BLT/LAS across direct/indirect (many sources: indirect).
 - 2026-12-08 — Batch 10: OPP MFR Lumbosacral (+ SI decompression, respiratory sacral motion), Cervical MFR & ST (barriers, position of danger, VA test, 5 ST techniques), UE MFR & ST (scapular/shoulder MFR, forearm/IOM, carpal tunnel, epicondylitis, levator). Flag: lecture lumps Guyon's canal into cubital tunnel.
+- 2026-12-08 — Batch 11: OPP MET History/Principles + Thoracic (types, forces, PIR vs RI, steps, errors, T1–12 examples), MET Lumbar (LBP workup, spondylolysis/listhesis, segmental dx, sphinx, seated + lateral recumbent), Cervical MET (OA/AA/C2–7 mechanics, testing, AA/C3/OA treatments, safety). Flag: lecture attributes PIR to a refractory period; boards = GTO.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 25 · Pending: 187
+**Total lectures: 212** · Completed: 28 · Pending: 184
 
 | Course | Lectures | Done |
 |---|---|---|
@@ -62,7 +63,7 @@ Read this first at the start of every session.
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
-| opp | 23 | 13 |
+| opp | 23 | 16 |
 | pop-health | 11 | 0 |
 
 
@@ -535,15 +536,15 @@ Read this first at the start of every session.
 
 - [ ] `opp/met-lower-extremity` — MET Lower Extremity  
   <sub>F26 - MET Lower Extremity - TW.pptx</sub>
-- [ ] `opp/history-and-principles-of-muscle-energy-and-thoracic-met` — History and Principles of Muscle Energy and Thoracic MET  
+- [x] `opp/history-and-principles-of-muscle-energy-and-thoracic-met` — History and Principles of Muscle Energy and Thoracic MET  
   <sub>F26 History and Principles of Muscle Energy and Thoracic MET - EW.pptx</sub>
-- [ ] `opp/met-lumbar` — MET Lumbar  
+- [x] `opp/met-lumbar` — MET Lumbar  
   <sub>KMP - MET Lumbar-1 (1).pptx</sub>
 - [ ] `opp/rib-diagnosis-and-muscle-energy-technique` — Rib Diagnosis and Muscle Energy Technique  
   <sub>KMP - Rib Diagnosis and Muscle Energy Technique (1).pptx</sub>
 - [ ] `opp/met-upper-extremity-spencer` — Muscle Energy Upper Extremity & Spencer Technique  
   <sub>Muscle Energy Upper Extremity and Spencer Technique-1 (1).pptx</sub>
-- [ ] `opp/cervical-met` — Cervical MET  
+- [x] `opp/cervical-met` — Cervical MET  
   <sub>S26 Cervical MET Canvas (1).pptx</sub>
 
 ### pop-health / pop-health
