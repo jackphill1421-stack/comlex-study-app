@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/anterior-compartment-of-the-thigh` — ANATOMY/02_Anterior Compartment of The Thigh (with voiceover).pptx (batch 14 also did OPP 22 Things, finishing OPP, and Lower Limb Organization). 37 blocks done.
-- **Next in queue:** ANATOMY Lower Limb continues — `ANATOMY/03_Medial Compartment of The Thigh (with voiceover).pptx`, `ANATOMY/04_Gluteal Region (with voiceover).pptx`, `ANATOMY/05_PosteriorThighPoplitealFossa (with voiceover).pptx`
-- **Then:** 06 Posterior Leg, 07 Sole of Foot, 08 Anterior & Lateral Leg/Dorsum, 09 Hip Joint, 10 Knee Joint, 11 Ankle & Foot Joints. Next merge at ~50 blocks (13 more).
+- **Last completed lecture:** `anatomy/posterior-thigh-popliteal-fossa` — ANATOMY/05_PosteriorThighPoplitealFossa (with voiceover).pptx (batch 15 also did 03 Medial Compartment and 04 Gluteal Region). 40 blocks done.
+- **Next in queue:** `ANATOMY/06_PosteriorLeg (with voiceover).pptx`, `ANATOMY/07_SoleOfFoot (with voiceover).pptx`, `ANATOMY/08_Anterior&LateralLegAndDorsumFoot (with voiceover).pptx`
+- **Then:** 09 Hip Joint, 10 Knee Joint, 11 Ankle & Foot Joints (finishes Lower Limb). Next merge at ~50 blocks (10 more).
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -53,15 +53,16 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 12: OPP Rib Diagnosis & MET (pump/bucket/caliper, naming, BITE, active vs passive testing, landmarks, exhalation MET by muscle, inhalation respiratory assist), MET Upper Extremity + Spencer (radial head, wrist, SC/AC in scaption, neuro screen, EF CARP), MET Lower Extremity (contraindications/forces, hip incl. prone rotation, hamstrings/quads, tibia, talus, fibular head, navicular/cuboid, sprain chain to sacrum). Flags: LE slide labels the hip ER-SD barrier "external" (should be internal); rib muscle ranges (serratus 6–8 vs 6–10 technique); UE practice case has no answer key.
 - 2026-12-08 — Batch 13: OPP Articulatory C/T/L (principles, absolute vs relative CI, VA test, ROM monitoring, levers/translation/fulcrum placement, seated/recumbent/prone/cervical techniques), Lymphatics (physiology, ducts/territories, flow mechanisms, inlet-first sequence, CI, releases, pumps with rates), AGR Sequencing (Stiles, tensegrity, Principle III, screen band patterns, vertebra vs rib, flexion tests, HIPLSIT). Flag: lecture puts the left lower lobe in the right lymphatic duct territory.
 - 2026-12-08 — Batch 14: OPP 22 Things (history timeline, tenets verbatim, OMT complaints/values, five models) — OPP course complete (23/23); ANATOMY Lower Limb 01 Organization (limb rotation, dermatomes, saphenous veins, perforators/varicose/DVT, inguinal nodes, fascia lata/IT tract/saphenous opening, compartments) and 02 Anterior Thigh (cutaneous nn./meralgia, femoral triangle/sheath/canal/ring, femoral hernia + corona mortis, muscles, psoas abscess, patellar stability/fracture, Osgood-Schlatter, femoral a./profunda/nerve block).
+- 2026-12-08 — Batch 15: ANATOMY LL 03 Medial Compartment (adductors, composite adductor magnus, obturator n./a., hip→knee referred pain, adductor canal + block, neurectomy/tenotomy), 04 Gluteal Region (cluneal nn., glutei, short rotators, piriformis key, Trendelenburg/lurching/gluteus maximus gait, IM injection zone, trochanteric vs cruciate anastomosis, sciatic n./block, piriformis syndrome), 05 Posterior Thigh/Popliteal Fossa (true hamstring criteria, pes anserinus/bursitis, avulsion, fossa boundaries/layers, popliteal a. aneurysm, tibial vs common fibular, popliteal nodes).
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 37 · Pending: 175
+**Total lectures: 212** · Completed: 40 · Pending: 172
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 14 |
+| anatomy | 52 | 17 |
 | fmm1 | 35 | 0 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
@@ -132,11 +133,11 @@ Read this first at the start of every session.
   <sub>01_LowerLimbOrganization (with voiceover) (1).pptx</sub>
 - [x] `anatomy/anterior-compartment-of-the-thigh` — Anterior Compartment of The Thigh  
   <sub>02_Anterior Compartment of The Thigh (with voiceover).pptx</sub>
-- [ ] `anatomy/medial-compartment-of-the-thigh` — Medial Compartment of The Thigh  
+- [x] `anatomy/medial-compartment-of-the-thigh` — Medial Compartment of The Thigh  
   <sub>03_Medial Compartment of The Thigh (with voiceover).pptx</sub>
-- [ ] `anatomy/gluteal-region` — Gluteal Region  
+- [x] `anatomy/gluteal-region` — Gluteal Region  
   <sub>04_Gluteal Region (with voiceover).pptx</sub>
-- [ ] `anatomy/posterior-thigh-popliteal-fossa` — Posterior Thigh Popliteal Fossa  
+- [x] `anatomy/posterior-thigh-popliteal-fossa` — Posterior Thigh Popliteal Fossa  
   <sub>05_PosteriorThighPoplitealFossa (with voiceover).pptx</sub>
 - [ ] `anatomy/posterior-leg` — Posterior Leg  
   <sub>06_PosteriorLeg (with voiceover).pptx</sub>
