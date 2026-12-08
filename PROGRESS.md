@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/posterior-thigh-popliteal-fossa` — ANATOMY/05_PosteriorThighPoplitealFossa (with voiceover).pptx (batch 15 also did 03 Medial Compartment and 04 Gluteal Region). 40 blocks done.
-- **Next in queue:** `ANATOMY/06_PosteriorLeg (with voiceover).pptx`, `ANATOMY/07_SoleOfFoot (with voiceover).pptx`, `ANATOMY/08_Anterior&LateralLegAndDorsumFoot (with voiceover).pptx`
-- **Then:** 09 Hip Joint, 10 Knee Joint, 11 Ankle & Foot Joints (finishes Lower Limb). Next merge at ~50 blocks (10 more).
+- **Last completed lecture:** `anatomy/anterior-lateral-leg-and-dorsum-foot` — ANATOMY/08_Anterior&LateralLegAndDorsumFoot (with voiceover).pptx (batch 16 also did 06 Posterior Leg and 07 Sole of Foot). 43 blocks done.
+- **Next in queue:** `ANATOMY/09_Hip Joint (with voiceover).pptx`, `ANATOMY/10_KneeJoint (with voiceover).pptx`, `ANATOMY/11_Ankle&FootJoints (with voiceover).pptx` (finishes Lower Limb at 46 blocks)
+- **Then:** next anatomy group (e.g., Back & Vertebral Column or Thorax). Offer the ~50-block merge to `main` when the count reaches about 49–50.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -54,15 +54,16 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 13: OPP Articulatory C/T/L (principles, absolute vs relative CI, VA test, ROM monitoring, levers/translation/fulcrum placement, seated/recumbent/prone/cervical techniques), Lymphatics (physiology, ducts/territories, flow mechanisms, inlet-first sequence, CI, releases, pumps with rates), AGR Sequencing (Stiles, tensegrity, Principle III, screen band patterns, vertebra vs rib, flexion tests, HIPLSIT). Flag: lecture puts the left lower lobe in the right lymphatic duct territory.
 - 2026-12-08 — Batch 14: OPP 22 Things (history timeline, tenets verbatim, OMT complaints/values, five models) — OPP course complete (23/23); ANATOMY Lower Limb 01 Organization (limb rotation, dermatomes, saphenous veins, perforators/varicose/DVT, inguinal nodes, fascia lata/IT tract/saphenous opening, compartments) and 02 Anterior Thigh (cutaneous nn./meralgia, femoral triangle/sheath/canal/ring, femoral hernia + corona mortis, muscles, psoas abscess, patellar stability/fracture, Osgood-Schlatter, femoral a./profunda/nerve block).
 - 2026-12-08 — Batch 15: ANATOMY LL 03 Medial Compartment (adductors, composite adductor magnus, obturator n./a., hip→knee referred pain, adductor canal + block, neurectomy/tenotomy), 04 Gluteal Region (cluneal nn., glutei, short rotators, piriformis key, Trendelenburg/lurching/gluteus maximus gait, IM injection zone, trochanteric vs cruciate anastomosis, sciatic n./block, piriformis syndrome), 05 Posterior Thigh/Popliteal Fossa (true hamstring criteria, pes anserinus/bursitis, avulsion, fossa boundaries/layers, popliteal a. aneurysm, tibial vs common fibular, popliteal nodes).
+- 2026-12-08 — Batch 16: ANATOMY LL 06 Posterior Leg (cutaneous nn., shin splints, triceps surae + soleus pump, Achilles tendinitis/rupture/tennis leg, deep calf, posterior tibial a., tarsal tunnel), 07 Sole of Foot (cutaneous, plantar fasciitis/spur, 4 layers + LAFF, plantar arch, Morton neuroma vs syndrome, arches, flexible vs rigid pes planus), 08 Anterior & Lateral Leg/Dorsum (extensor/fibular retinacula orders, dorsalis pedis, fibular n. lesions/steppage vs slap gait, 5th MT avulsion vs Jones, anterior compartment syndrome, necrotizing fasciitis). Flag: superior retinaculum order (EHL lateral) differs from the ankle mnemonic (EHL second) by level.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 40 · Pending: 172
+**Total lectures: 212** · Completed: 43 · Pending: 169
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 17 |
+| anatomy | 52 | 20 |
 | fmm1 | 35 | 0 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
@@ -139,11 +140,11 @@ Read this first at the start of every session.
   <sub>04_Gluteal Region (with voiceover).pptx</sub>
 - [x] `anatomy/posterior-thigh-popliteal-fossa` — Posterior Thigh Popliteal Fossa  
   <sub>05_PosteriorThighPoplitealFossa (with voiceover).pptx</sub>
-- [ ] `anatomy/posterior-leg` — Posterior Leg  
+- [x] `anatomy/posterior-leg` — Posterior Leg  
   <sub>06_PosteriorLeg (with voiceover).pptx</sub>
-- [ ] `anatomy/sole-of-foot` — Sole Of Foot  
+- [x] `anatomy/sole-of-foot` — Sole Of Foot  
   <sub>07_SoleOfFoot (with voiceover).pptx</sub>
-- [ ] `anatomy/anterior-lateral-leg-and-dorsum-foot` — Anterior&Lateral Leg And Dorsum Foot  
+- [x] `anatomy/anterior-lateral-leg-and-dorsum-foot` — Anterior&Lateral Leg And Dorsum Foot  
   <sub>08_Anterior&LateralLegAndDorsumFoot (with voiceover).pptx</sub>
 - [ ] `anatomy/hip-joint` — Hip Joint  
   <sub>09_Hip Joint (with voiceover).pptx</sub>
