@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `opp/met-lower-extremity` — OPP/F26 - MET Lower Extremity - TW.pptx (batch 12 also did Rib Diagnosis & MET and MET Upper Extremity + Spencer). 31 blocks done.
-- **Next in queue:** `OPP/F26 Articulatory - Cervical, Thoracic and Lumbar -Updated-1-1-1 (1).pptx`, `OPP/KMP - Lymphatics (1).pptx`, `OPP/F26 Sequencing a Treatment Using AGR - EW.pptx`
-- **Then:** `OPP/22 Things to Know Now and Forever OPP.pdf` (finishes OPP at 32), then another course. Next merge at ~50 blocks.
+- **Last completed lecture:** `opp/sequencing-a-treatment-using-agr` — OPP/F26 Sequencing a Treatment Using AGR - EW.pptx (batch 13 also did Articulatory and Lymphatics). 34 blocks done.
+- **Next in queue:** `OPP/22 Things to Know Now and Forever OPP.pdf` (the last OPP lecture), then start the next course (ANATOMY Lower Limb suggested).
+- **Then:** continue course by course. Next merge at ~50 blocks (16 more).
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -51,11 +51,12 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 10: OPP MFR Lumbosacral (+ SI decompression, respiratory sacral motion), Cervical MFR & ST (barriers, position of danger, VA test, 5 ST techniques), UE MFR & ST (scapular/shoulder MFR, forearm/IOM, carpal tunnel, epicondylitis, levator). Flag: lecture lumps Guyon's canal into cubital tunnel.
 - 2026-12-08 — Batch 11: OPP MET History/Principles + Thoracic (types, forces, PIR vs RI, steps, errors, T1–12 examples), MET Lumbar (LBP workup, spondylolysis/listhesis, segmental dx, sphinx, seated + lateral recumbent), Cervical MET (OA/AA/C2–7 mechanics, testing, AA/C3/OA treatments, safety). Flag: lecture attributes PIR to a refractory period; boards = GTO.
 - 2026-12-08 — Batch 12: OPP Rib Diagnosis & MET (pump/bucket/caliper, naming, BITE, active vs passive testing, landmarks, exhalation MET by muscle, inhalation respiratory assist), MET Upper Extremity + Spencer (radial head, wrist, SC/AC in scaption, neuro screen, EF CARP), MET Lower Extremity (contraindications/forces, hip incl. prone rotation, hamstrings/quads, tibia, talus, fibular head, navicular/cuboid, sprain chain to sacrum). Flags: LE slide labels the hip ER-SD barrier "external" (should be internal); rib muscle ranges (serratus 6–8 vs 6–10 technique); UE practice case has no answer key.
+- 2026-12-08 — Batch 13: OPP Articulatory C/T/L (principles, absolute vs relative CI, VA test, ROM monitoring, levers/translation/fulcrum placement, seated/recumbent/prone/cervical techniques), Lymphatics (physiology, ducts/territories, flow mechanisms, inlet-first sequence, CI, releases, pumps with rates), AGR Sequencing (Stiles, tensegrity, Principle III, screen band patterns, vertebra vs rib, flexion tests, HIPLSIT). Flag: lecture puts the left lower lobe in the right lymphatic duct territory.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 31 · Pending: 181
+**Total lectures: 212** · Completed: 34 · Pending: 178
 
 | Course | Lectures | Done |
 |---|---|---|
@@ -64,7 +65,7 @@ Read this first at the start of every session.
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
-| opp | 23 | 19 |
+| opp | 23 | 22 |
 | pop-health | 11 | 0 |
 
 
@@ -492,9 +493,9 @@ Read this first at the start of every session.
 
 ### opp / articulatory-lymphatics
 
-- [ ] `opp/articulatory-cervical-thoracic-lumbar` — Articulatory - Cervical, Thoracic & Lumbar  
+- [x] `opp/articulatory-cervical-thoracic-lumbar` — Articulatory - Cervical, Thoracic & Lumbar  
   <sub>F26 Articulatory - Cervical, Thoracic and Lumbar -Updated-1-1-1 (1).pptx</sub>
-- [ ] `opp/lymphatics` — Lymphatics  
+- [x] `opp/lymphatics` — Lymphatics  
   <sub>KMP - Lymphatics (1).pptx</sub>
 
 ### opp / foundations
@@ -505,7 +506,7 @@ Read this first at the start of every session.
   <sub>F26 Intro to Spinal Biomechanics - Thoracic and Lumbar Regions EBW.pptx</sub>
 - [x] `opp/philosophy-of-osteopathic-medicine` — Philosophy of Osteopathic Medicine  
   <sub>F26 Philosophy of Osteopathic Medicine - TW.pptx</sub>
-- [ ] `opp/sequencing-a-treatment-using-agr` — Sequencing a Treatment Using AGR  
+- [x] `opp/sequencing-a-treatment-using-agr` — Sequencing a Treatment Using AGR  
   <sub>F26 Sequencing a Treatment Using AGR - EW.pptx</sub>
 - [x] `opp/physiology-of-omt` — Physiology of OMT  
   <sub>KMP26 - Physiology of OMT.pptx</sub>
