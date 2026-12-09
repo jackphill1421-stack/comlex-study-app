@@ -4,10 +4,10 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm1/resting-membrane-potential-excitable-membranes` — FMM1/Physiology.zip/PHY#3 - Resting membrane potential, excitable membranes Fall 2026 DSR.pptx (batch 35 also did PHY#1 and PHY#2). 98 blocks done; ANATOMY complete (75); FMM1 Biochemistry complete (14); FMM1 Histology complete (6); FMM1 Physiology 3 of 7.
-- **Next in queue:** FMM1/Physiology.zip/PHY#5 -  Autonomic Nervous System.pptx → `fmm1/autonomic-nervous-system`, then PHY#6 - Skeletal muscle → `fmm1/skeletal-muscle`, PHY#7 - Smooth muscle → `fmm1/smooth-muscle`, and Visceral (autonomic) nervous system overview (Wednesday 8-19 1pm) → `fmm1/visceral-autonomic-nervous-system-overview` (no PHY#4 in the zip). Physiology zip is unzipped at `/home/claude/work/zip/fmm1phys/` (re-stage `FMM1/Physiology_export (1).zip` in a new session). Manifest source convention: `FMM1/Physiology.zip/<file name>`, group `physiology`, discipline `Physiology`. **Use the block ids already listed in the inventory below.**
-- **Then:** FMM1 Physiology, Genetics, then FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08); the user wants the next merge near ~100 blocks (2026-12-09: confirmed wait) — offer it at ~99–100. Image-cache fix and answer-choice shuffle (2026-12-09) are on `dev` and reach the home-screen app at that merge.
-- **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
+- **Last completed lecture:** `fmm1/smooth-muscle` — FMM1/Physiology.zip/PHY#7 - Smooth muscle DSR OMS Fall 2026.pptx (batch 36 also did PHY#5 ANS and PHY#6 Skeletal muscle). 101 blocks done; ANATOMY complete (75); FMM1 Biochemistry complete (14); FMM1 Histology complete (6); FMM1 Physiology 6 of 7.
+- **Next in queue:** FMM1/Physiology.zip/Visceral (autonomic) nervous system overview (Wednesday 8-19 1pm).pptx → `fmm1/visceral-autonomic-nervous-system-overview` (last FMM1 Physiology lecture), then FMM1 Genetics (Genetics_export (1).zip; see inventory). Physiology zip is unzipped at `/home/claude/work/zip/fmm1phys/` (re-stage `FMM1/Physiology_export (1).zip` in a new session). Manifest source convention: `FMM1/Physiology.zip/<file name>`, group `physiology`, discipline `Physiology`. **Use the block ids already listed in the inventory below.**
+- **Then:** FMM1 Genetics, then FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08) and at 101 blocks (2026-12-09, after Batch 36); merge again about every 50 blocks (~150) or when the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
+- **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: 101 blocks (2026-12-09). When the completed count reaches ~150, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
 ## Session checklist
@@ -77,16 +77,17 @@ Read this first at the start of every session.
 - 2026-12-09 — Batch 33: Epithelium I (Friedlander: classification SVG by layers and top-layer shape, surface/lining vs glands, exocrine vs endocrine, merocrine/apocrine/holocrine, goblet cells, 23 slides); Epithelium II (junction map SVG with blistering diseases, surface specializations, organelles as seen in epithelium, ribosomopathy table, immunostain pattern SVG, methotrexate/leucovorin case told without the autopsy photos or pejorative wording, 19 slides); Connective Tissue (CT spectrum SVG, resident vs wandering cells, fibers and ground substance, CT types table, collagen I–IV, stroma/parenchyma, OPP section on fascia/strain/sprain with one omm question, 23 slides; skipped the tattoo arm photo). Flags: death-cap toxin acts on RNA pol II, not ribosomes; Diamond-Blackfan is not a mild anemia and Shwachman-Diamond's key cytopenia is neutropenia; friction blisters split within the epidermis, not at the BM; desmosine is the elastin cross-link, not the source of stretch or the yellow color; stretching before exercise isn't shown to prevent strains/sprains.
 - 2026-12-09 — Batch 34: Cartilage and Bone (Friedlander, PDF: cartilage-types SVG, matrix table, territorial/isogenous terms, appositional vs interstitial growth, synovium A/B cells, compact/spongy, lamellar vs woven, osteon + cutting-cone SVG, bone cells, osteoclast mechanism, Gla proteins, intramembranous vs endochondral, growth plate zones, periosteum/Sharpey fibers; disc OMM callout and one omm question; 29 slides); Muscle (Friedlander, PDF: three-type comparison table, sarcomere relaxed/contracted SVG, wrappings SVG, T-tubules/triads, satellite cells, spindles vs GTO with counterstrain/muscle energy OMM callout and one omm question, fiber types and type grouping, cardiac intercalated discs/ARVC, smooth muscle dense bodies/calmodulin, myometrium; 28 slides). Flags: MACI chondrocyte implantation is FDA-approved, not preclinical; cement lines are reversal lines; periosteum isn't made by surface osteoblasts; mineral is ~65–70% of dry weight (lecture 80%); A/I = anisotropic/isotropic; titin anchors myosin, not actin; hypertrophy adds satellite-cell nuclei; lipofuscin is a lipid-peroxidation wear-and-tear pigment; caveolae aren't the smooth muscle SR; loss of venous tone causes distributive shock, not instant death.
 - 2026-12-09 — Batch 35: FMM1 Physiology begins. PHY#1 Homeostasis & Fluid Compartments (F. Johnson: feedback/feedforward SVG, local vs systemic control, osmosis/osmolarity, osmolal gap, 60-40-20 compartments SVG with the two membranes, Darrow-Yannet table, Starling/edema, lymphatic OMM callout; 2 omm questions); PHY#2 Transmembrane Signaling & Transport (R. & F. Johnson: receptor-family table, Gs/Gi/Gq SVG, G-protein receptor table, insulin RTK, JAK-STAT, transport-protein classes, carrier kinetics and renal glucose Tm, passive vs active transport SVG, digoxin, ORS); PHY#3 Resting Membrane Potential & APs (F. Johnson: Nernst, equilibrium-potential number line SVG, GHK, K⁺ and Ca²⁺ effects on excitability, AP + Na⁺ channel states SVG, refractory periods, local anesthetics, facilitated-segment OMM callout, 1 omm question). Mostly textbook-figure slides, so few slide images (6/12/9). Flags: GPCRs are ~⅓ of drugs (lecture: half); renal glucose threshold/Tm quoted as 250/350 (boards ~180–200/~375).
+- 2026-12-09 — Batch 36: PHY#5 Autonomic Nervous System (R. Johnson: divisions, transmitter/receptor table, adrenergic receptor table, epi vs NE hemodynamics, cholinergic receptors and toxidromes, adrenal medulla, catecholamine synthesis/breakdown SVG, pheochromocytoma; skipped cartoon fight-or-flight figures; 1 omm question); PHY#6 Skeletal Muscle (F. Johnson: NMJ, safety factor/myasthenia, NMJ agents, filament proteins, 8-step E-C coupling SVG, cross-bridge cycle SVG, malignant hyperthermia, summation/tetanus, length-tension, force-velocity, muscle energy contraction-type OMM callout; 1 omm question); PHY#7 Smooth Muscle (F. Johnson: single- vs multi-unit, filament/dense-body comparison, calmodulin-MLCK E-C coupling, latch, four electrical patterns, MLCK-vs-MLCP SVG, relaxing/contracting mediator tables, drug callout; 1 omm question). Flags: NE does circulate (spillover + 20% adrenal), high plasma NE isn't diagnostic of pheo (use metanephrines); fly agaric's effects are ibotenic acid/muscimol, not muscarine; plasma cholinesterase is butyrylcholinesterase; 'inotropic' → ionotropic; latch reduces but doesn't eliminate ATP use. Merged dev → main at 101 blocks.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 98 · Pending: 114
+**Total lectures: 212** · Completed: 101 · Pending: 111
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
-| fmm1 | 35 | 23 |
+| fmm1 | 35 | 26 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
@@ -292,11 +293,11 @@ Read this first at the start of every session.
   <sub>Physiology.zip › PHY#2 - Transmembrane signaling, cell membrane transport Fall 2026.pptx</sub>
 - [x] `fmm1/resting-membrane-potential-excitable-membranes` — Resting membrane potential, excitable membranes  
   <sub>Physiology.zip › PHY#3 - Resting membrane potential, excitable membranes Fall 2026 DSR.pptx</sub>
-- [ ] `fmm1/autonomic-nervous-system` — Autonomic Nervous System  
+- [x] `fmm1/autonomic-nervous-system` — Autonomic Nervous System  
   <sub>Physiology.zip › PHY#5 -  Autonomic Nervous System.pptx</sub>
-- [ ] `fmm1/skeletal-muscle` — Skeletal muscle  
+- [x] `fmm1/skeletal-muscle` — Skeletal muscle  
   <sub>Physiology.zip › PHY#6 - Skeletal muscle Fall 2026.pptx</sub>
-- [ ] `fmm1/smooth-muscle` — Smooth muscle  
+- [x] `fmm1/smooth-muscle` — Smooth muscle  
   <sub>Physiology.zip › PHY#7 - Smooth muscle DSR OMS Fall 2026.pptx</sub>
 - [ ] `fmm1/visceral-autonomic-nervous-system-overview` — Visceral (autonomic) nervous system overview  
   <sub>Physiology.zip › Visceral (autonomic) nervous system overview (Wednesday 8-19 1pm).pptx</sub>
