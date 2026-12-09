@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm1/fatty-acid-oxidation-disorders` — FMM1/Biochemistry.zip/Fatty Acid Oxidation - disorders (Wednesday 8-19 11AM).pptx (batch 31 also did Membrane Transport Disorders and Lysosomal Storage Diseases). 87 blocks done; ANATOMY complete (75); FMM1 Biochemistry 12 of 14.
-- **Next in queue:** FMM1/Biochemistry.zip/LSD typical clinical presentations (supplemental).pptx → `fmm1/lsd-typical-clinical-presentations` and Metabolic Case Workshop with pedigrees.pptx → `fmm1/metabolic-case-workshop-with-pedigrees` (finishes FMM1 Biochem), then FMM1 Histology in date order: Introduction to Histology (8-06 10am) → `fmm1/introduction-to-histology`, Epithelium I (8-06 11am) → `fmm1/epithelium-histology-i`, Epithelium II (8-13 10am), Connective Tissue (8-13 11am), Cartilage/Bone (pdf, 8-19 2pm), Muscle (pdf, 8-19 3pm). Stage `FMM1/Histology_export (1).zip`. **Use the block ids already listed in the inventory below** (inventory.py matches on them). Manifest source convention: `FMM1/<Subgroup>.zip/<file name>`.
-- **Then:** FMM1 Physiology, Genetics, then FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08); the user wants the next merge near ~100 blocks (2026-12-09: confirmed wait). Image-cache fix and answer-choice shuffle (2026-12-09) are on `dev` and reach the home-screen app at that merge.
+- **Last completed lecture:** `fmm1/introduction-to-histology` — FMM1/Histology.zip/Introduction_to_Histology_Fall_2026_August_06_10am.pptx (batch 32 also finished FMM1 Biochem: LSD typical presentations, Metabolic Case Workshop). 90 blocks done; ANATOMY complete (75); FMM1 Biochemistry complete (14); FMM1 Histology 1 of 6.
+- **Next in queue:** FMM1/Histology.zip/Epithelium_Histology_I_Fall_2026_August_06_11am.pptx → `fmm1/epithelium-histology-i`, then Epithelium_Histology_II (8-13 10am) → `fmm1/epithelium-histology-ii`, then Connective_Tissue_Histology (8-13 11am) → `fmm1/connective-tissue-histology`; then Cartilage_and_Bone (pdf, 8-19 2pm) and Muscle (pdf, 8-19 3pm). Histology zip is staged at `/home/claude/work/zip/fmm1histo/` (re-stage `FMM1/Histology_export (1).zip` in a new session). Large pptx (Epithelium II is 39 MB). **Use the block ids already listed in the inventory below.** Manifest source convention: `FMM1/Histology.zip/<file name>`, group `histology`, discipline `Histology`.
+- **Then:** FMM1 Physiology, Genetics, then FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08); the user wants the next merge near ~100 blocks (2026-12-09: confirmed wait) — offer it at ~99–100. Image-cache fix and answer-choice shuffle (2026-12-09) are on `dev` and reach the home-screen app at that merge.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -73,16 +73,17 @@ Read this first at the start of every session.
 - 2026-12-09 — Batch 30: Fibrous Proteins (Bateman: keratin classes and IF assembly, disulfides/arsenic, EBS, collagen structure and Gly-X-Y, hydroxylation/vitamin C, lysyl oxidase/Cu, types table, synthesis diagram with diseases, OI classes and dominant negative, EDS classic vs vascular, elastin hydrophobic recoil, AAT deficiency); Fatty Acid Oxidation preparatory (Parker: classification, adipose lipases, glycerol, carnitine shuttle + β-oxidation diagram, MCFA/VLCFA routes, regulation by malonyl-CoA, propionyl-CoA → succinyl-CoA, α/ω-oxidation, ketone synthesis/use diagram); TCA & Ox Phos (Parker: PDH complex and coenzymes, regulation, arsenic, PDH deficiency and diet, TCA cycle diagram and steps, anaplerosis, ETC diagram with inhibitors, cyanide antidotes, lactic acidemia, Leigh). Skipped patient photos (EBS, blue sclera, EDS skin/faces). Flags: fibrous supplemental table says 'tropocollagen' forms in ER (procollagen); FA ox slide says <C14 'use MCT transporter' (MCFAs cross without carnitine); glycerol metabolism 'liver only' (kidney too); TCA slide calls α-KGDH the key regulatory enzyme (boards: isocitrate DH rate-limiting); arsenate 'inhibits G3PDH' (uncouples GAPDH step); cyanide 'binds Cu(I)' (boards: Fe³⁺ of heme a₃ at the a₃–CuB site).
 - 2026-12-09 — Fixes: (1) Batch 28 blocks (enzyme kinetics, hexose, PPP/gluconeogenesis): ~230 one-word distractor explanations rewritten with real reasons (ids unchanged; script `fixwhy.py` pattern: replace the nth `why:` after `id: 'xx',`). (2) **Answer-choice shuffle:** source files put ~75% of correct answers at B (anatomy 846/1081). `src/lib/startQuiz.js` now shuffles each question's choices per session and remaps `answer` (`shuffleChoices`); progress is keyed on qid and stores right/wrong only, so saved data is unaffected. Authoring convention unchanged; position in source files no longer matters.
 - 2026-12-09 — Batch 31: Membrane Transport Disorders (Bateman: GLUT mechanism and family table, GLUT1 deficiency, CFTR structure/gating, airway vs sweat-duct diagram, CF clinical/diagnosis/supportive care with OMM adjunct, mutation classes, modulators); Lysosomal Storage Diseases (Bateman: management table, gangliosides, sphingolipid breakdown map, Tay-Sachs/Sandhoff with hexosaminidase subunit diagram, Fabry, Gaucher + SRT, Niemann-Pick A/B/C, MLD, Krabbe note, Hurler vs Hunter, I-cell/M6P, pattern table); FA Oxidation Disorders (Parker: defect map, hypoketotic hypoglycemia diagram, lab-pattern table, primary carnitine deficiency, CPT II with CPT II vs McArdle table, MCAD, Refsum, X-ALD, practice question). Skipped patient photos (Gaucher child, Hurler face). Flags: GLUT1 'reduced ascorbate' (it carries dehydroascorbate; reduced ascorbate uses SVCT); 'amplifiers' conflated with read-through agents; Niemann-Pick A/B symptom list includes type C features; MCAD 'glycine deportation' = conjugation.
+- 2026-12-09 — Batch 32: LSD Typical Clinical Presentations (Bateman supplemental, text only: pattern→discriminator→confirm algorithm SVG, neuro-infant comparison table, Gaucher 1 vs NP-B, Fabry, MLD vs Tay-Sachs, NPC gaze palsy, Hurler/Hunter/I-cell table, Pompe); Metabolic Case Workshop (Parker: 4 cases with worked answers and drawn pedigree SVGs — essential fructosuria, von Gierke, G6PD, MCAD — plus 3 rapid-fire Qs; pedigree helper functions live in the block file); Introduction to Histology (Friedlander: processing pipeline SVG, H&E mechanism, special stains table, IF/IHC/FISH, microscopy magnification/resolution/contrast, darkfield, TEM/SEM, euchromatin/heterochromatin, mitosis SVG; 22 slide images; skipped biopsy-procedure photos). Flags: workshop case 1 key says 'avoid sucrose' (essential fructosuria needs no restriction) and its family history (father + paternal aunt + patient) looks AD — requires carrier mother for AR; MCAD case says newborn screen normal (MCAD is on the screen).
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 87 · Pending: 125
+**Total lectures: 212** · Completed: 90 · Pending: 122
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
-| fmm1 | 35 | 12 |
+| fmm1 | 35 | 15 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
@@ -233,13 +234,13 @@ Read this first at the start of every session.
   <sub>Biochemistry.zip › Glucose Metabolism 2-PPP and Gluconeogenesis DSR (Monday, 8-10 9AM).pptx</sub>
 - [x] `fmm1/glycogen-metabolism` — Glycogen Metabolism  
   <sub>Biochemistry.zip › Glycogen Metabolism DSR (Wednesday, 8-12 9AM).pptx</sub>
-- [ ] `fmm1/lsd-typical-clinical-presentations` — LSD typical clinical presentations  
+- [x] `fmm1/lsd-typical-clinical-presentations` — LSD typical clinical presentations  
   <sub>Biochemistry.zip › LSD typical clinical presentations (supplemental).pptx</sub>
 - [x] `fmm1/lysosomal-storage-diseases` — Lysosomal Storage Diseases  
   <sub>Biochemistry.zip › Lysosomal Storage Diseases (Wednesday 8-19 9am).pptx</sub>
 - [x] `fmm1/membrane-transport-disorders` — Membrane Transport Disorders  
   <sub>Biochemistry.zip › Membrane Transport Disorders- DSR (Wednesday 8-19 8am).pptx</sub>
-- [ ] `fmm1/metabolic-case-workshop-with-pedigrees` — Metabolic Case Workshop with pedigrees  
+- [x] `fmm1/metabolic-case-workshop-with-pedigrees` — Metabolic Case Workshop with pedigrees  
   <sub>Biochemistry.zip › Metabolic Case Workshop with pedigrees.pptx</sub>
 - [x] `fmm1/feed-fast-cycle` — Regulation of Glucose Metabolism & the Feed-Fast Cycle  
   <sub>Biochemistry.zip › Regulation of Glucose Metabolism-Introduction to the Feed-Fast Cycle LG (Wednesday, 8-12 10AM).pptx</sub>
@@ -275,7 +276,7 @@ Read this first at the start of every session.
   <sub>Histology.zip › Epithelium_Histology_II_Fall_2026_August_13_10am.pptx</sub>
 - [ ] `fmm1/epithelium-histology-i` — Epithelium Histology I  
   <sub>Histology.zip › Epithelium_Histology_I_Fall_2026_August_06_11am.pptx</sub>
-- [ ] `fmm1/introduction-to-histology` — Introduction to Histology  
+- [x] `fmm1/introduction-to-histology` — Introduction to Histology  
   <sub>Histology.zip › Introduction_to_Histology_Fall_2026_August_06_10am.pptx</sub>
 - [ ] `fmm1/muscle-histology` — Muscle Histology  
   <sub>Histology.zip › Muscle_Histology_Fall_2026_August_19_3pm.pdf</sub>
