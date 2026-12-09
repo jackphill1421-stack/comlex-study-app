@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm1/sex-linkage-and-non-traditional-inheritance` — FMM1/Genetics.zip/Sex-Linkage and Non-traditional Inheritance.pptx (batch 37 also did the Visceral ANS overview, finishing FMM1 Physiology, and Autosomal Inheritance). 104 blocks done; ANATOMY complete (75); FMM1 Biochemistry complete (14); FMM1 Histology complete (6); FMM1 Physiology complete (7); FMM1 Genetics 2 of 8.
-- **Next in queue:** FMM1/Genetics.zip/Pedigree Practice Problems.pptx → `fmm1/pedigree-practice-problems`, Linkage and Gene Mapping -  EAR-1.pptx → `fmm1/linkage-and-gene-mapping`, Population Genetics - Roark.pptx → `fmm1/population-genetics`; then Gene Regulation and Epigenetics, Developmental Genetics, Genetics Drill Session (pdf). Genetics zip is unzipped at `/home/claude/work/zip/fmm1gen/` (re-stage `FMM1/Genetics_export (1).zip` in a new session). Manifest source convention: `FMM1/Genetics.zip/<file name>`, group `genetics`, discipline `Genetics`. Pedigree-drawing helpers (sym/mate/kids/gen/head/note) are copied into each genetics block file. **Use the block ids already listed in the inventory below.**
+- **Last completed lecture:** `fmm1/population-genetics` — FMM1/Genetics.zip/Population Genetics - Roark.pptx (batch 38 also did Pedigree Practice Problems and Linkage & Gene Mapping). 107 blocks done; ANATOMY complete (75); FMM1 Biochemistry, Histology, Physiology complete; FMM1 Genetics 5 of 8.
+- **Next in queue:** FMM1/Genetics.zip/Gene Regulation and Epigenetics  -  Roark.pptx → `fmm1/gene-regulation-epigenetics`, Developmental Genetics - Roark.pptx → `fmm1/developmental-genetics`, Genetics Drill Session.pdf → `fmm1/genetics-drill-session` (PDF: extract with pdftotext, render pages directly). That finishes FMM1; then FMM2 (stage the FMM2 folder zips; check inventory). Genetics zip is unzipped at `/home/claude/work/zip/fmm1gen/` (re-stage `FMM1/Genetics_export (1).zip` in a new session). Manifest source convention: `FMM1/Genetics.zip/<file name>`, group `genetics`, discipline `Genetics`. **Use the block ids already listed in the inventory below.**
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08) and at 101 blocks (2026-12-09, after Batch 36); merge again about every 50 blocks (~150) or when the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: 101 blocks (2026-12-09). When the completed count reaches ~150, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -79,16 +79,17 @@ Read this first at the start of every session.
 - 2026-12-09 — Batch 35: FMM1 Physiology begins. PHY#1 Homeostasis & Fluid Compartments (F. Johnson: feedback/feedforward SVG, local vs systemic control, osmosis/osmolarity, osmolal gap, 60-40-20 compartments SVG with the two membranes, Darrow-Yannet table, Starling/edema, lymphatic OMM callout; 2 omm questions); PHY#2 Transmembrane Signaling & Transport (R. & F. Johnson: receptor-family table, Gs/Gi/Gq SVG, G-protein receptor table, insulin RTK, JAK-STAT, transport-protein classes, carrier kinetics and renal glucose Tm, passive vs active transport SVG, digoxin, ORS); PHY#3 Resting Membrane Potential & APs (F. Johnson: Nernst, equilibrium-potential number line SVG, GHK, K⁺ and Ca²⁺ effects on excitability, AP + Na⁺ channel states SVG, refractory periods, local anesthetics, facilitated-segment OMM callout, 1 omm question). Mostly textbook-figure slides, so few slide images (6/12/9). Flags: GPCRs are ~⅓ of drugs (lecture: half); renal glucose threshold/Tm quoted as 250/350 (boards ~180–200/~375).
 - 2026-12-09 — Batch 36: PHY#5 Autonomic Nervous System (R. Johnson: divisions, transmitter/receptor table, adrenergic receptor table, epi vs NE hemodynamics, cholinergic receptors and toxidromes, adrenal medulla, catecholamine synthesis/breakdown SVG, pheochromocytoma; skipped cartoon fight-or-flight figures; 1 omm question); PHY#6 Skeletal Muscle (F. Johnson: NMJ, safety factor/myasthenia, NMJ agents, filament proteins, 8-step E-C coupling SVG, cross-bridge cycle SVG, malignant hyperthermia, summation/tetanus, length-tension, force-velocity, muscle energy contraction-type OMM callout; 1 omm question); PHY#7 Smooth Muscle (F. Johnson: single- vs multi-unit, filament/dense-body comparison, calmodulin-MLCK E-C coupling, latch, four electrical patterns, MLCK-vs-MLCP SVG, relaxing/contracting mediator tables, drug callout; 1 omm question). Flags: NE does circulate (spillover + 20% adrenal), high plasma NE isn't diagnostic of pheo (use metanephrines); fly agaric's effects are ibotenic acid/muscimol, not muscarine; plasma cholinesterase is butyrylcholinesterase; 'inotropic' → ionotropic; latch reduces but doesn't eliminate ATP use. Merged dev → main at 101 blocks.
 - 2026-12-09 — Batch 37: Visceral ANS Overview (Legradi: two-neuron chain SVG, sympathetic vs parasympathetic table, parasympathetic pathways, sympathetic-only targets, organ effects, enteric/Hirschsprung, viscerosomatic levels table + OMT callout; 4 omm questions); Autosomal Inheritance (Roark: drawn AD and AR pedigrees, FA AD/AR disease tables, the four lecture problems incl. 2/3 reasoning, penetrance/expressivity/heterogeneity/pleiotropy/mosaicism table; skipped patient photos); Sex-Linkage & Non-traditional Inheritance (Roark: X inactivation, drawn XLR/XLD/mitochondrial pedigrees, XLR cross table, heteroplasmy, PWS/AS imprinting SVG and table, UPD, Beckwith-Wiedemann, myotonic dystrophy and repeat-disease table; skipped patient photos). Flags: 'unaffected parents → zero AD risk' ignores de novo/mosaicism/penetrance; proband definition; X-inactivation timing (8–16-cell ≠ day 7–10); BWS is excess paternal 11p15 expression (↑IGF2), not an IGF2 deletion; mtDNA repair is limited, not absent.
+- 2026-12-09 — Batch 38: Pedigree Practice Problems (Roark: 4-question decision SVG, mode fingerprint table, all 11 answer pedigrees + 4 sample questions as slides with explanations, de novo/mosaicism/penetrance clue table); Linkage & Gene Mapping (Roark: recombination/θ SVG, cM units, genetic vs physical distance, marker types, NF1 RFLP pedigree walk-through, LOD scores, linkage vs association, HLA associations, GWAS, physical mapping methods); Population Genetics (Roark: probability rules, Hardy-Weinberg SVG with the lecture problem and the unanswered '10 affected' variant, assumptions, X-linked and rare-disease shortcuts). Flags: 'syntenic' means same chromosome (not <50 cM; that's linked); 1 cM ≈ 1 Mb only on average; the log-scale slide is written backwards (10⁴ = 10,000, log₁₀ 10,000 = 4); noted that pedigree B in the XLD question is consistent but not diagnostic.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 104 · Pending: 108
+**Total lectures: 212** · Completed: 107 · Pending: 105
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
-| fmm1 | 35 | 29 |
+| fmm1 | 35 | 32 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
@@ -262,11 +263,11 @@ Read this first at the start of every session.
   <sub>Genetics.zip › Gene Regulation and Epigenetics  -  Roark.pptx</sub>
 - [ ] `fmm1/genetics-drill-session` — Genetics Drill Session  
   <sub>Genetics.zip › Genetics Drill Session.pdf</sub>
-- [ ] `fmm1/linkage-and-gene-mapping` — Linkage and Gene Mapping  
+- [x] `fmm1/linkage-and-gene-mapping` — Linkage and Gene Mapping  
   <sub>Genetics.zip › Linkage and Gene Mapping -  EAR-1.pptx</sub>
-- [ ] `fmm1/pedigree-practice-problems` — Pedigree Practice Problems  
+- [x] `fmm1/pedigree-practice-problems` — Pedigree Practice Problems  
   <sub>Genetics.zip › Pedigree Practice Problems.pptx</sub>
-- [ ] `fmm1/population-genetics` — Population Genetics  
+- [x] `fmm1/population-genetics` — Population Genetics  
   <sub>Genetics.zip › Population Genetics - Roark.pptx</sub>
 - [x] `fmm1/sex-linkage-and-non-traditional-inheritance` — Sex-Linkage and Non-traditional Inheritance  
   <sub>Genetics.zip › Sex-Linkage and Non-traditional Inheritance.pptx</sub>
