@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/back-region-correlations` — ANATOMY/Back Region Correlations with voice over.pptx (batch 18 also did Vertebral Column and Suboccipital Region). 49 blocks done; **Lower Limb and Back complete**.
-- **Next in queue:** Thorax/Abdomen: `ANATOMY/01 Thoracic Wall_ PPT (with voiceover) (1).pptx`, `ANATOMY/CAI 2021 Abdomen introduction (with voiceover).pptx`, `ANATOMY/Abdominal wall, Inguinal canal and spermatic cord with (voice over).pptx`
-- **Then:** Posterior Abdominal Wall & Diaphragm, Bony Pelvis, Perineum 1–2. Merged to `main` at 49 blocks (2026-12-08); offer the next merge around ~100 blocks.
+- **Last completed lecture:** `anatomy/abdominal-wall-inguinal-canal-and-spermatic-cord` — ANATOMY/Abdominal wall, Inguinal canal and spermatic cord with (voice over).pptx (batch 19 also did Thoracic Wall and Abdomen Introduction). 52 blocks done.
+- **Next in queue:** `ANATOMY/Posterior Abdominal wall and Diaphragm (with voiceover).pptx`, `ANATOMY/ANATOMY OF BONY PELVIS, JOINTS, AND SUPPORTING LIGAMENTS (WITH VOICEOVER).pptx`, `ANATOMY/Perineum part 1 (with voiceover).pptx`
+- **Then:** Perineum part 2, then Head & Neck. Merged to `main` at 49 blocks (2026-12-08); offer the next merge around ~99–100 blocks.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -58,15 +58,16 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 17: ANATOMY LL 09 Hip Joint (neck-shaft angle/coxa vara-valga, anteversion, SCFE, capsule + iliofemoral/pubofemoral/ischiofemoral, femoral head blood supply child vs adult, neck vs intertrochanteric fx, posterior dislocation, DDH), 10 Knee Joint (Q-angle, varum/valgum, collaterals/cruciates, menisci, locking/unlocking, unhappy triad, bursae, Baker cyst, chondromalacia), 11 Ankle & Foot Joints (mortise, deltoid vs lateral ligs, inversion/eversion sprains, syndesmosis, bi-/trimalleolar fx, subtalar/TCN/midtarsal joints, plantar ligs, navicular & 5th MT avulsions, hallux valgus, hammer vs claw toe, clubfoot). Flag: lecture pairs medial-rotation pain with the medial meniscus, opposite to the McMurray convention (warn callout in the knee block).
 - 2026-12-08 — Batch 18: ANATOMY Back: Vertebral Column (regional/atypical vertebrae, sacrum, joints, disc, ligaments, innervation incl. facet dorsal rami, vessels, curvatures, spina bifida, laminectomy), Suboccipital Region (C0–C3 joints, C1/C2, 4 muscles, triangle, occipital nerves), Back Region Correlations (LBP categories/red flags/differential, sprain vs strain, spondylo- terms, L5 root, LP case, C1 fracture case with craniovertebral ligaments, imaging/T1 vs T2). Lecturer: A. Imam, MD, PhD. Flag: lecture lists CN XI in PICA/lateral medullary deficits; standard list is V, VIII, IX, X (warn callout).
 - 2026-12-08 — Merged `dev` → `main` (49 blocks, 1,028 questions); one production deploy.
+- 2026-12-08 — Batch 19: ANATOMY Trunk: Thoracic Wall (Abouzaid: sternum/sternal angle, ribs + joints, cervical rib/TOS, intercostal layers + V-A-N + needle sites, INB, posterior/anterior intercostal and internal thoracic aa., azygos system, SVC/IVC collaterals, lymph, shingles), Abdomen Introduction (Imam: quadrants/regions, Camper/Scarpa, 5 muscles, rectus sheath/arcuate line, umbilical folds/fossae, T7–L1, epigastric aa., thoracoepigastric v./caput medusae, lymph, incisions), Inguinal Canal (Imam: rings, walls, contents, processus vaginalis, cord + fasciae, cremasteric reflex, female canal, 6 defenses, direct vs indirect, exam, repair terms). Flags: lecture says both obliques rotate trunk to the same side (texts: EO opposite side); one slide puts superficial ring medial to the pubic tubercle (standard + palpation slide: superolateral). Added systems Gastrointestinal/Reproductive to trunk blocks.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 49 · Pending: 163
+**Total lectures: 212** · Completed: 52 · Pending: 160
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 26 |
+| anatomy | 52 | 29 |
 | fmm1 | 35 | 0 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
@@ -158,13 +159,13 @@ Read this first at the start of every session.
 
 ### anatomy / trunk
 
-- [ ] `anatomy/thoracic-wall` — Thoracic Wall  
+- [x] `anatomy/thoracic-wall` — Thoracic Wall  
   <sub>01 Thoracic Wall_ PPT (with voiceover) (1).pptx</sub>
 - [ ] `anatomy/bony-pelvis` — Bony Pelvis, Joints & Supporting Ligaments  
   <sub>ANATOMY OF BONY PELVIS, JOINTS, AND SUPPORTING LIGAMENTS (WITH VOICEOVER).pptx</sub>
-- [ ] `anatomy/abdominal-wall-inguinal-canal-and-spermatic-cord` — Abdominal wall, Inguinal canal and spermatic cord  
+- [x] `anatomy/abdominal-wall-inguinal-canal-and-spermatic-cord` — Abdominal wall, Inguinal canal and spermatic cord  
   <sub>Abdominal wall, Inguinal canal and spermatic cord with (voice over).pptx</sub>
-- [ ] `anatomy/abdomen-introduction` — Abdomen introduction  
+- [x] `anatomy/abdomen-introduction` — Abdomen introduction  
   <sub>CAI 2021 Abdomen introduction (with voiceover).pptx</sub>
 - [ ] `anatomy/perineum-part-1` — Perineum part 1  
   <sub>Perineum part 1 (with voiceover).pptx</sub>
