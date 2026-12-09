@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/pharyngeal-arches-development-of-the-tongue-and-thyroid` — ANATOMY/Pharyngeal Arches, Development of the Tongue and Thyroid.pptx (batch 27 also did Development of Face, Palate & Nasal Cavities). 75 blocks done; **ANATOMY course complete (all 75 anatomy lectures)**.
-- **Next in queue:** FMM1 (Canvas-export .zip files; each holds the .pptx). Before the first FMM1 batch: list `C:\Users\jackp\Med School Powerpoints\FMM1`, work out the teaching order from the zip/lecture names, and confirm the per-lecture manifest source convention (`FMM1/<zip>/<pptx>`).
-- **Then:** continue FMM1 by sub-group in teaching order, then FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08); the user wants the next merge near ~100 blocks (2026-12-09: confirmed wait). Image-cache fix (2026-12-09) is on `dev` and reaches the home-screen app at that merge.
+- **Last completed lecture:** `fmm1/glucose-metabolism-2-ppp-and-gluconeogenesis` — FMM1/Biochemistry.zip/Glucose Metabolism 2-PPP and Gluconeogenesis DSR (Monday, 8-10 9AM).pptx (batch 28 also did Enzyme Kinetics and Hexose Metabolism). 78 blocks done; ANATOMY complete (75); FMM1 Biochemistry started.
+- **Next in queue:** FMM1/Biochemistry.zip/Glycogen Metabolism DSR (8-12 9AM), then Feed-Fast Cycle (8-12 10AM), then Clinical Correlations Glucose Metabolism Disorders & GSD (8-12 11AM). FMM1 zips on device: `FMM1/Biochemistry_export (1).zip`, `Genetics_export (1).zip`, `Histology_export (1).zip`, `Physiology_export (1).zip`. Manifest source convention: `FMM1/Biochemistry.zip/<pptx name>`; teaching order comes from the date stamps in the filenames.
+- **Then:** rest of FMM1 Biochem in date order (Fibrous Proteins 8-13, FA Oxidation 8-13, TCA & Ox Phos 8-17, Membrane Transport Disorders 8-19, LSD 8-19, FA Oxidation disorders 8-19, LSD supplemental, Metabolic Case Workshop), then FMM1 Histology, Physiology, Genetics, then FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08); the user wants the next merge near ~100 blocks (2026-12-09: confirmed wait). Image-cache fix (2026-12-09) is on `dev` and reaches the home-screen app at that merge.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -68,16 +68,17 @@ Read this first at the start of every session.
 - 2026-12-09 — Batch 25: Weeks 2–3 (Ishteiwy: week-of-twos diagram, day-by-day table, decidual reaction, complete vs partial mole, gastrulation/primitive streak/FGF8, teratoma, caudal dysgenesis, notochord/neurenteric canal, allantois/urachal anomalies, villus maturation diagram); Weeks 3–8 (neurulation and neuropore days, BMP gradient, neural crest derivatives, NTD types + spina bifida diagram, folate mechanism, mesoderm cross-section diagram, somite differentiation, folding, oropharyngeal/cloacal membranes, endoderm derivatives, yolk sac, HOX/retinoic acid, month-2 landmarks); 3rd Month to Birth (fetal milestones table, erythropoiesis timeline diagram, LBW/IUGR, decidua, placental layers/structure, circulation, what crosses, hormones, accreta/previa, cord insertions, amniotic fluid disorders, MZ twin timing diagram, stages of labor). Flags: adrenal cortex listed as endoderm on the germ-layer slide; primary villus 'cytotrophoblast only' key; limb buds week 5 (texts: end of week 4); ossification answer key says pelvis (slide says long bones/skull); decidua capsularis is at the abembryonic pole; DZ twins 90% vs ~2/3 elsewhere.
 - 2026-12-09 — Batch 26: Birth Defects & Prenatal Diagnosis (Ishteiwy: critical-periods diagram, malformation/disruption/deformation, syndrome vs association, 5 teratology principles, Table 9.1 infectious and chemical teratogens, physical/hormonal agents, FAS criteria, paternal factors, AFP, CVS/amnio/PUBS timing diagram, fetal therapy); Musculoskeletal System & Limbs (Abouzaid: ossification types, joints, resegmentation diagram, vertebral ossification, hemivertebra, ribs/sternum, epimere vs hypomere, myogenesis, Poland, limb signaling diagram AER/ZPA, rotation, limb defects, clubfoot); Development of the Cranium (Ishteiwy: four-part skull grid diagram, calvaria/fontanelle timeline, chondrocranium components, viscerocranium, acrania, craniosynostosis shapes diagram). Skipped slides with patient photos (Zika infant). Flags: FAS 'low birth weight' key vs growth criterion; 'satellite cells' for myoblasts; amniotic bands called deformation (vs disruption); 'dermotome'; chondrocranium forms 'frontal bones'; arch 3 forms thyroid cornu; metopic ~8 yr vs imaging ~first year.
 - 2026-12-09 — Batch 27 (2 lectures, finishes Anatomy): Development of Face, Palate & Nasal Cavities (Abouzaid: prominence map diagram, intermaxillary segment, nasolacrimal duct, primary vs secondary palate, palate/cleft diagram, cleft and facial-cleft tables, nasal cavity/choanae, sinuses); Pharyngeal Arches, Tongue & Thyroid (Ishteiwy: apparatus components, arch derivative table with nerves/arteries, pouch diagram, clefts/membranes, branchial anomalies, Treacher Collins/Pierre Robin/DiGeorge, tongue swellings diagram and innervation table, thyroid descent and anomalies, salivary glands). Skipped patient photos (cleft lips, syndromes). Flag: ethmoid/cribriform credited to medial nasal prominences (bone is chondrocranium).
+- 2026-12-09 — Batch 28 (first FMM1 Biochem): Enzyme Kinetics & Regulation (Michaelis-Menten, Lineweaver-Burk inhibition diagram, allostery, covalent/proteolytic control, compartments, pathway-control diagram); Hexose Metabolism (Parker: GLUTs, HK vs GK, glycolysis control-point diagram, PFK-2/F2,6BP, PK and PKM2, fructose/galactose/polyol diagram and disease table); PPP & Gluconeogenesis (Parker: PPP and glutathione diagram, G6PD deficiency, transketolase/B1, gluconeogenesis bypass diagram, Cori/alanine cycles, substrates). SVG markers switched to markerUnits=userSpaceOnUse. Flags: AAT taught as competitive (it is a serpin suicide inhibitor); compartment slide says glucose-5-phosphatase in Golgi (G6Pase, ER); urate oxidase listed though humans lack it; PKM2 slide says 'protein kinase' (means pyruvate kinase).
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 75 · Pending: 137
+**Total lectures: 212** · Completed: 78 · Pending: 134
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
-| fmm1 | 35 | 0 |
+| fmm1 | 35 | 3 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
@@ -214,7 +215,7 @@ Read this first at the start of every session.
 
 - [ ] `fmm1/clinical-correlations-glucose-metabolism-disorders-glycogen` — Clinical Correlations Glucose Metabolism Disorders & Glycogen Storage Diseases  
   <sub>Biochemistry.zip › Clinical Correlations Glucose Metabolism Disorders & Glycogen Storage Diseases (Wednesday, 8-12 11AM).pptx</sub>
-- [ ] `fmm1/enzyme-kinetics-and-regulation` — Enzyme- Kinetics and Regulation  
+- [x] `fmm1/enzyme-kinetics-and-regulation` — Enzyme- Kinetics and Regulation  
   <sub>Biochemistry.zip › Enzyme- Kinetics and Regulation (Wednesday, 8-5 10AM).pptx</sub>
 - [ ] `fmm1/fatty-acid-oxidation-disorders` — Fatty Acid Oxidation - disorders  
   <sub>Biochemistry.zip › Fatty Acid Oxidation - disorders (Wednesday 8-19 11AM).pptx</sub>
@@ -222,9 +223,9 @@ Read this first at the start of every session.
   <sub>Biochemistry.zip › Fatty Acid Oxidation - preparatory lecture DSR (Thursday, 8-13 9AM).pptx</sub>
 - [ ] `fmm1/fibrous-proteins` — Fibrous Proteins  
   <sub>Biochemistry.zip › Fibrous Proteins-DSR (Thursday, 8-13 8am).pptx</sub>
-- [ ] `fmm1/glucose-metabolism-1-hexose-metabolism` — Glucose Metabolism 1-Hexose Metabolism  
+- [x] `fmm1/glucose-metabolism-1-hexose-metabolism` — Glucose Metabolism 1-Hexose Metabolism  
   <sub>Biochemistry.zip › Glucose Metabolism 1-Hexose Metabolism DSR (Thursday, 8-6 9AM).pptx</sub>
-- [ ] `fmm1/glucose-metabolism-2-ppp-and-gluconeogenesis` — Glucose Metabolism 2-PPP and Gluconeogenesis  
+- [x] `fmm1/glucose-metabolism-2-ppp-and-gluconeogenesis` — Glucose Metabolism 2-PPP and Gluconeogenesis  
   <sub>Biochemistry.zip › Glucose Metabolism 2-PPP and Gluconeogenesis DSR (Monday, 8-10 9AM).pptx</sub>
 - [ ] `fmm1/glycogen-metabolism` — Glycogen Metabolism  
   <sub>Biochemistry.zip › Glycogen Metabolism DSR (Wednesday, 8-12 9AM).pptx</sub>
