@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/3rd-month-to-birth-fetus-and-placenta` — ANATOMY/05EMB_3rd Month to Birth_fetus and placenta..pptx (batch 25 also did 03EMB Weeks 2-3 and 04EMB Weeks 3-8). 70 blocks done.
-- **Next in queue:** `ANATOMY/06EMB_Birth Defects and Prenatal Diagnosis..pptx`, then `Developmet of the Musculosketeal System and the Limbs.pptx` and `Development of the cranium.pptx`
-- **Then:** `Development of face, palate & nasal cavities_PPT.pptx` and `Pharyngeal Arches, Development of the Tongue and Thyroid.pptx` (finishes Anatomy embryology), then the next course per the queue below. Merged to `main` at 49 blocks (2026-12-08); the user wants the next merge near ~100 blocks (2026-12-09: confirmed wait). Image-cache fix (2026-12-09) is on `dev` and reaches the home-screen app at that merge.
+- **Last completed lecture:** `anatomy/development-of-the-cranium` — ANATOMY/Development of the cranium.pptx (batch 26 also did 06EMB Birth Defects & Prenatal Diagnosis and Development of the Musculoskeletal System & Limbs). 73 blocks done.
+- **Next in queue:** `ANATOMY/Development of face, palate & nasal cavities_PPT.pptx`, then `Pharyngeal Arches, Development of the Tongue and Thyroid.pptx` (finishes Anatomy)
+- **Then:** the next course per the queue below (check `python3 -I tools/inventory.py` for the first pending lecture outside Anatomy). Merged to `main` at 49 blocks (2026-12-08); the user wants the next merge near ~100 blocks (2026-12-09: confirmed wait). Image-cache fix (2026-12-09) is on `dev` and reaches the home-screen app at that merge.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -66,15 +66,16 @@ Read this first at the start of every session.
 - 2026-12-09 — Fix: home-screen app showed "Image not found" for every slide while Safari worked. Service worker now caches only real image responses (cache renamed `slide-images-v2`), deletes the old `slide-images` cache on activate (`public/sw-cleanup.js`), never serves the app page for /slides/ requests, and Netlify returns a real 404 for missing slides. Slide figure shows a Retry button instead of "Image not found". Needs a main deploy to reach a home-screen app installed from the production URL.
 - 2026-12-09 — Batch 24: Introduction to Medical Imaging (Imam: transmission/reflection/emission diagram, projection vs tomographic, x-ray production, density ladder + HU diagram, barium/iodine contrast studies, fluoroscopy, CT/MPR, US frequency trade-off, T1 vs T2, modality-choice tables); Introduction to Human Development (Ishteiwy: periods timeline with gestational-age offset, mitosis vs meiosis, nondisjunction, trisomy 21, cri-du-chat, PWS/Angelman imprinting diagram, PGC migration, teratoma, spermatogenesis vs oogenesis arrests diagram, spermiogenesis, LH/FSH); Week 1 (Ishteiwy: 28-day hormone/ovary/endometrium diagram, follicle stages, ovulation, corpus luteum/hCG, capacitation and 3 phases of fertilization, polyspermy block, cleavage/morula/blastocyst journey diagram, uterine phases, implantation, ectopic sites, contraception, infertility, IVF/ICSI and risks). Flags: radiography has a 5th density (metal/contrast); T2 fat is not reliably darkest (slide's own T2 shows bright fat); MSK ultrasound is widely used; 'weeks 3–8 gestation' is fertilization age, gestational (LMP) age is ~2 weeks more; crossing over happens in prophase I (pachytene); functional endometrium = compact + spongy layers.
 - 2026-12-09 — Batch 25: Weeks 2–3 (Ishteiwy: week-of-twos diagram, day-by-day table, decidual reaction, complete vs partial mole, gastrulation/primitive streak/FGF8, teratoma, caudal dysgenesis, notochord/neurenteric canal, allantois/urachal anomalies, villus maturation diagram); Weeks 3–8 (neurulation and neuropore days, BMP gradient, neural crest derivatives, NTD types + spina bifida diagram, folate mechanism, mesoderm cross-section diagram, somite differentiation, folding, oropharyngeal/cloacal membranes, endoderm derivatives, yolk sac, HOX/retinoic acid, month-2 landmarks); 3rd Month to Birth (fetal milestones table, erythropoiesis timeline diagram, LBW/IUGR, decidua, placental layers/structure, circulation, what crosses, hormones, accreta/previa, cord insertions, amniotic fluid disorders, MZ twin timing diagram, stages of labor). Flags: adrenal cortex listed as endoderm on the germ-layer slide; primary villus 'cytotrophoblast only' key; limb buds week 5 (texts: end of week 4); ossification answer key says pelvis (slide says long bones/skull); decidua capsularis is at the abembryonic pole; DZ twins 90% vs ~2/3 elsewhere.
+- 2026-12-09 — Batch 26: Birth Defects & Prenatal Diagnosis (Ishteiwy: critical-periods diagram, malformation/disruption/deformation, syndrome vs association, 5 teratology principles, Table 9.1 infectious and chemical teratogens, physical/hormonal agents, FAS criteria, paternal factors, AFP, CVS/amnio/PUBS timing diagram, fetal therapy); Musculoskeletal System & Limbs (Abouzaid: ossification types, joints, resegmentation diagram, vertebral ossification, hemivertebra, ribs/sternum, epimere vs hypomere, myogenesis, Poland, limb signaling diagram AER/ZPA, rotation, limb defects, clubfoot); Development of the Cranium (Ishteiwy: four-part skull grid diagram, calvaria/fontanelle timeline, chondrocranium components, viscerocranium, acrania, craniosynostosis shapes diagram). Skipped slides with patient photos (Zika infant). Flags: FAS 'low birth weight' key vs growth criterion; 'satellite cells' for myoblasts; amniotic bands called deformation (vs disruption); 'dermotome'; chondrocranium forms 'frontal bones'; arch 3 forms thyroid cornu; metopic ~8 yr vs imaging ~first year.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 70 · Pending: 142
+**Total lectures: 212** · Completed: 73 · Pending: 139
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 47 |
+| anatomy | 52 | 50 |
 | fmm1 | 35 | 0 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
@@ -104,13 +105,13 @@ Read this first at the start of every session.
   <sub>04EMB_Weeks 3-8..pptx</sub>
 - [x] `anatomy/3rd-month-to-birth-fetus-and-placenta` — 3rd Month to Birth fetus and placenta  
   <sub>05EMB_3rd Month to Birth_fetus and placenta..pptx</sub>
-- [ ] `anatomy/birth-defects-and-prenatal-diagnosis` — Birth Defects and Prenatal Diagnosis  
+- [x] `anatomy/birth-defects-and-prenatal-diagnosis` — Birth Defects and Prenatal Diagnosis  
   <sub>06EMB_Birth Defects and Prenatal Diagnosis..pptx</sub>
 - [ ] `anatomy/development-of-face-palate-nasal-cavities-ppt` — Development of face, palate & nasal cavities PPT  
   <sub>Development of face, palate & nasal cavities_PPT.pptx</sub>
-- [ ] `anatomy/development-of-the-cranium` — Development of the cranium  
+- [x] `anatomy/development-of-the-cranium` — Development of the cranium  
   <sub>Development of the cranium.pptx</sub>
-- [ ] `anatomy/development-of-the-musculoskeletal-system-and-the-limbs` — Development of the Musculoskeletal System and the Limbs  
+- [x] `anatomy/development-of-the-musculoskeletal-system-and-the-limbs` — Development of the Musculoskeletal System and the Limbs  
   <sub>Developmet of the Musculosketeal System and the Limbs.pptx</sub>
 - [ ] `anatomy/pharyngeal-arches-development-of-the-tongue-and-thyroid` — Pharyngeal Arches, Development of the Tongue and Thyroid  
   <sub>Pharyngeal Arches, Development of the Tongue and Thyroid.pptx</sub>
