@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/overview-of-system-based-anatomy` — ANATOMY/OMS1 Overview of system-based Anatomy.pptx (batch 23 also did the Skull/Cervical Vertebrae/Cranial Nerves overview and General Introduction to Anatomy). 64 blocks done; Head & Neck group complete.
-- **Next in queue:** `ANATOMY/Fall 2021 Introduction to medical imaging (with voiceover) (2).pptx` (finishes Intro/Imaging), then Embryology starting with `01EMB_Inroduction to Human Development..pptx`
-- **Then:** the rest of Embryology (02EMB–06EMB, musculoskeletal/limbs, face/palate, cranium, pharyngeal arches). Merged to `main` at 49 blocks (2026-12-08); offer the next merge around ~99–100 blocks.
+- **Last completed lecture:** `anatomy/week-1` — ANATOMY/02EMB_Week  1..pptx (batch 24 also did Introduction to Medical Imaging and 01EMB Introduction to Human Development). 67 blocks done; Intro/Imaging group complete.
+- **Next in queue:** `ANATOMY/03EMB_Weeks 2-3..pptx`, then `04EMB_Weeks 3-8..pptx` and `05EMB_3rd Month to Birth_fetus and placenta..pptx`
+- **Then:** `06EMB_Birth Defects and Prenatal Diagnosis..pptx`, then the system embryology decks (musculoskeletal/limbs, face/palate/nasal cavities, cranium, pharyngeal arches/tongue/thyroid). Merged to `main` at 49 blocks (2026-12-08); the user wants the next merge near ~100 blocks (2026-12-09: confirmed wait). Image-cache fix (2026-12-09) is on `dev` and reaches the home-screen app at that merge.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -64,15 +64,16 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 22: Great Vs & Prevertebral Ms (Abouzaid: CCA/sinus/body, ECA branches diagram, ICA, IJV, CVC routes, prevertebral + scalenes, cervical sympathetic ganglia, Horner, subclavian parts diagram, steal, phrenic, vagus); Scalp/Face/Parotid (Imam: SCALP layers diagram, subgaleal vs cephalohematoma, scalp nerves/arteries, facial expression muscles, CN VII branches diagram, Bell palsy, V1–V3, trigeminal neuralgia, facial vessels/danger triangle, lymph, parotid relations/contents/innervation, Frey); Temporal/Infratemporal/PPF (Imam: temporal fossa/pterion, mastication muscles, TMJ, ITF, maxillary artery diagram, pterygoid plexus, V3 diagram, otic ganglion, blocks, PPF openings, V2, PPG). Flags: IJV joins subclavian VEIN (slide says artery); frontalis raises eyebrows; Bell sign = upward eye roll; TN attacks are seconds–2 min (slide >15 min); auriculotemporal is posterior division; chorda tympani crosses the middle ear (slide says internal ear).
 - 2026-12-08 — Batch 23: Skull/Cervical Vertebrae/CN overview (Imam: neuro- vs viscerocranium, suture/synchondrosis/TMJ, fontanelles diagram, normas, pterion/EDH, blowout teardrop sign, norma basalis foramina, cranial fossae exit diagram, C1/C2/C7, OA vs AA, CN groups/functions); General Introduction to Anatomy (Imam: subdisciplines, regional vs systemic, anatomical position, planes diagram, axial CT viewing diagram, directional and movement terms); Overview of System-Based Anatomy (Imam: skin/fascia + burn depth diagram, bone supply/periosteum, joint classification diagram, synovial types, muscle naming/motor unit/spindle vs GTO, vessel walls/end arteries, lymph territories diagram, GSA/GSE/GVA/GVE, cord/cauda equina, PNS). Flags: calvarial sutures do not fuse in infancy (metopic does); posterior fontanelle closes ~1–3 mo (slide 8–9 mo); maxilla omitted from pneumatic bones; diploë = spongy layer; transverse sinus at superior (not inferior) nuchal line; TMJ surfaces are fibrocartilage; ossicles also have synovial joints; SO action vs test position; V carries IX's parotid fibers; dermis not the regenerative layer; cardiac muscle is striated; trapezius proprioception via ventral rami C3–C4; elastic laminae most distinct in muscular arteries; right lymphatic duct does not reach the umbilicus; odd GVA example. Also fixed tools/extract_pptx.py crash on slides whose notes slide has no text frame.
 - 2026-12-09 — Fix: home-screen app showed "Image not found" for every slide while Safari worked. Service worker now caches only real image responses (cache renamed `slide-images-v2`), deletes the old `slide-images` cache on activate (`public/sw-cleanup.js`), never serves the app page for /slides/ requests, and Netlify returns a real 404 for missing slides. Slide figure shows a Retry button instead of "Image not found". Needs a main deploy to reach a home-screen app installed from the production URL.
+- 2026-12-09 — Batch 24: Introduction to Medical Imaging (Imam: transmission/reflection/emission diagram, projection vs tomographic, x-ray production, density ladder + HU diagram, barium/iodine contrast studies, fluoroscopy, CT/MPR, US frequency trade-off, T1 vs T2, modality-choice tables); Introduction to Human Development (Ishteiwy: periods timeline with gestational-age offset, mitosis vs meiosis, nondisjunction, trisomy 21, cri-du-chat, PWS/Angelman imprinting diagram, PGC migration, teratoma, spermatogenesis vs oogenesis arrests diagram, spermiogenesis, LH/FSH); Week 1 (Ishteiwy: 28-day hormone/ovary/endometrium diagram, follicle stages, ovulation, corpus luteum/hCG, capacitation and 3 phases of fertilization, polyspermy block, cleavage/morula/blastocyst journey diagram, uterine phases, implantation, ectopic sites, contraception, infertility, IVF/ICSI and risks). Flags: radiography has a 5th density (metal/contrast); T2 fat is not reliably darkest (slide's own T2 shows bright fat); MSK ultrasound is widely used; 'weeks 3–8 gestation' is fertilization age, gestational (LMP) age is ~2 weeks more; crossing over happens in prophase I (pachytene); functional endometrium = compact + spongy layers.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 64 · Pending: 148
+**Total lectures: 212** · Completed: 67 · Pending: 145
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 41 |
+| anatomy | 52 | 44 |
 | fmm1 | 35 | 0 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
@@ -92,9 +93,9 @@ Read this first at the start of every session.
 
 ### anatomy / embryology
 
-- [ ] `anatomy/introduction-to-human-development` — Introduction to Human Development  
+- [x] `anatomy/introduction-to-human-development` — Introduction to Human Development  
   <sub>01EMB_Inroduction to Human Development..pptx</sub>
-- [ ] `anatomy/week-1` — Week 1  
+- [x] `anatomy/week-1` — Week 1  
   <sub>02EMB_Week  1..pptx</sub>
 - [ ] `anatomy/weeks-2-3` — Weeks 2-3  
   <sub>03EMB_Weeks 2-3..pptx</sub>
@@ -130,7 +131,7 @@ Read this first at the start of every session.
 
 ### anatomy / intro
 
-- [ ] `anatomy/introduction-to-medical-imaging` — Introduction to medical imaging  
+- [x] `anatomy/introduction-to-medical-imaging` — Introduction to medical imaging  
   <sub>Fall 2021 Introduction to medical imaging (with voiceover) (2).pptx</sub>
 - [x] `anatomy/general-introduction-to-anatomy` — General Introduction to Anatomy  
   <sub>OMS1 General Introduction to Anatomy.pptx</sub>
