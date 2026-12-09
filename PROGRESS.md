@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/anterior-lateral-leg-and-dorsum-foot` — ANATOMY/08_Anterior&LateralLegAndDorsumFoot (with voiceover).pptx (batch 16 also did 06 Posterior Leg and 07 Sole of Foot). 43 blocks done.
-- **Next in queue:** `ANATOMY/09_Hip Joint (with voiceover).pptx`, `ANATOMY/10_KneeJoint (with voiceover).pptx`, `ANATOMY/11_Ankle&FootJoints (with voiceover).pptx` (finishes Lower Limb at 46 blocks)
-- **Then:** next anatomy group (e.g., Back & Vertebral Column or Thorax). Offer the ~50-block merge to `main` when the count reaches about 49–50.
+- **Last completed lecture:** `anatomy/ankle-foot-joints` — ANATOMY/11_Ankle&FootJoints (with voiceover).pptx (batch 17 also did 09 Hip Joint and 10 Knee Joint). 46 blocks done; **Lower Limb complete**.
+- **Next in queue:** Back & Vertebral Column: `ANATOMY/Fall 2021 Vertebral Column (with voiceover).pptx`, `ANATOMY/Fall 2021 Suboccipital region (with voiceover).pptx`, `ANATOMY/Back Region Correlations with voice over.pptx` (would bring the total to 49)
+- **Then:** Thorax. Offer the ~50-block merge to `main` when the count reaches about 49–50 (i.e., after the Back batch).
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -55,15 +55,16 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 14: OPP 22 Things (history timeline, tenets verbatim, OMT complaints/values, five models) — OPP course complete (23/23); ANATOMY Lower Limb 01 Organization (limb rotation, dermatomes, saphenous veins, perforators/varicose/DVT, inguinal nodes, fascia lata/IT tract/saphenous opening, compartments) and 02 Anterior Thigh (cutaneous nn./meralgia, femoral triangle/sheath/canal/ring, femoral hernia + corona mortis, muscles, psoas abscess, patellar stability/fracture, Osgood-Schlatter, femoral a./profunda/nerve block).
 - 2026-12-08 — Batch 15: ANATOMY LL 03 Medial Compartment (adductors, composite adductor magnus, obturator n./a., hip→knee referred pain, adductor canal + block, neurectomy/tenotomy), 04 Gluteal Region (cluneal nn., glutei, short rotators, piriformis key, Trendelenburg/lurching/gluteus maximus gait, IM injection zone, trochanteric vs cruciate anastomosis, sciatic n./block, piriformis syndrome), 05 Posterior Thigh/Popliteal Fossa (true hamstring criteria, pes anserinus/bursitis, avulsion, fossa boundaries/layers, popliteal a. aneurysm, tibial vs common fibular, popliteal nodes).
 - 2026-12-08 — Batch 16: ANATOMY LL 06 Posterior Leg (cutaneous nn., shin splints, triceps surae + soleus pump, Achilles tendinitis/rupture/tennis leg, deep calf, posterior tibial a., tarsal tunnel), 07 Sole of Foot (cutaneous, plantar fasciitis/spur, 4 layers + LAFF, plantar arch, Morton neuroma vs syndrome, arches, flexible vs rigid pes planus), 08 Anterior & Lateral Leg/Dorsum (extensor/fibular retinacula orders, dorsalis pedis, fibular n. lesions/steppage vs slap gait, 5th MT avulsion vs Jones, anterior compartment syndrome, necrotizing fasciitis). Flag: superior retinaculum order (EHL lateral) differs from the ankle mnemonic (EHL second) by level.
+- 2026-12-08 — Batch 17: ANATOMY LL 09 Hip Joint (neck-shaft angle/coxa vara-valga, anteversion, SCFE, capsule + iliofemoral/pubofemoral/ischiofemoral, femoral head blood supply child vs adult, neck vs intertrochanteric fx, posterior dislocation, DDH), 10 Knee Joint (Q-angle, varum/valgum, collaterals/cruciates, menisci, locking/unlocking, unhappy triad, bursae, Baker cyst, chondromalacia), 11 Ankle & Foot Joints (mortise, deltoid vs lateral ligs, inversion/eversion sprains, syndesmosis, bi-/trimalleolar fx, subtalar/TCN/midtarsal joints, plantar ligs, navicular & 5th MT avulsions, hallux valgus, hammer vs claw toe, clubfoot). Flag: lecture pairs medial-rotation pain with the medial meniscus, opposite to the McMurray convention (warn callout in the knee block).
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 43 · Pending: 169
+**Total lectures: 212** · Completed: 46 · Pending: 166
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 20 |
+| anatomy | 52 | 23 |
 | fmm1 | 35 | 0 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
@@ -146,11 +147,11 @@ Read this first at the start of every session.
   <sub>07_SoleOfFoot (with voiceover).pptx</sub>
 - [x] `anatomy/anterior-lateral-leg-and-dorsum-foot` — Anterior&Lateral Leg And Dorsum Foot  
   <sub>08_Anterior&LateralLegAndDorsumFoot (with voiceover).pptx</sub>
-- [ ] `anatomy/hip-joint` — Hip Joint  
+- [x] `anatomy/hip-joint` — Hip Joint  
   <sub>09_Hip Joint (with voiceover).pptx</sub>
-- [ ] `anatomy/knee-joint` — Knee Joint  
+- [x] `anatomy/knee-joint` — Knee Joint  
   <sub>10_KneeJoint (with voiceover).pptx</sub>
-- [ ] `anatomy/ankle-foot-joints` — Ankle&Foot Joints  
+- [x] `anatomy/ankle-foot-joints` — Ankle&Foot Joints  
   <sub>11_Ankle&FootJoints (with voiceover).pptx</sub>
 
 ### anatomy / trunk
