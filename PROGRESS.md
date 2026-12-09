@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/perineum-part-1` — ANATOMY/Perineum part 1 (with voiceover).pptx (batch 20 also did Posterior Abdominal Wall & Diaphragm and Bony Pelvis). 55 blocks done.
-- **Next in queue:** `ANATOMY/Perineum part 2 OMS (with voiceover).pptx` (finishes Trunk), then Head & Neck: `ANATOMY/01&02 Neck-Fascial Organization & Posterior riangle (with voiceover).pptx`, `ANATOMY/03 Neck-Anterior Triangle (with voiceover).pptx`
-- **Then:** rest of Head & Neck (Great Vs & Prevertebral, Scalp/Face/Parotid, Temporal/Infratemporal/Pterygopalatine, Skull/Cervical/CNs). Merged to `main` at 49 blocks (2026-12-08); offer the next merge around ~99–100 blocks.
+- **Last completed lecture:** `anatomy/neck-anterior-triangle` — ANATOMY/03 Neck-Anterior Triangle (with voiceover).pptx (batch 21 also did Perineum part 2 and Neck Fascia/Posterior Triangle). 58 blocks done; **Trunk complete**.
+- **Next in queue:** Head & Neck: `ANATOMY/04 Neck-Great Vs & Prevertebral Ms (with voiceover).pptx`, `ANATOMY/Scalp, Face and parotid (with voice over).pptx`, `ANATOMY/Temporal, Infratemporal and Pterygopalatine fossae (with voiceover).pptx`
+- **Then:** `ANATOMY/OMS MSK An Overview on the Anatomy of the Skull, Cervical Vertebrae and Cranial nerves (With Voiceover).pptx`, then Embryology and Intro/Imaging. Merged to `main` at 49 blocks (2026-12-08); offer the next merge around ~99–100 blocks.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -60,15 +60,16 @@ Read this first at the start of every session.
 - 2026-12-08 — Merged `dev` → `main` (49 blocks, 1,028 questions); one production deploy.
 - 2026-12-08 — Batch 19: ANATOMY Trunk: Thoracic Wall (Abouzaid: sternum/sternal angle, ribs + joints, cervical rib/TOS, intercostal layers + V-A-N + needle sites, INB, posterior/anterior intercostal and internal thoracic aa., azygos system, SVC/IVC collaterals, lymph, shingles), Abdomen Introduction (Imam: quadrants/regions, Camper/Scarpa, 5 muscles, rectus sheath/arcuate line, umbilical folds/fossae, T7–L1, epigastric aa., thoracoepigastric v./caput medusae, lymph, incisions), Inguinal Canal (Imam: rings, walls, contents, processus vaginalis, cord + fasciae, cremasteric reflex, female canal, 6 defenses, direct vs indirect, exam, repair terms). Flags: lecture says both obliques rotate trunk to the same side (texts: EO opposite side); one slide puts superficial ring medial to the pubic tubercle (standard + palpation slide: superolateral). Added systems Gastrointestinal/Reproductive to trunk blocks.
 - 2026-12-08 — Batch 20: ANATOMY Trunk (Imam): Posterior Abdominal Wall & Diaphragm (bones, psoas/QL/iliacus, psoas abscess, diaphragm origins/arcuate ligs/openings T8-T10-T12/minor S-S-S/domes/blood, traumatic hernia, aorta branches, AAA, IVC + 3 collateral routes, lymph, sympathetic trunk, lumbar plexus vs psoas), Bony Pelvis (hip bone parts, true/false pelvis, inlet/outlet, male vs female, SI/pubic joints + ligaments, sciatic foramina, walls, levator ani parts, pelvic peritoneum pouches, endopelvic fascia, cervical ligaments, male pelvic fascia), Perineum 1 (triangles, ischioanal fossa/pudendal canal, anal canal + pectinate vs Hilton line table, sphincters, hemorrhoids/portocaval, UG diaphragm, perineal body, deep/superficial pouches, urethra, Colles fascia, Bartholin, episiotomy, pudendal nerve + block, arteries). No lecture errors flagged this batch.
+- 2026-12-08 — Batch 21: Perineum 2 (Imam: scrotal layers/tunica vaginalis vs albuginea, testis internal, epididymis, ductus course, cord, testicular arteries/pampiniform/left varicocele, lymph, T10 innervation, hydrocele/varicocele/epididymitis, urethra parts, Buck fascia, penis, extravasation diagram, ED); Neck Fascia & Posterior Triangle (Abouzaid: platysma, investing/pretracheal/prevertebral/alar, carotid sheath, retropharyngeal/danger/prevertebral spaces + infections, SCM + torticollis, posterior triangle contents, CN XI, Erb point, cervical plexus, phrenic, block); Anterior Triangle (Abouzaid: 4 subtriangles, hyoid, supra/infrahyoids + nerves, thyroid arteries/veins/RLN, goiter, thyroidectomy complications, parathyroids, trachea/esophagus, tracheostomy). Flags: ductus turns medially at the ischial spine (slide says tuberosity); "cervical dystocia" should be dystonia.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 55 · Pending: 157
+**Total lectures: 212** · Completed: 58 · Pending: 154
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 32 |
+| anatomy | 52 | 35 |
 | fmm1 | 35 | 0 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
@@ -111,9 +112,9 @@ Read this first at the start of every session.
 
 ### anatomy / head-neck
 
-- [ ] `anatomy/neck-fascial-organization-posterior-triangle` — Neck-Fascial Organization & Posterior Triangle  
+- [x] `anatomy/neck-fascial-organization-posterior-triangle` — Neck-Fascial Organization & Posterior Triangle  
   <sub>01&02 Neck-Fascial Organization & Posterior riangle (with voiceover).pptx</sub>
-- [ ] `anatomy/neck-anterior-triangle` — Neck-Anterior Triangle  
+- [x] `anatomy/neck-anterior-triangle` — Neck-Anterior Triangle  
   <sub>03 Neck-Anterior Triangle (with voiceover).pptx</sub>
 - [ ] `anatomy/neck-great-vs-prevertebral-ms` — Neck-Great Vs & Prevertebral Ms  
   <sub>04 Neck-Great Vs & Prevertebral Ms (with voiceover).pptx</sub>
@@ -170,7 +171,7 @@ Read this first at the start of every session.
   <sub>CAI 2021 Abdomen introduction (with voiceover).pptx</sub>
 - [x] `anatomy/perineum-part-1` — Perineum part 1  
   <sub>Perineum part 1 (with voiceover).pptx</sub>
-- [ ] `anatomy/perineum-part-2` — Perineum part 2  
+- [x] `anatomy/perineum-part-2` — Perineum part 2  
   <sub>Perineum part 2 OMS (with voiceover).pptx</sub>
 - [x] `anatomy/posterior-abdominal-wall-and-diaphragm` — Posterior Abdominal wall and Diaphragm  
   <sub>Posterior Abdominal wall and Diaphragm (with voiceover).pptx</sub>
