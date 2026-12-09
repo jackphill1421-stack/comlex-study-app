@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/ankle-foot-joints` — ANATOMY/11_Ankle&FootJoints (with voiceover).pptx (batch 17 also did 09 Hip Joint and 10 Knee Joint). 46 blocks done; **Lower Limb complete**.
-- **Next in queue:** Back & Vertebral Column: `ANATOMY/Fall 2021 Vertebral Column (with voiceover).pptx`, `ANATOMY/Fall 2021 Suboccipital region (with voiceover).pptx`, `ANATOMY/Back Region Correlations with voice over.pptx` (would bring the total to 49)
-- **Then:** Thorax. Offer the ~50-block merge to `main` when the count reaches about 49–50 (i.e., after the Back batch).
+- **Last completed lecture:** `anatomy/back-region-correlations` — ANATOMY/Back Region Correlations with voice over.pptx (batch 18 also did Vertebral Column and Suboccipital Region). 49 blocks done; **Lower Limb and Back complete**.
+- **Next in queue:** Thorax/Abdomen: `ANATOMY/01 Thoracic Wall_ PPT (with voiceover) (1).pptx`, `ANATOMY/CAI 2021 Abdomen introduction (with voiceover).pptx`, `ANATOMY/Abdominal wall, Inguinal canal and spermatic cord with (voice over).pptx`
+- **Then:** Posterior Abdominal Wall & Diaphragm, Bony Pelvis, Perineum 1–2. **At 49 blocks: offer the ~50-block merge `dev` → `main` now** (user's rule).
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -56,15 +56,16 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 15: ANATOMY LL 03 Medial Compartment (adductors, composite adductor magnus, obturator n./a., hip→knee referred pain, adductor canal + block, neurectomy/tenotomy), 04 Gluteal Region (cluneal nn., glutei, short rotators, piriformis key, Trendelenburg/lurching/gluteus maximus gait, IM injection zone, trochanteric vs cruciate anastomosis, sciatic n./block, piriformis syndrome), 05 Posterior Thigh/Popliteal Fossa (true hamstring criteria, pes anserinus/bursitis, avulsion, fossa boundaries/layers, popliteal a. aneurysm, tibial vs common fibular, popliteal nodes).
 - 2026-12-08 — Batch 16: ANATOMY LL 06 Posterior Leg (cutaneous nn., shin splints, triceps surae + soleus pump, Achilles tendinitis/rupture/tennis leg, deep calf, posterior tibial a., tarsal tunnel), 07 Sole of Foot (cutaneous, plantar fasciitis/spur, 4 layers + LAFF, plantar arch, Morton neuroma vs syndrome, arches, flexible vs rigid pes planus), 08 Anterior & Lateral Leg/Dorsum (extensor/fibular retinacula orders, dorsalis pedis, fibular n. lesions/steppage vs slap gait, 5th MT avulsion vs Jones, anterior compartment syndrome, necrotizing fasciitis). Flag: superior retinaculum order (EHL lateral) differs from the ankle mnemonic (EHL second) by level.
 - 2026-12-08 — Batch 17: ANATOMY LL 09 Hip Joint (neck-shaft angle/coxa vara-valga, anteversion, SCFE, capsule + iliofemoral/pubofemoral/ischiofemoral, femoral head blood supply child vs adult, neck vs intertrochanteric fx, posterior dislocation, DDH), 10 Knee Joint (Q-angle, varum/valgum, collaterals/cruciates, menisci, locking/unlocking, unhappy triad, bursae, Baker cyst, chondromalacia), 11 Ankle & Foot Joints (mortise, deltoid vs lateral ligs, inversion/eversion sprains, syndesmosis, bi-/trimalleolar fx, subtalar/TCN/midtarsal joints, plantar ligs, navicular & 5th MT avulsions, hallux valgus, hammer vs claw toe, clubfoot). Flag: lecture pairs medial-rotation pain with the medial meniscus, opposite to the McMurray convention (warn callout in the knee block).
+- 2026-12-08 — Batch 18: ANATOMY Back: Vertebral Column (regional/atypical vertebrae, sacrum, joints, disc, ligaments, innervation incl. facet dorsal rami, vessels, curvatures, spina bifida, laminectomy), Suboccipital Region (C0–C3 joints, C1/C2, 4 muscles, triangle, occipital nerves), Back Region Correlations (LBP categories/red flags/differential, sprain vs strain, spondylo- terms, L5 root, LP case, C1 fracture case with craniovertebral ligaments, imaging/T1 vs T2). Lecturer: A. Imam, MD, PhD. Flag: lecture lists CN XI in PICA/lateral medullary deficits; standard list is V, VIII, IX, X (warn callout).
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 46 · Pending: 166
+**Total lectures: 212** · Completed: 49 · Pending: 163
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 23 |
+| anatomy | 52 | 26 |
 | fmm1 | 35 | 0 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
@@ -75,11 +76,11 @@ Read this first at the start of every session.
 
 ### anatomy / back
 
-- [ ] `anatomy/back-region-correlations` — Back Region Correlations  
+- [x] `anatomy/back-region-correlations` — Back Region Correlations  
   <sub>Back Region Correlations with voice over.pptx</sub>
-- [ ] `anatomy/suboccipital-region` — Suboccipital region  
+- [x] `anatomy/suboccipital-region` — Suboccipital region  
   <sub>Fall 2021 Suboccipital region (with voiceover).pptx</sub>
-- [ ] `anatomy/vertebral-column` — Vertebral Column  
+- [x] `anatomy/vertebral-column` — Vertebral Column  
   <sub>Fall 2021 Vertebral Column (with voiceover).pptx</sub>
 
 ### anatomy / embryology
