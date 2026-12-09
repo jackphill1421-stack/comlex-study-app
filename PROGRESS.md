@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/temporal-infratemporal-and-pterygopalatine-fossae` — ANATOMY/Temporal, Infratemporal and Pterygopalatine fossae (with voiceover).pptx (batch 22 also did Great Vs & Prevertebral Ms and Scalp/Face/Parotid). 61 blocks done.
-- **Next in queue:** `ANATOMY/OMS MSK An Overview on the Anatomy of the Skull, Cervical Vertebrae and Cranial nerves (With Voiceover).pptx` (finishes Head & Neck), then Intro/Imaging: `ANATOMY/OMS1 General Introduction to Anatomy.pptx`, `ANATOMY/OMS1 Overview of system-based Anatomy.pptx`
-- **Then:** `ANATOMY/Fall 2021 Introduction to medical imaging (with voiceover) (2).pptx`, then Embryology (01EMB–06EMB, musculoskeletal/limbs, face/palate, cranium, pharyngeal arches). Merged to `main` at 49 blocks (2026-12-08); offer the next merge around ~99–100 blocks.
+- **Last completed lecture:** `anatomy/overview-of-system-based-anatomy` — ANATOMY/OMS1 Overview of system-based Anatomy.pptx (batch 23 also did the Skull/Cervical Vertebrae/Cranial Nerves overview and General Introduction to Anatomy). 64 blocks done; Head & Neck group complete.
+- **Next in queue:** `ANATOMY/Fall 2021 Introduction to medical imaging (with voiceover) (2).pptx` (finishes Intro/Imaging), then Embryology starting with `01EMB_Inroduction to Human Development..pptx`
+- **Then:** the rest of Embryology (02EMB–06EMB, musculoskeletal/limbs, face/palate, cranium, pharyngeal arches). Merged to `main` at 49 blocks (2026-12-08); offer the next merge around ~99–100 blocks.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -62,15 +62,16 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 20: ANATOMY Trunk (Imam): Posterior Abdominal Wall & Diaphragm (bones, psoas/QL/iliacus, psoas abscess, diaphragm origins/arcuate ligs/openings T8-T10-T12/minor S-S-S/domes/blood, traumatic hernia, aorta branches, AAA, IVC + 3 collateral routes, lymph, sympathetic trunk, lumbar plexus vs psoas), Bony Pelvis (hip bone parts, true/false pelvis, inlet/outlet, male vs female, SI/pubic joints + ligaments, sciatic foramina, walls, levator ani parts, pelvic peritoneum pouches, endopelvic fascia, cervical ligaments, male pelvic fascia), Perineum 1 (triangles, ischioanal fossa/pudendal canal, anal canal + pectinate vs Hilton line table, sphincters, hemorrhoids/portocaval, UG diaphragm, perineal body, deep/superficial pouches, urethra, Colles fascia, Bartholin, episiotomy, pudendal nerve + block, arteries). No lecture errors flagged this batch.
 - 2026-12-08 — Batch 21: Perineum 2 (Imam: scrotal layers/tunica vaginalis vs albuginea, testis internal, epididymis, ductus course, cord, testicular arteries/pampiniform/left varicocele, lymph, T10 innervation, hydrocele/varicocele/epididymitis, urethra parts, Buck fascia, penis, extravasation diagram, ED); Neck Fascia & Posterior Triangle (Abouzaid: platysma, investing/pretracheal/prevertebral/alar, carotid sheath, retropharyngeal/danger/prevertebral spaces + infections, SCM + torticollis, posterior triangle contents, CN XI, Erb point, cervical plexus, phrenic, block); Anterior Triangle (Abouzaid: 4 subtriangles, hyoid, supra/infrahyoids + nerves, thyroid arteries/veins/RLN, goiter, thyroidectomy complications, parathyroids, trachea/esophagus, tracheostomy). Flags: ductus turns medially at the ischial spine (slide says tuberosity); "cervical dystocia" should be dystonia.
 - 2026-12-08 — Batch 22: Great Vs & Prevertebral Ms (Abouzaid: CCA/sinus/body, ECA branches diagram, ICA, IJV, CVC routes, prevertebral + scalenes, cervical sympathetic ganglia, Horner, subclavian parts diagram, steal, phrenic, vagus); Scalp/Face/Parotid (Imam: SCALP layers diagram, subgaleal vs cephalohematoma, scalp nerves/arteries, facial expression muscles, CN VII branches diagram, Bell palsy, V1–V3, trigeminal neuralgia, facial vessels/danger triangle, lymph, parotid relations/contents/innervation, Frey); Temporal/Infratemporal/PPF (Imam: temporal fossa/pterion, mastication muscles, TMJ, ITF, maxillary artery diagram, pterygoid plexus, V3 diagram, otic ganglion, blocks, PPF openings, V2, PPG). Flags: IJV joins subclavian VEIN (slide says artery); frontalis raises eyebrows; Bell sign = upward eye roll; TN attacks are seconds–2 min (slide >15 min); auriculotemporal is posterior division; chorda tympani crosses the middle ear (slide says internal ear).
+- 2026-12-08 — Batch 23: Skull/Cervical Vertebrae/CN overview (Imam: neuro- vs viscerocranium, suture/synchondrosis/TMJ, fontanelles diagram, normas, pterion/EDH, blowout teardrop sign, norma basalis foramina, cranial fossae exit diagram, C1/C2/C7, OA vs AA, CN groups/functions); General Introduction to Anatomy (Imam: subdisciplines, regional vs systemic, anatomical position, planes diagram, axial CT viewing diagram, directional and movement terms); Overview of System-Based Anatomy (Imam: skin/fascia + burn depth diagram, bone supply/periosteum, joint classification diagram, synovial types, muscle naming/motor unit/spindle vs GTO, vessel walls/end arteries, lymph territories diagram, GSA/GSE/GVA/GVE, cord/cauda equina, PNS). Flags: calvarial sutures do not fuse in infancy (metopic does); posterior fontanelle closes ~1–3 mo (slide 8–9 mo); maxilla omitted from pneumatic bones; diploë = spongy layer; transverse sinus at superior (not inferior) nuchal line; TMJ surfaces are fibrocartilage; ossicles also have synovial joints; SO action vs test position; V carries IX's parotid fibers; dermis not the regenerative layer; cardiac muscle is striated; trapezius proprioception via ventral rami C3–C4; elastic laminae most distinct in muscular arteries; right lymphatic duct does not reach the umbilicus; odd GVA example. Also fixed tools/extract_pptx.py crash on slides whose notes slide has no text frame.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 61 · Pending: 151
+**Total lectures: 212** · Completed: 64 · Pending: 148
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 38 |
+| anatomy | 52 | 41 |
 | fmm1 | 35 | 0 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
@@ -119,7 +120,7 @@ Read this first at the start of every session.
   <sub>03 Neck-Anterior Triangle (with voiceover).pptx</sub>
 - [x] `anatomy/neck-great-vs-prevertebral-ms` — Neck-Great Vs & Prevertebral Ms  
   <sub>04 Neck-Great Vs & Prevertebral Ms (with voiceover).pptx</sub>
-- [ ] `anatomy/skull-cervical-vertebrae-cranial-nerves` — Skull, Cervical Vertebrae & Cranial Nerves Overview  
+- [x] `anatomy/skull-cervical-vertebrae-cranial-nerves` — Skull, Cervical Vertebrae & Cranial Nerves Overview  
   <sub>OMS MSK An Overview on the Anatomy of the Skull, Cervical Vertebrae and Cranial nerves (With Voiceover).pptx</sub>
 - [x] `anatomy/scalp-face-and-parotid` — Scalp, Face and parotid  
   <sub>Scalp, Face and parotid (with voice over).pptx</sub>
@@ -130,9 +131,9 @@ Read this first at the start of every session.
 
 - [ ] `anatomy/introduction-to-medical-imaging` — Introduction to medical imaging  
   <sub>Fall 2021 Introduction to medical imaging (with voiceover) (2).pptx</sub>
-- [ ] `anatomy/general-introduction-to-anatomy` — General Introduction to Anatomy  
+- [x] `anatomy/general-introduction-to-anatomy` — General Introduction to Anatomy  
   <sub>OMS1 General Introduction to Anatomy.pptx</sub>
-- [ ] `anatomy/overview-of-system-based-anatomy` — Overview of System-Based Anatomy  
+- [x] `anatomy/overview-of-system-based-anatomy` — Overview of System-Based Anatomy  
   <sub>OMS1 Overview of system-based Anatomy.pptx</sub>
 
 ### anatomy / lower-limb
