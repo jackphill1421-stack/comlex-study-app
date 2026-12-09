@@ -41,7 +41,7 @@ def main(src, dst):
         for shape in slide.shapes:
             shape_text(shape, body)
         lines.extend(body)
-        if slide.has_notes_slide:
+        if slide.has_notes_slide and slide.notes_slide.notes_text_frame is not None:
             notes = slide.notes_slide.notes_text_frame.text.strip()
             if notes:
                 lines.append("NOTES: " + notes.replace("\n", " "))

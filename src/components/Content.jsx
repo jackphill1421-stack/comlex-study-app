@@ -173,6 +173,7 @@ function Callout({ node, beyond }) {
 function SlideFigure({ node, block }) {
   const [zoom, setZoom] = useState(false)
   const [missing, setMissing] = useState(false)
+  const [retry, setRetry] = useState(0)
   const n = String(node.n).padStart(2, '0')
   const src = `${import.meta.env.BASE_URL}slides/${block.id}/slide-${n}.webp`
   const sourceName = block.source.split('/').pop()
@@ -180,12 +181,23 @@ function SlideFigure({ node, block }) {
   return (
     <figure className="overflow-hidden rounded-xl border border-slate-200 dark:border-slate-700">
       {missing ? (
-        <div className="bg-slate-100 p-4 text-xs text-slate-500 dark:bg-slate-800">
-          Image not found: <code>{src}</code>
+        <div className="space-y-2 bg-slate-100 p-4 text-xs text-slate-500 dark:bg-slate-800">
+          <p>
+            Couldn't load this slide image. You may be offline, or the site may be unavailable.
+          </p>
+          <button
+            onClick={() => {
+              setRetry((r) => r + 1)
+              setMissing(false)
+            }}
+            className="rounded-lg border border-slate-300 px-3 py-1 font-semibold text-slate-700 dark:border-slate-600 dark:text-slate-200"
+          >
+            Retry
+          </button>
         </div>
       ) : (
         <button onClick={() => setZoom(true)} className="block w-full bg-white" aria-label="Enlarge slide">
-          <img src={src} alt={node.caption} loading="lazy" className="w-full" onError={() => setMissing(true)} />
+          <img key={retry} src={src} alt={node.caption} loading="lazy" className="w-full" onError={() => setMissing(true)} />
         </button>
       )}
       <figcaption className="space-y-1.5 bg-slate-50 p-3 text-sm dark:bg-slate-800/60">

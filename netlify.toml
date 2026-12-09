@@ -5,6 +5,12 @@
 [build.environment]
   NODE_VERSION = "20"
 
+# A missing slide should be a real 404, not index.html served as an "image".
+[[redirects]]
+  from = "/slides/*"
+  to = "/404.html"
+  status = 404
+
 # Single-page app: send every route to index.html.
 [[redirects]]
   from = "/*"

@@ -4,10 +4,10 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `anatomy/back-region-correlations` — ANATOMY/Back Region Correlations with voice over.pptx (batch 18 also did Vertebral Column and Suboccipital Region). 49 blocks done; **Lower Limb and Back complete**.
-- **Next in queue:** Thorax/Abdomen: `ANATOMY/01 Thoracic Wall_ PPT (with voiceover) (1).pptx`, `ANATOMY/CAI 2021 Abdomen introduction (with voiceover).pptx`, `ANATOMY/Abdominal wall, Inguinal canal and spermatic cord with (voice over).pptx`
-- **Then:** Posterior Abdominal Wall & Diaphragm, Bony Pelvis, Perineum 1–2. **At 49 blocks: offer the ~50-block merge `dev` → `main` now** (user's rule).
-- **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: initial app + first 2 lectures (Brachial Plexus, Somatic Dysfunction). When the completed count reaches ~50, tell the user and offer the merge; otherwise push to `dev` only.
+- **Last completed lecture:** `fmm1/smooth-muscle` — FMM1/Physiology.zip/PHY#7 - Smooth muscle DSR OMS Fall 2026.pptx (batch 36 also did PHY#5 ANS and PHY#6 Skeletal muscle). 101 blocks done; ANATOMY complete (75); FMM1 Biochemistry complete (14); FMM1 Histology complete (6); FMM1 Physiology 6 of 7.
+- **Next in queue:** FMM1/Physiology.zip/Visceral (autonomic) nervous system overview (Wednesday 8-19 1pm).pptx → `fmm1/visceral-autonomic-nervous-system-overview` (last FMM1 Physiology lecture), then FMM1 Genetics (Genetics_export (1).zip; see inventory). Physiology zip is unzipped at `/home/claude/work/zip/fmm1phys/` (re-stage `FMM1/Physiology_export (1).zip` in a new session). Manifest source convention: `FMM1/Physiology.zip/<file name>`, group `physiology`, discipline `Physiology`. **Use the block ids already listed in the inventory below.**
+- **Then:** FMM1 Genetics, then FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08) and at 101 blocks (2026-12-09, after Batch 36); merge again about every 50 blocks (~150) or when the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
+- **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: 101 blocks (2026-12-09). When the completed count reaches ~150, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
 ## Session checklist
@@ -57,16 +57,37 @@ Read this first at the start of every session.
 - 2026-12-08 — Batch 16: ANATOMY LL 06 Posterior Leg (cutaneous nn., shin splints, triceps surae + soleus pump, Achilles tendinitis/rupture/tennis leg, deep calf, posterior tibial a., tarsal tunnel), 07 Sole of Foot (cutaneous, plantar fasciitis/spur, 4 layers + LAFF, plantar arch, Morton neuroma vs syndrome, arches, flexible vs rigid pes planus), 08 Anterior & Lateral Leg/Dorsum (extensor/fibular retinacula orders, dorsalis pedis, fibular n. lesions/steppage vs slap gait, 5th MT avulsion vs Jones, anterior compartment syndrome, necrotizing fasciitis). Flag: superior retinaculum order (EHL lateral) differs from the ankle mnemonic (EHL second) by level.
 - 2026-12-08 — Batch 17: ANATOMY LL 09 Hip Joint (neck-shaft angle/coxa vara-valga, anteversion, SCFE, capsule + iliofemoral/pubofemoral/ischiofemoral, femoral head blood supply child vs adult, neck vs intertrochanteric fx, posterior dislocation, DDH), 10 Knee Joint (Q-angle, varum/valgum, collaterals/cruciates, menisci, locking/unlocking, unhappy triad, bursae, Baker cyst, chondromalacia), 11 Ankle & Foot Joints (mortise, deltoid vs lateral ligs, inversion/eversion sprains, syndesmosis, bi-/trimalleolar fx, subtalar/TCN/midtarsal joints, plantar ligs, navicular & 5th MT avulsions, hallux valgus, hammer vs claw toe, clubfoot). Flag: lecture pairs medial-rotation pain with the medial meniscus, opposite to the McMurray convention (warn callout in the knee block).
 - 2026-12-08 — Batch 18: ANATOMY Back: Vertebral Column (regional/atypical vertebrae, sacrum, joints, disc, ligaments, innervation incl. facet dorsal rami, vessels, curvatures, spina bifida, laminectomy), Suboccipital Region (C0–C3 joints, C1/C2, 4 muscles, triangle, occipital nerves), Back Region Correlations (LBP categories/red flags/differential, sprain vs strain, spondylo- terms, L5 root, LP case, C1 fracture case with craniovertebral ligaments, imaging/T1 vs T2). Lecturer: A. Imam, MD, PhD. Flag: lecture lists CN XI in PICA/lateral medullary deficits; standard list is V, VIII, IX, X (warn callout).
+- 2026-12-08 — Merged `dev` → `main` (49 blocks, 1,028 questions); one production deploy.
+- 2026-12-08 — Batch 19: ANATOMY Trunk: Thoracic Wall (Abouzaid: sternum/sternal angle, ribs + joints, cervical rib/TOS, intercostal layers + V-A-N + needle sites, INB, posterior/anterior intercostal and internal thoracic aa., azygos system, SVC/IVC collaterals, lymph, shingles), Abdomen Introduction (Imam: quadrants/regions, Camper/Scarpa, 5 muscles, rectus sheath/arcuate line, umbilical folds/fossae, T7–L1, epigastric aa., thoracoepigastric v./caput medusae, lymph, incisions), Inguinal Canal (Imam: rings, walls, contents, processus vaginalis, cord + fasciae, cremasteric reflex, female canal, 6 defenses, direct vs indirect, exam, repair terms). Flags: lecture says both obliques rotate trunk to the same side (texts: EO opposite side); one slide puts superficial ring medial to the pubic tubercle (standard + palpation slide: superolateral). Added systems Gastrointestinal/Reproductive to trunk blocks.
+- 2026-12-08 — Batch 20: ANATOMY Trunk (Imam): Posterior Abdominal Wall & Diaphragm (bones, psoas/QL/iliacus, psoas abscess, diaphragm origins/arcuate ligs/openings T8-T10-T12/minor S-S-S/domes/blood, traumatic hernia, aorta branches, AAA, IVC + 3 collateral routes, lymph, sympathetic trunk, lumbar plexus vs psoas), Bony Pelvis (hip bone parts, true/false pelvis, inlet/outlet, male vs female, SI/pubic joints + ligaments, sciatic foramina, walls, levator ani parts, pelvic peritoneum pouches, endopelvic fascia, cervical ligaments, male pelvic fascia), Perineum 1 (triangles, ischioanal fossa/pudendal canal, anal canal + pectinate vs Hilton line table, sphincters, hemorrhoids/portocaval, UG diaphragm, perineal body, deep/superficial pouches, urethra, Colles fascia, Bartholin, episiotomy, pudendal nerve + block, arteries). No lecture errors flagged this batch.
+- 2026-12-08 — Batch 21: Perineum 2 (Imam: scrotal layers/tunica vaginalis vs albuginea, testis internal, epididymis, ductus course, cord, testicular arteries/pampiniform/left varicocele, lymph, T10 innervation, hydrocele/varicocele/epididymitis, urethra parts, Buck fascia, penis, extravasation diagram, ED); Neck Fascia & Posterior Triangle (Abouzaid: platysma, investing/pretracheal/prevertebral/alar, carotid sheath, retropharyngeal/danger/prevertebral spaces + infections, SCM + torticollis, posterior triangle contents, CN XI, Erb point, cervical plexus, phrenic, block); Anterior Triangle (Abouzaid: 4 subtriangles, hyoid, supra/infrahyoids + nerves, thyroid arteries/veins/RLN, goiter, thyroidectomy complications, parathyroids, trachea/esophagus, tracheostomy). Flags: ductus turns medially at the ischial spine (slide says tuberosity); "cervical dystocia" should be dystonia.
+- 2026-12-08 — Batch 22: Great Vs & Prevertebral Ms (Abouzaid: CCA/sinus/body, ECA branches diagram, ICA, IJV, CVC routes, prevertebral + scalenes, cervical sympathetic ganglia, Horner, subclavian parts diagram, steal, phrenic, vagus); Scalp/Face/Parotid (Imam: SCALP layers diagram, subgaleal vs cephalohematoma, scalp nerves/arteries, facial expression muscles, CN VII branches diagram, Bell palsy, V1–V3, trigeminal neuralgia, facial vessels/danger triangle, lymph, parotid relations/contents/innervation, Frey); Temporal/Infratemporal/PPF (Imam: temporal fossa/pterion, mastication muscles, TMJ, ITF, maxillary artery diagram, pterygoid plexus, V3 diagram, otic ganglion, blocks, PPF openings, V2, PPG). Flags: IJV joins subclavian VEIN (slide says artery); frontalis raises eyebrows; Bell sign = upward eye roll; TN attacks are seconds–2 min (slide >15 min); auriculotemporal is posterior division; chorda tympani crosses the middle ear (slide says internal ear).
+- 2026-12-08 — Batch 23: Skull/Cervical Vertebrae/CN overview (Imam: neuro- vs viscerocranium, suture/synchondrosis/TMJ, fontanelles diagram, normas, pterion/EDH, blowout teardrop sign, norma basalis foramina, cranial fossae exit diagram, C1/C2/C7, OA vs AA, CN groups/functions); General Introduction to Anatomy (Imam: subdisciplines, regional vs systemic, anatomical position, planes diagram, axial CT viewing diagram, directional and movement terms); Overview of System-Based Anatomy (Imam: skin/fascia + burn depth diagram, bone supply/periosteum, joint classification diagram, synovial types, muscle naming/motor unit/spindle vs GTO, vessel walls/end arteries, lymph territories diagram, GSA/GSE/GVA/GVE, cord/cauda equina, PNS). Flags: calvarial sutures do not fuse in infancy (metopic does); posterior fontanelle closes ~1–3 mo (slide 8–9 mo); maxilla omitted from pneumatic bones; diploë = spongy layer; transverse sinus at superior (not inferior) nuchal line; TMJ surfaces are fibrocartilage; ossicles also have synovial joints; SO action vs test position; V carries IX's parotid fibers; dermis not the regenerative layer; cardiac muscle is striated; trapezius proprioception via ventral rami C3–C4; elastic laminae most distinct in muscular arteries; right lymphatic duct does not reach the umbilicus; odd GVA example. Also fixed tools/extract_pptx.py crash on slides whose notes slide has no text frame.
+- 2026-12-09 — Fix: home-screen app showed "Image not found" for every slide while Safari worked. Service worker now caches only real image responses (cache renamed `slide-images-v2`), deletes the old `slide-images` cache on activate (`public/sw-cleanup.js`), never serves the app page for /slides/ requests, and Netlify returns a real 404 for missing slides. Slide figure shows a Retry button instead of "Image not found". Needs a main deploy to reach a home-screen app installed from the production URL.
+- 2026-12-09 — Batch 24: Introduction to Medical Imaging (Imam: transmission/reflection/emission diagram, projection vs tomographic, x-ray production, density ladder + HU diagram, barium/iodine contrast studies, fluoroscopy, CT/MPR, US frequency trade-off, T1 vs T2, modality-choice tables); Introduction to Human Development (Ishteiwy: periods timeline with gestational-age offset, mitosis vs meiosis, nondisjunction, trisomy 21, cri-du-chat, PWS/Angelman imprinting diagram, PGC migration, teratoma, spermatogenesis vs oogenesis arrests diagram, spermiogenesis, LH/FSH); Week 1 (Ishteiwy: 28-day hormone/ovary/endometrium diagram, follicle stages, ovulation, corpus luteum/hCG, capacitation and 3 phases of fertilization, polyspermy block, cleavage/morula/blastocyst journey diagram, uterine phases, implantation, ectopic sites, contraception, infertility, IVF/ICSI and risks). Flags: radiography has a 5th density (metal/contrast); T2 fat is not reliably darkest (slide's own T2 shows bright fat); MSK ultrasound is widely used; 'weeks 3–8 gestation' is fertilization age, gestational (LMP) age is ~2 weeks more; crossing over happens in prophase I (pachytene); functional endometrium = compact + spongy layers.
+- 2026-12-09 — Batch 25: Weeks 2–3 (Ishteiwy: week-of-twos diagram, day-by-day table, decidual reaction, complete vs partial mole, gastrulation/primitive streak/FGF8, teratoma, caudal dysgenesis, notochord/neurenteric canal, allantois/urachal anomalies, villus maturation diagram); Weeks 3–8 (neurulation and neuropore days, BMP gradient, neural crest derivatives, NTD types + spina bifida diagram, folate mechanism, mesoderm cross-section diagram, somite differentiation, folding, oropharyngeal/cloacal membranes, endoderm derivatives, yolk sac, HOX/retinoic acid, month-2 landmarks); 3rd Month to Birth (fetal milestones table, erythropoiesis timeline diagram, LBW/IUGR, decidua, placental layers/structure, circulation, what crosses, hormones, accreta/previa, cord insertions, amniotic fluid disorders, MZ twin timing diagram, stages of labor). Flags: adrenal cortex listed as endoderm on the germ-layer slide; primary villus 'cytotrophoblast only' key; limb buds week 5 (texts: end of week 4); ossification answer key says pelvis (slide says long bones/skull); decidua capsularis is at the abembryonic pole; DZ twins 90% vs ~2/3 elsewhere.
+- 2026-12-09 — Batch 26: Birth Defects & Prenatal Diagnosis (Ishteiwy: critical-periods diagram, malformation/disruption/deformation, syndrome vs association, 5 teratology principles, Table 9.1 infectious and chemical teratogens, physical/hormonal agents, FAS criteria, paternal factors, AFP, CVS/amnio/PUBS timing diagram, fetal therapy); Musculoskeletal System & Limbs (Abouzaid: ossification types, joints, resegmentation diagram, vertebral ossification, hemivertebra, ribs/sternum, epimere vs hypomere, myogenesis, Poland, limb signaling diagram AER/ZPA, rotation, limb defects, clubfoot); Development of the Cranium (Ishteiwy: four-part skull grid diagram, calvaria/fontanelle timeline, chondrocranium components, viscerocranium, acrania, craniosynostosis shapes diagram). Skipped slides with patient photos (Zika infant). Flags: FAS 'low birth weight' key vs growth criterion; 'satellite cells' for myoblasts; amniotic bands called deformation (vs disruption); 'dermotome'; chondrocranium forms 'frontal bones'; arch 3 forms thyroid cornu; metopic ~8 yr vs imaging ~first year.
+- 2026-12-09 — Batch 27 (2 lectures, finishes Anatomy): Development of Face, Palate & Nasal Cavities (Abouzaid: prominence map diagram, intermaxillary segment, nasolacrimal duct, primary vs secondary palate, palate/cleft diagram, cleft and facial-cleft tables, nasal cavity/choanae, sinuses); Pharyngeal Arches, Tongue & Thyroid (Ishteiwy: apparatus components, arch derivative table with nerves/arteries, pouch diagram, clefts/membranes, branchial anomalies, Treacher Collins/Pierre Robin/DiGeorge, tongue swellings diagram and innervation table, thyroid descent and anomalies, salivary glands). Skipped patient photos (cleft lips, syndromes). Flag: ethmoid/cribriform credited to medial nasal prominences (bone is chondrocranium).
+- 2026-12-09 — Batch 28 (first FMM1 Biochem): Enzyme Kinetics & Regulation (Michaelis-Menten, Lineweaver-Burk inhibition diagram, allostery, covalent/proteolytic control, compartments, pathway-control diagram); Hexose Metabolism (Parker: GLUTs, HK vs GK, glycolysis control-point diagram, PFK-2/F2,6BP, PK and PKM2, fructose/galactose/polyol diagram and disease table); PPP & Gluconeogenesis (Parker: PPP and glutathione diagram, G6PD deficiency, transketolase/B1, gluconeogenesis bypass diagram, Cori/alanine cycles, substrates). SVG markers switched to markerUnits=userSpaceOnUse. Flags: AAT taught as competitive (it is a serpin suicide inhibitor); compartment slide says glucose-5-phosphatase in Golgi (G6Pase, ER); urate oxidase listed though humans lack it; PKM2 slide says 'protein kinase' (means pyruvate kinase).
+- 2026-12-09 — Batch 29: Glycogen Metabolism (Parker: structure, phosphorolysis and the 3-ATP point, debranching, glycogenin/synthase/branching, cycle diagram, phosphorylation-switch diagram, allosteric table, liver vs muscle); Feed-Fast Cycle (Parker: state table, glucose sources over time, β-cell insulin secretion, insulin/glucagon actions, F2,6BP switch diagram, starvation fuel table, hepatocyte and muscle state tables, exercise/epinephrine receptors); Clinical Correlations Glucose Disorders & GSD (Parker: MODY2, PK deficiency, fructose and galactose disorder tables, GSD map diagram, von Gierke consequences diagram, GSD 0–VII table, Pompe forms, Cori, Andersen, McArdle). Skipped patient photos (cataract eye, von Gierke infant). Block ids follow the inventory slugs (`fmm1/feed-fast-cycle`, `fmm1/clinical-correlations-glucose-metabolism-disorders-glycogen`). Flags: speaker notes say insulin induces 'hexokinase' (glucokinase); feed-fast practice Q3 (FBPase) ambiguous, option A also true, and liver viscerosomatic given as T5–T9 (usually T6–T9 R); 'aldolase reductase' (aldose reductase); HFI 'tested in newborn screen' (it isn't); McArdle 'CK in urine' (CK is serum); PK vignette's maternal uncle implies X-linked (PK is AR); Cori 'majority asymptomatic' overstated.
+- 2026-12-09 — Batch 30: Fibrous Proteins (Bateman: keratin classes and IF assembly, disulfides/arsenic, EBS, collagen structure and Gly-X-Y, hydroxylation/vitamin C, lysyl oxidase/Cu, types table, synthesis diagram with diseases, OI classes and dominant negative, EDS classic vs vascular, elastin hydrophobic recoil, AAT deficiency); Fatty Acid Oxidation preparatory (Parker: classification, adipose lipases, glycerol, carnitine shuttle + β-oxidation diagram, MCFA/VLCFA routes, regulation by malonyl-CoA, propionyl-CoA → succinyl-CoA, α/ω-oxidation, ketone synthesis/use diagram); TCA & Ox Phos (Parker: PDH complex and coenzymes, regulation, arsenic, PDH deficiency and diet, TCA cycle diagram and steps, anaplerosis, ETC diagram with inhibitors, cyanide antidotes, lactic acidemia, Leigh). Skipped patient photos (EBS, blue sclera, EDS skin/faces). Flags: fibrous supplemental table says 'tropocollagen' forms in ER (procollagen); FA ox slide says <C14 'use MCT transporter' (MCFAs cross without carnitine); glycerol metabolism 'liver only' (kidney too); TCA slide calls α-KGDH the key regulatory enzyme (boards: isocitrate DH rate-limiting); arsenate 'inhibits G3PDH' (uncouples GAPDH step); cyanide 'binds Cu(I)' (boards: Fe³⁺ of heme a₃ at the a₃–CuB site).
+- 2026-12-09 — Fixes: (1) Batch 28 blocks (enzyme kinetics, hexose, PPP/gluconeogenesis): ~230 one-word distractor explanations rewritten with real reasons (ids unchanged; script `fixwhy.py` pattern: replace the nth `why:` after `id: 'xx',`). (2) **Answer-choice shuffle:** source files put ~75% of correct answers at B (anatomy 846/1081). `src/lib/startQuiz.js` now shuffles each question's choices per session and remaps `answer` (`shuffleChoices`); progress is keyed on qid and stores right/wrong only, so saved data is unaffected. Authoring convention unchanged; position in source files no longer matters.
+- 2026-12-09 — Batch 31: Membrane Transport Disorders (Bateman: GLUT mechanism and family table, GLUT1 deficiency, CFTR structure/gating, airway vs sweat-duct diagram, CF clinical/diagnosis/supportive care with OMM adjunct, mutation classes, modulators); Lysosomal Storage Diseases (Bateman: management table, gangliosides, sphingolipid breakdown map, Tay-Sachs/Sandhoff with hexosaminidase subunit diagram, Fabry, Gaucher + SRT, Niemann-Pick A/B/C, MLD, Krabbe note, Hurler vs Hunter, I-cell/M6P, pattern table); FA Oxidation Disorders (Parker: defect map, hypoketotic hypoglycemia diagram, lab-pattern table, primary carnitine deficiency, CPT II with CPT II vs McArdle table, MCAD, Refsum, X-ALD, practice question). Skipped patient photos (Gaucher child, Hurler face). Flags: GLUT1 'reduced ascorbate' (it carries dehydroascorbate; reduced ascorbate uses SVCT); 'amplifiers' conflated with read-through agents; Niemann-Pick A/B symptom list includes type C features; MCAD 'glycine deportation' = conjugation.
+- 2026-12-09 — Batch 32: LSD Typical Clinical Presentations (Bateman supplemental, text only: pattern→discriminator→confirm algorithm SVG, neuro-infant comparison table, Gaucher 1 vs NP-B, Fabry, MLD vs Tay-Sachs, NPC gaze palsy, Hurler/Hunter/I-cell table, Pompe); Metabolic Case Workshop (Parker: 4 cases with worked answers and drawn pedigree SVGs — essential fructosuria, von Gierke, G6PD, MCAD — plus 3 rapid-fire Qs; pedigree helper functions live in the block file); Introduction to Histology (Friedlander: processing pipeline SVG, H&E mechanism, special stains table, IF/IHC/FISH, microscopy magnification/resolution/contrast, darkfield, TEM/SEM, euchromatin/heterochromatin, mitosis SVG; 22 slide images; skipped biopsy-procedure photos). Flags: workshop case 1 key says 'avoid sucrose' (essential fructosuria needs no restriction) and its family history (father + paternal aunt + patient) looks AD — requires carrier mother for AR; MCAD case says newborn screen normal (MCAD is on the screen).
+- 2026-12-09 — Batch 33: Epithelium I (Friedlander: classification SVG by layers and top-layer shape, surface/lining vs glands, exocrine vs endocrine, merocrine/apocrine/holocrine, goblet cells, 23 slides); Epithelium II (junction map SVG with blistering diseases, surface specializations, organelles as seen in epithelium, ribosomopathy table, immunostain pattern SVG, methotrexate/leucovorin case told without the autopsy photos or pejorative wording, 19 slides); Connective Tissue (CT spectrum SVG, resident vs wandering cells, fibers and ground substance, CT types table, collagen I–IV, stroma/parenchyma, OPP section on fascia/strain/sprain with one omm question, 23 slides; skipped the tattoo arm photo). Flags: death-cap toxin acts on RNA pol II, not ribosomes; Diamond-Blackfan is not a mild anemia and Shwachman-Diamond's key cytopenia is neutropenia; friction blisters split within the epidermis, not at the BM; desmosine is the elastin cross-link, not the source of stretch or the yellow color; stretching before exercise isn't shown to prevent strains/sprains.
+- 2026-12-09 — Batch 34: Cartilage and Bone (Friedlander, PDF: cartilage-types SVG, matrix table, territorial/isogenous terms, appositional vs interstitial growth, synovium A/B cells, compact/spongy, lamellar vs woven, osteon + cutting-cone SVG, bone cells, osteoclast mechanism, Gla proteins, intramembranous vs endochondral, growth plate zones, periosteum/Sharpey fibers; disc OMM callout and one omm question; 29 slides); Muscle (Friedlander, PDF: three-type comparison table, sarcomere relaxed/contracted SVG, wrappings SVG, T-tubules/triads, satellite cells, spindles vs GTO with counterstrain/muscle energy OMM callout and one omm question, fiber types and type grouping, cardiac intercalated discs/ARVC, smooth muscle dense bodies/calmodulin, myometrium; 28 slides). Flags: MACI chondrocyte implantation is FDA-approved, not preclinical; cement lines are reversal lines; periosteum isn't made by surface osteoblasts; mineral is ~65–70% of dry weight (lecture 80%); A/I = anisotropic/isotropic; titin anchors myosin, not actin; hypertrophy adds satellite-cell nuclei; lipofuscin is a lipid-peroxidation wear-and-tear pigment; caveolae aren't the smooth muscle SR; loss of venous tone causes distributive shock, not instant death.
+- 2026-12-09 — Batch 35: FMM1 Physiology begins. PHY#1 Homeostasis & Fluid Compartments (F. Johnson: feedback/feedforward SVG, local vs systemic control, osmosis/osmolarity, osmolal gap, 60-40-20 compartments SVG with the two membranes, Darrow-Yannet table, Starling/edema, lymphatic OMM callout; 2 omm questions); PHY#2 Transmembrane Signaling & Transport (R. & F. Johnson: receptor-family table, Gs/Gi/Gq SVG, G-protein receptor table, insulin RTK, JAK-STAT, transport-protein classes, carrier kinetics and renal glucose Tm, passive vs active transport SVG, digoxin, ORS); PHY#3 Resting Membrane Potential & APs (F. Johnson: Nernst, equilibrium-potential number line SVG, GHK, K⁺ and Ca²⁺ effects on excitability, AP + Na⁺ channel states SVG, refractory periods, local anesthetics, facilitated-segment OMM callout, 1 omm question). Mostly textbook-figure slides, so few slide images (6/12/9). Flags: GPCRs are ~⅓ of drugs (lecture: half); renal glucose threshold/Tm quoted as 250/350 (boards ~180–200/~375).
+- 2026-12-09 — Batch 36: PHY#5 Autonomic Nervous System (R. Johnson: divisions, transmitter/receptor table, adrenergic receptor table, epi vs NE hemodynamics, cholinergic receptors and toxidromes, adrenal medulla, catecholamine synthesis/breakdown SVG, pheochromocytoma; skipped cartoon fight-or-flight figures; 1 omm question); PHY#6 Skeletal Muscle (F. Johnson: NMJ, safety factor/myasthenia, NMJ agents, filament proteins, 8-step E-C coupling SVG, cross-bridge cycle SVG, malignant hyperthermia, summation/tetanus, length-tension, force-velocity, muscle energy contraction-type OMM callout; 1 omm question); PHY#7 Smooth Muscle (F. Johnson: single- vs multi-unit, filament/dense-body comparison, calmodulin-MLCK E-C coupling, latch, four electrical patterns, MLCK-vs-MLCP SVG, relaxing/contracting mediator tables, drug callout; 1 omm question). Flags: NE does circulate (spillover + 20% adrenal), high plasma NE isn't diagnostic of pheo (use metanephrines); fly agaric's effects are ibotenic acid/muscimol, not muscarine; plasma cholinesterase is butyrylcholinesterase; 'inotropic' → ionotropic; latch reduces but doesn't eliminate ATP use. Merged dev → main at 101 blocks.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 49 · Pending: 163
+**Total lectures: 212** · Completed: 101 · Pending: 111
 
 | Course | Lectures | Done |
 |---|---|---|
-| anatomy | 52 | 26 |
-| fmm1 | 35 | 0 |
+| anatomy | 52 | 52 |
+| fmm1 | 35 | 26 |
 | fmm2 | 35 | 0 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
@@ -85,49 +106,49 @@ Read this first at the start of every session.
 
 ### anatomy / embryology
 
-- [ ] `anatomy/introduction-to-human-development` — Introduction to Human Development  
+- [x] `anatomy/introduction-to-human-development` — Introduction to Human Development  
   <sub>01EMB_Inroduction to Human Development..pptx</sub>
-- [ ] `anatomy/week-1` — Week 1  
+- [x] `anatomy/week-1` — Week 1  
   <sub>02EMB_Week  1..pptx</sub>
-- [ ] `anatomy/weeks-2-3` — Weeks 2-3  
+- [x] `anatomy/weeks-2-3` — Weeks 2-3  
   <sub>03EMB_Weeks 2-3..pptx</sub>
-- [ ] `anatomy/weeks-3-8` — Weeks 3-8  
+- [x] `anatomy/weeks-3-8` — Weeks 3-8  
   <sub>04EMB_Weeks 3-8..pptx</sub>
-- [ ] `anatomy/3rd-month-to-birth-fetus-and-placenta` — 3rd Month to Birth fetus and placenta  
+- [x] `anatomy/3rd-month-to-birth-fetus-and-placenta` — 3rd Month to Birth fetus and placenta  
   <sub>05EMB_3rd Month to Birth_fetus and placenta..pptx</sub>
-- [ ] `anatomy/birth-defects-and-prenatal-diagnosis` — Birth Defects and Prenatal Diagnosis  
+- [x] `anatomy/birth-defects-and-prenatal-diagnosis` — Birth Defects and Prenatal Diagnosis  
   <sub>06EMB_Birth Defects and Prenatal Diagnosis..pptx</sub>
-- [ ] `anatomy/development-of-face-palate-nasal-cavities-ppt` — Development of face, palate & nasal cavities PPT  
+- [x] `anatomy/development-of-face-palate-nasal-cavities-ppt` — Development of face, palate & nasal cavities PPT  
   <sub>Development of face, palate & nasal cavities_PPT.pptx</sub>
-- [ ] `anatomy/development-of-the-cranium` — Development of the cranium  
+- [x] `anatomy/development-of-the-cranium` — Development of the cranium  
   <sub>Development of the cranium.pptx</sub>
-- [ ] `anatomy/development-of-the-musculoskeletal-system-and-the-limbs` — Development of the Musculoskeletal System and the Limbs  
+- [x] `anatomy/development-of-the-musculoskeletal-system-and-the-limbs` — Development of the Musculoskeletal System and the Limbs  
   <sub>Developmet of the Musculosketeal System and the Limbs.pptx</sub>
-- [ ] `anatomy/pharyngeal-arches-development-of-the-tongue-and-thyroid` — Pharyngeal Arches, Development of the Tongue and Thyroid  
+- [x] `anatomy/pharyngeal-arches-development-of-the-tongue-and-thyroid` — Pharyngeal Arches, Development of the Tongue and Thyroid  
   <sub>Pharyngeal Arches, Development of the Tongue and Thyroid.pptx</sub>
 
 ### anatomy / head-neck
 
-- [ ] `anatomy/neck-fascial-organization-posterior-triangle` — Neck-Fascial Organization & Posterior Triangle  
+- [x] `anatomy/neck-fascial-organization-posterior-triangle` — Neck-Fascial Organization & Posterior Triangle  
   <sub>01&02 Neck-Fascial Organization & Posterior riangle (with voiceover).pptx</sub>
-- [ ] `anatomy/neck-anterior-triangle` — Neck-Anterior Triangle  
+- [x] `anatomy/neck-anterior-triangle` — Neck-Anterior Triangle  
   <sub>03 Neck-Anterior Triangle (with voiceover).pptx</sub>
-- [ ] `anatomy/neck-great-vs-prevertebral-ms` — Neck-Great Vs & Prevertebral Ms  
+- [x] `anatomy/neck-great-vs-prevertebral-ms` — Neck-Great Vs & Prevertebral Ms  
   <sub>04 Neck-Great Vs & Prevertebral Ms (with voiceover).pptx</sub>
-- [ ] `anatomy/skull-cervical-vertebrae-cranial-nerves` — Skull, Cervical Vertebrae & Cranial Nerves Overview  
+- [x] `anatomy/skull-cervical-vertebrae-cranial-nerves` — Skull, Cervical Vertebrae & Cranial Nerves Overview  
   <sub>OMS MSK An Overview on the Anatomy of the Skull, Cervical Vertebrae and Cranial nerves (With Voiceover).pptx</sub>
-- [ ] `anatomy/scalp-face-and-parotid` — Scalp, Face and parotid  
+- [x] `anatomy/scalp-face-and-parotid` — Scalp, Face and parotid  
   <sub>Scalp, Face and parotid (with voice over).pptx</sub>
-- [ ] `anatomy/temporal-infratemporal-and-pterygopalatine-fossae` — Temporal, Infratemporal and Pterygopalatine fossae  
+- [x] `anatomy/temporal-infratemporal-and-pterygopalatine-fossae` — Temporal, Infratemporal and Pterygopalatine fossae  
   <sub>Temporal, Infratemporal and Pterygopalatine fossae (with voiceover).pptx</sub>
 
 ### anatomy / intro
 
-- [ ] `anatomy/introduction-to-medical-imaging` — Introduction to medical imaging  
+- [x] `anatomy/introduction-to-medical-imaging` — Introduction to medical imaging  
   <sub>Fall 2021 Introduction to medical imaging (with voiceover) (2).pptx</sub>
-- [ ] `anatomy/general-introduction-to-anatomy` — General Introduction to Anatomy  
+- [x] `anatomy/general-introduction-to-anatomy` — General Introduction to Anatomy  
   <sub>OMS1 General Introduction to Anatomy.pptx</sub>
-- [ ] `anatomy/overview-of-system-based-anatomy` — Overview of System-Based Anatomy  
+- [x] `anatomy/overview-of-system-based-anatomy` — Overview of System-Based Anatomy  
   <sub>OMS1 Overview of system-based Anatomy.pptx</sub>
 
 ### anatomy / lower-limb
@@ -157,19 +178,19 @@ Read this first at the start of every session.
 
 ### anatomy / trunk
 
-- [ ] `anatomy/thoracic-wall` — Thoracic Wall  
+- [x] `anatomy/thoracic-wall` — Thoracic Wall  
   <sub>01 Thoracic Wall_ PPT (with voiceover) (1).pptx</sub>
-- [ ] `anatomy/bony-pelvis` — Bony Pelvis, Joints & Supporting Ligaments  
+- [x] `anatomy/bony-pelvis` — Bony Pelvis, Joints & Supporting Ligaments  
   <sub>ANATOMY OF BONY PELVIS, JOINTS, AND SUPPORTING LIGAMENTS (WITH VOICEOVER).pptx</sub>
-- [ ] `anatomy/abdominal-wall-inguinal-canal-and-spermatic-cord` — Abdominal wall, Inguinal canal and spermatic cord  
+- [x] `anatomy/abdominal-wall-inguinal-canal-and-spermatic-cord` — Abdominal wall, Inguinal canal and spermatic cord  
   <sub>Abdominal wall, Inguinal canal and spermatic cord with (voice over).pptx</sub>
-- [ ] `anatomy/abdomen-introduction` — Abdomen introduction  
+- [x] `anatomy/abdomen-introduction` — Abdomen introduction  
   <sub>CAI 2021 Abdomen introduction (with voiceover).pptx</sub>
-- [ ] `anatomy/perineum-part-1` — Perineum part 1  
+- [x] `anatomy/perineum-part-1` — Perineum part 1  
   <sub>Perineum part 1 (with voiceover).pptx</sub>
-- [ ] `anatomy/perineum-part-2` — Perineum part 2  
+- [x] `anatomy/perineum-part-2` — Perineum part 2  
   <sub>Perineum part 2 OMS (with voiceover).pptx</sub>
-- [ ] `anatomy/posterior-abdominal-wall-and-diaphragm` — Posterior Abdominal wall and Diaphragm  
+- [x] `anatomy/posterior-abdominal-wall-and-diaphragm` — Posterior Abdominal wall and Diaphragm  
   <sub>Posterior Abdominal wall and Diaphragm (with voiceover).pptx</sub>
 
 ### anatomy / upper-limb
@@ -201,33 +222,33 @@ Read this first at the start of every session.
 
 ### fmm1 / biochemistry
 
-- [ ] `fmm1/clinical-correlations-glucose-metabolism-disorders-glycogen` — Clinical Correlations Glucose Metabolism Disorders & Glycogen Storage Diseases  
+- [x] `fmm1/clinical-correlations-glucose-metabolism-disorders-glycogen` — Clinical Correlations Glucose Metabolism Disorders & Glycogen Storage Diseases  
   <sub>Biochemistry.zip › Clinical Correlations Glucose Metabolism Disorders & Glycogen Storage Diseases (Wednesday, 8-12 11AM).pptx</sub>
-- [ ] `fmm1/enzyme-kinetics-and-regulation` — Enzyme- Kinetics and Regulation  
+- [x] `fmm1/enzyme-kinetics-and-regulation` — Enzyme- Kinetics and Regulation  
   <sub>Biochemistry.zip › Enzyme- Kinetics and Regulation (Wednesday, 8-5 10AM).pptx</sub>
-- [ ] `fmm1/fatty-acid-oxidation-disorders` — Fatty Acid Oxidation - disorders  
+- [x] `fmm1/fatty-acid-oxidation-disorders` — Fatty Acid Oxidation - disorders  
   <sub>Biochemistry.zip › Fatty Acid Oxidation - disorders (Wednesday 8-19 11AM).pptx</sub>
-- [ ] `fmm1/fatty-acid-oxidation-preparatory-lecture` — Fatty Acid Oxidation - preparatory lecture  
+- [x] `fmm1/fatty-acid-oxidation-preparatory-lecture` — Fatty Acid Oxidation - preparatory lecture  
   <sub>Biochemistry.zip › Fatty Acid Oxidation - preparatory lecture DSR (Thursday, 8-13 9AM).pptx</sub>
-- [ ] `fmm1/fibrous-proteins` — Fibrous Proteins  
+- [x] `fmm1/fibrous-proteins` — Fibrous Proteins  
   <sub>Biochemistry.zip › Fibrous Proteins-DSR (Thursday, 8-13 8am).pptx</sub>
-- [ ] `fmm1/glucose-metabolism-1-hexose-metabolism` — Glucose Metabolism 1-Hexose Metabolism  
+- [x] `fmm1/glucose-metabolism-1-hexose-metabolism` — Glucose Metabolism 1-Hexose Metabolism  
   <sub>Biochemistry.zip › Glucose Metabolism 1-Hexose Metabolism DSR (Thursday, 8-6 9AM).pptx</sub>
-- [ ] `fmm1/glucose-metabolism-2-ppp-and-gluconeogenesis` — Glucose Metabolism 2-PPP and Gluconeogenesis  
+- [x] `fmm1/glucose-metabolism-2-ppp-and-gluconeogenesis` — Glucose Metabolism 2-PPP and Gluconeogenesis  
   <sub>Biochemistry.zip › Glucose Metabolism 2-PPP and Gluconeogenesis DSR (Monday, 8-10 9AM).pptx</sub>
-- [ ] `fmm1/glycogen-metabolism` — Glycogen Metabolism  
+- [x] `fmm1/glycogen-metabolism` — Glycogen Metabolism  
   <sub>Biochemistry.zip › Glycogen Metabolism DSR (Wednesday, 8-12 9AM).pptx</sub>
-- [ ] `fmm1/lsd-typical-clinical-presentations` — LSD typical clinical presentations  
+- [x] `fmm1/lsd-typical-clinical-presentations` — LSD typical clinical presentations  
   <sub>Biochemistry.zip › LSD typical clinical presentations (supplemental).pptx</sub>
-- [ ] `fmm1/lysosomal-storage-diseases` — Lysosomal Storage Diseases  
+- [x] `fmm1/lysosomal-storage-diseases` — Lysosomal Storage Diseases  
   <sub>Biochemistry.zip › Lysosomal Storage Diseases (Wednesday 8-19 9am).pptx</sub>
-- [ ] `fmm1/membrane-transport-disorders` — Membrane Transport Disorders  
+- [x] `fmm1/membrane-transport-disorders` — Membrane Transport Disorders  
   <sub>Biochemistry.zip › Membrane Transport Disorders- DSR (Wednesday 8-19 8am).pptx</sub>
-- [ ] `fmm1/metabolic-case-workshop-with-pedigrees` — Metabolic Case Workshop with pedigrees  
+- [x] `fmm1/metabolic-case-workshop-with-pedigrees` — Metabolic Case Workshop with pedigrees  
   <sub>Biochemistry.zip › Metabolic Case Workshop with pedigrees.pptx</sub>
-- [ ] `fmm1/feed-fast-cycle` — Regulation of Glucose Metabolism & the Feed-Fast Cycle  
+- [x] `fmm1/feed-fast-cycle` — Regulation of Glucose Metabolism & the Feed-Fast Cycle  
   <sub>Biochemistry.zip › Regulation of Glucose Metabolism-Introduction to the Feed-Fast Cycle LG (Wednesday, 8-12 10AM).pptx</sub>
-- [ ] `fmm1/tca-and-ox-phos` — TCA and Ox Phos  
+- [x] `fmm1/tca-and-ox-phos` — TCA and Ox Phos  
   <sub>Biochemistry.zip › TCA and Ox Phos- (Monday, 8-17 9am).pptx</sub>
 
 ### fmm1 / genetics
@@ -251,32 +272,32 @@ Read this first at the start of every session.
 
 ### fmm1 / histology
 
-- [ ] `fmm1/cartilage-and-bone-histology` — Cartilage and Bone Histology  
+- [x] `fmm1/cartilage-and-bone-histology` — Cartilage and Bone Histology  
   <sub>Histology.zip › Cartilage_and_Bone_Histology_Fall_2026_August_19_2pm.pdf</sub>
-- [ ] `fmm1/connective-tissue-histology` — Connective Tissue Histology  
+- [x] `fmm1/connective-tissue-histology` — Connective Tissue Histology  
   <sub>Histology.zip › Connective_Tissue_Histology_Fall_2026_August_13_11am.pptx</sub>
-- [ ] `fmm1/epithelium-histology-ii` — Epithelium Histology II  
+- [x] `fmm1/epithelium-histology-ii` — Epithelium Histology II  
   <sub>Histology.zip › Epithelium_Histology_II_Fall_2026_August_13_10am.pptx</sub>
-- [ ] `fmm1/epithelium-histology-i` — Epithelium Histology I  
+- [x] `fmm1/epithelium-histology-i` — Epithelium Histology I  
   <sub>Histology.zip › Epithelium_Histology_I_Fall_2026_August_06_11am.pptx</sub>
-- [ ] `fmm1/introduction-to-histology` — Introduction to Histology  
+- [x] `fmm1/introduction-to-histology` — Introduction to Histology  
   <sub>Histology.zip › Introduction_to_Histology_Fall_2026_August_06_10am.pptx</sub>
-- [ ] `fmm1/muscle-histology` — Muscle Histology  
+- [x] `fmm1/muscle-histology` — Muscle Histology  
   <sub>Histology.zip › Muscle_Histology_Fall_2026_August_19_3pm.pdf</sub>
 
 ### fmm1 / physiology
 
-- [ ] `fmm1/intro-to-regulatory-systems-fluid-compartments` — Intro to regulatory systems, fluid compartments  
+- [x] `fmm1/intro-to-regulatory-systems-fluid-compartments` — Intro to regulatory systems, fluid compartments  
   <sub>Physiology.zip › PHY#1 - Intro to regulatory systems, fluid compartments Fall 2026.pptx</sub>
-- [ ] `fmm1/transmembrane-signaling-cell-membrane-transport` — Transmembrane signaling, cell membrane transport  
+- [x] `fmm1/transmembrane-signaling-cell-membrane-transport` — Transmembrane signaling, cell membrane transport  
   <sub>Physiology.zip › PHY#2 - Transmembrane signaling, cell membrane transport Fall 2026.pptx</sub>
-- [ ] `fmm1/resting-membrane-potential-excitable-membranes` — Resting membrane potential, excitable membranes  
+- [x] `fmm1/resting-membrane-potential-excitable-membranes` — Resting membrane potential, excitable membranes  
   <sub>Physiology.zip › PHY#3 - Resting membrane potential, excitable membranes Fall 2026 DSR.pptx</sub>
-- [ ] `fmm1/autonomic-nervous-system` — Autonomic Nervous System  
+- [x] `fmm1/autonomic-nervous-system` — Autonomic Nervous System  
   <sub>Physiology.zip › PHY#5 -  Autonomic Nervous System.pptx</sub>
-- [ ] `fmm1/skeletal-muscle` — Skeletal muscle  
+- [x] `fmm1/skeletal-muscle` — Skeletal muscle  
   <sub>Physiology.zip › PHY#6 - Skeletal muscle Fall 2026.pptx</sub>
-- [ ] `fmm1/smooth-muscle` — Smooth muscle  
+- [x] `fmm1/smooth-muscle` — Smooth muscle  
   <sub>Physiology.zip › PHY#7 - Smooth muscle DSR OMS Fall 2026.pptx</sub>
 - [ ] `fmm1/visceral-autonomic-nervous-system-overview` — Visceral (autonomic) nervous system overview  
   <sub>Physiology.zip › Visceral (autonomic) nervous system overview (Wednesday 8-19 1pm).pptx</sub>

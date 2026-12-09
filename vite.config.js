@@ -32,12 +32,26 @@ export default defineConfig({
             urlPattern: ({ url }) => url.pathname.startsWith('/slides/'),
             handler: 'CacheFirst',
             options: {
-              cacheName: 'slide-images',
+              // v2: never store anything but a real image, so an error page served while the
+              // host is down can't get cached in place of a slide for a year.
+              cacheName: 'slide-images-v2',
+              cacheableResponse: { statuses: [200] },
               expiration: { maxEntries: 2000, maxAgeSeconds: 60 * 60 * 24 * 365 },
+              plugins: [
+                {
+                  cacheWillUpdate: async ({ response }) =>
+                    response && response.ok && (response.headers.get('content-type') || '').startsWith('image/')
+                      ? response
+                      : null,
+                },
+              ],
             },
           },
         ],
         navigateFallback: '/index.html',
+        // Never answer a /slides/ request with the app page.
+        navigateFallbackDenylist: [/^\/slides\//],
+        importScripts: ['sw-cleanup.js'],
       },
     }),
   ],
