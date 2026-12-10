@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm3/abg-analysis` — FMM3/Biochemistry_export (1).zip/ABG_Analysis.pdf (batch 51 also finished FMM2 Physiology: ECG approach to analysis, ECG axis explanation). 146 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 complete (35); FMM3 Biochemistry 1 of 13.
-- **Next in queue:** FMM3 Biochemistry in inventory order: `fmm3/acidoses-and-alkaloses` (Acidoses and alkaloses LG (10-22 11am).pptx), `fmm3/amino-acid-metabolism` (Amino Acid Metabolism DSR (10-6 8am).pptx), `fmm3/erythrocyte-metabolism` (Erythrocyte metabolism LG (Monday, 10-5 10AM).pptx), then hb-and-o-transport, heme, hemoglobinopathies, iron/copper, nitrogen ×2, nucleotide, single carbon. Zip unzipped at `/home/claude/work/zip/fmm3bio/` (re-stage `C:\Users\jackp\Med School Powerpoints\FMM3\Biochemistry_export (1).zip` in a new session). Manifest: course `fmm3`, group `biochemistry`, discipline `Biochemistry`; insert after `fmm3/abg-analysis`. **Batch 52 reaches ~149 blocks: offer the merge to main then.**
+- **Last completed lecture:** `fmm3/erythrocyte-metabolism` — FMM3/Biochemistry_export (1).zip/Erythrocyte metabolism LG (Monday, 10-5 10AM).pptx (batch 52 also did Acidoses and alkaloses, Amino Acid Metabolism). 149 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 complete (35); FMM3 Biochemistry 4 of 13.
+- **Next in queue:** FMM3 Biochemistry: `fmm3/hb-and-o-transport` (Hb and O Transport DSR (Monday, 9-28 8AM.pptx), `fmm3/heme-metabolism` (Heme metabolism F26 CANVAS.pptx), `fmm3/hemoglobinopathies` (Hemoglobinapathies LG (Monday, 9-28 9AM).pptx), then iron/copper, nitrogen ×2, nucleotide, single carbon. Zip unzipped at `/home/claude/work/zip/fmm3bio/` (re-stage `C:\Users\jackp\Med School Powerpoints\FMM3\Biochemistry_export (1).zip` in a new session). Manifest: course `fmm3`, group `biochemistry`, discipline `Biochemistry`, lecturer 'FMM3 Biochemistry faculty'; insert after `fmm3/erythrocyte-metabolism`. **149 blocks: merge-to-main offer made after Batch 52; merge only if the user says yes.**
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08) and at 101 blocks (2026-12-09, after Batch 36); merge again about every 50 blocks (~150) or when the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: 101 blocks (2026-12-09). When the completed count reaches ~150, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -93,18 +93,19 @@ Read this first at the start of every session.
 - 2026-12-10 — Batch 49: Cardiac Force (R. Johnson: preload/afterload/contractility table, dP/dt, Frank-Starling and RV/LV matching, length–tension + filament-overlap SVG, five-mechanism table (overlap, Ca²⁺ sensitivity, lattice spacing, titin passive tension, titin rotation), PV preload loops, function curves and β₁ shift, HF diuresis callout; 16 images; skipped Frank/Starling portraits); Factors Affecting Contractility (neural β₁/M₂ table, baroreflex + chemoreflex SVG (CN IX/X, NTS glutamate), standing and resetting, chemoreceptor glomus-cell mechanism, baro vs chemo table, Bainbridge and Bezold–Jarisch, glucagon/insulin/thyroxine, treppe, HR vs SV/CO; 17 images); Pressure–Volume Loops (normal loop SVG with A–F, ESPVR/EDPVR, reading a loop, work/power/efficiency/index, preload/afterload/contractility shift SVG with effects table incl. MVO₂, HFrEF/HFpEF/AS/AR/MR/MS table and isovolumetric-phase mnemonic; 17 images). Flags: Frank-Starling raises force, not 'contractility' (slide 48); 'volume in = out always' holds over several beats; carotid-body ATP is an excitatory transmitter released by depolarized glomus cells (hypoxia closes K⁺ channels), not an inhibitor depleted by hypoxia; baroreflex uses both vagal and sympathetic arms; Bainbridge receptors are type B atrial receptors (vagal afferents); ↑ afterload raises MVO₂ substantially even if loop area changes little (lecture: 'no effect on work/cheap fix'); cardiac index = CO/BSA, not weight; normal cardiac efficiency ~20–25% (5–10% in failure).
 - 2026-12-10 — Batch 50: Cardiac and Vascular Curves (R. Johnson: arteries vs veins, cardiac function curve with contractility/afterload shifts, vascular function curve with MSFP ~7 mmHg, parallel shifts for volume/venous tone vs rotation for arteriolar tone, 7-panel combined-curve SVG `vc-`, 19 slides). CV Curve Lab (R. & F. Johnson: PV-loop drills incl. AS/AR/HFrEF/HFpEF, function-curve drills, MI → HF → RAAS → ACEi case; 17 slides). Introduction to ECG (F. Johnson: conduction system, pacemaker rates, conduction velocity order, β₁/M₂/non-DHP CCB on AV node, vectors, Einthoven/Goldberger/precordial leads and placement, lead territories, waves/intervals, QRS vectors, QTc/Bazett, interval table; SVGs `eg-` ECG beat, `ld-` hexaxial + precordial territory map; 16 slides; torso-figure slides 16/19/21 skipped). Flags: 'residual volume' = ESV; ACEi 'by far preferred' is outdated (ARNI + four pillars); ↓Ang II → lab says CVP unchanged (unchanged-to-↓ defensible); slide 49 dx is acute MI → acute HF; P duration <0.12 s (slide says 'should be 0.12'); PR 0.12–0.20 (slide 33 says 0.22); QTc cutoffs differ (<0.45/0.46 vs ≤0.44). 2923 questions.
 - 2026-12-10 — Batch 51: ECG Approach to Analysis (F. Johnson: 8-step systematic read, calibration, sinus criteria, escape rhythms and AV blocks, three rate methods, intervals with worked QTc, 3-step axis with all 6 practice axes, LAD/RAD causes; SVGs `qr-` rate methods, `qa-` axis wheel + I/II quadrant table; 21 slides). ECG Axis Explanation (F. Johnson: vector facts, Case 1 aVL-isoelectric → +60°; SVG `qp-` projection of a +60° vector onto 6 leads; isoelectric-lead lookup table; 5 slides). FMM3 starts: ABG Analysis (Waechter handout PDF: format, equilibrium, 3 steps, all handout practice ABGs with answers, compensation rules; beyond: Winter's/expected compensation, anion gap, causes; SVG `bg-` flowchart; no slide images, it's a text handout). Flags: PR upper limit 0.20 not 0.22 (slides 13/19); P can be flat/biphasic in III; −90° axis is the LAD/extreme border. 2983 questions.
+- 2026-12-10 — Batch 52: Acidoses and Alkaloses (four disorders, defense speeds, reference ranges, lecture compensation table + Winter's, respiratory causes, AG mechanism + high-AG anion table, normal-AG causes, K⁺ shift, urine Cl⁻ split for metabolic alkalosis, decision algorithm; SVG `ma-`; 7 slides). Amino Acid Metabolism (transport + Hartnup/cystinuria, 7 carbon-skeleton entry points with SVG `ck-`, sulfur AAs/homocystinuria/MMA with cofactor table, BCAA/MSUD, PKU (classic vs BH4), alkaptonuria, tyrosinemia I, essential AAs, Gly/Ser/creatine/Phe-Tyr/Trp derivatives, summary table; 18 slides, patient-photo slides skipped). Erythrocyte Metabolism (no mitochondria, 4 pathways with SVG `ry-`, PK deficiency, PPP/G6PD, MetHb + methylene blue/G6PD caveat, 2,3-BPG shunt, CBC indices, smears, retics, anemia classification, hemolysis labs, HS; 14 slides). Flags: slide 38 'methylmalonyl-CoA reductase' → mutase; megaloblastic anemia belongs to B12 deficiency, not isolated MMA; porphyrias don't usually cause anemia (sideroblastic does); sickle cell is hemolytic, not low production; lecture 'complete compensation' reconciled with 'never over-corrects'. 3043 questions.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 146 · Pending: 66
+**Total lectures: 212** · Completed: 149 · Pending: 63
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
 | fmm1 | 35 | 35 |
 | fmm2 | 35 | 35 |
-| fmm3 | 32 | 1 |
+| fmm3 | 32 | 4 |
 | fmm4 | 24 | 0 |
 | opp | 23 | 23 |
 | pop-health | 11 | 0 |
@@ -403,11 +404,11 @@ Read this first at the start of every session.
 
 - [x] `fmm3/abg-analysis` — ABG Analysis  
   <sub>Biochemistry.zip › ABG_Analysis.pdf</sub>
-- [ ] `fmm3/acidoses-and-alkaloses` — Acidoses and alkaloses  
+- [x] `fmm3/acidoses-and-alkaloses` — Acidoses and alkaloses  
   <sub>Biochemistry.zip › Acidoses and alkaloses LG (10-22 11am).pptx</sub>
-- [ ] `fmm3/amino-acid-metabolism` — Amino Acid Metabolism  
+- [x] `fmm3/amino-acid-metabolism` — Amino Acid Metabolism  
   <sub>Biochemistry.zip › Amino Acid Metabolism DSR (10-6 8am).pptx</sub>
-- [ ] `fmm3/erythrocyte-metabolism` — Erythrocyte metabolism  
+- [x] `fmm3/erythrocyte-metabolism` — Erythrocyte metabolism  
   <sub>Biochemistry.zip › Erythrocyte metabolism LG (Monday, 10-5 10AM).pptx</sub>
 - [ ] `fmm3/hb-and-o-transport` — Hb and O Transport  
   <sub>Biochemistry.zip › Hb and O Transport DSR (Monday, 9-28 8AM.pptx</sub>
