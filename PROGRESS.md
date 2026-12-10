@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm4/micronutrients-4` — FMM4/Biochemistry_export (1).zip › Micronutrients_4_(Wednesday 11-4 9am).pptx (batch 63 also did Micronutrients 3). 181 blocks done; ANATOMY, FMM1, FMM2, FMM3 complete; FMM4 4 of 24.
-- **Next in queue:** FMM4 Biochemistry: `fmm4/biosynthesis-of-fats-membrane-lipids-eicosanoids` (DSR- Biosynthesis of fats, membrane lipids, eicosanoids (Monday 11-9 8am).pptx), `fmm4/mississippi-newborn-screen` (DSR-Mississippi newborn screen (Wednesday 11-11 8am).pptx); `fmm4/alcohol-metabolism` (Alcohol metabolism (Wednesday 11-4 11am).pptx, lecturer Amanda Parker) is still pending: it was started in batch 63 but not finished, so revisit it later. Then FMM4 Histology (2 are PDFs: render pages with pdftoppm), FMM4 Physiology, OPP, Pop Health. FMM4 zips already staged at `/mnt/user-data/uploads/Med School Powerpoints/FMM4/{Biochemistry,Histology,Physiology}_export (1).zip` (unzip to `/home/claude/work/zip/fmm4bio|fmm4his|fmm4phys/` if the workspace was reset). Manifest: course `fmm4`, group `biochemistry`, discipline `Biochemistry`; lecturer from pptx author (Robert Bateman for DSR lectures; check); insert after `fmm4/micronutrients-4`.
+- **Last completed lecture:** `fmm4/endocrine-histology` — FMM4/Histology_export (1).zip › Endocrine_Histology_Fall_2026_October_29_10am.pdf (batch 64 also did Biosynthesis of fats/membrane lipids/eicosanoids and the Mississippi newborn screen). 184 blocks done; ANATOMY, FMM1, FMM2, FMM3 complete; FMM4 7 of 24.
+- **Next in queue:** FMM4 Histology: `fmm4/female-pregnancy-histology` (Female_Pregnancy_Histology_Fall_2026_November_12_10am_11am.pdf: extract with pdftotext, render pages from the PDF directly), `fmm4/male-histology` (Male_Histology_Fall_2026_October_29_11am.pptx); then FMM4 Physiology starting `fmm4/endocrine-overview` (Endocrine overview.pptx), `fmm4/gi-tract-overview-and-regulation-of-gi-functions` (PHY#40)… Still pending from batch 63: `fmm4/alcohol-metabolism` (Alcohol metabolism (Wednesday 11-4 11am).pptx, Amanda Parker), started but not finished; revisit later. Then OPP, Pop Health. FMM4 zips staged at `/mnt/user-data/uploads/Med School Powerpoints/FMM4/{Biochemistry,Histology,Physiology}_export (1).zip` (unzip to `/home/claude/work/zip/fmm4bio|fmm4his|fmm4phys/` if reset). Manifest: course `fmm4`; histology group `histology`, discipline `Histology`, lecturer Edward Friedlander (WCUCOM Histology PDFs; check), insert after `fmm4/endocrine-histology`; physiology group `physiology`, discipline `Physiology`.
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08), 101 blocks (2026-12-09, after Batch 36) and 149 blocks (2026-12-10, after Batch 52); **next merge only when all 212 blocks are complete** (user's rule, 2026-12-10) or if the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** **do not merge `dev` → `main` until all 212 blocks are complete** (user's rule, set 2026-12-10 after the 149-block merge); then offer one final merge. Last merge: 149 blocks (2026-12-10, commit 4f87a77). Merge earlier only if the user asks. Push to `dev` only (branch deploys are free).
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -105,11 +105,12 @@ Read this first at the start of every session.
 - 2026-12-10 — Batch 61: PHY#27 Mechanics I & II (pleura/pressures, P_TP, pneumothorax incl. tension, respiratory cycle table, muscles + C3–C5, compliance/elastance, disease compliance table, Laplace/surfactant/hysteresis, NRDS vs ARDS; rib ME muscles OMM; SVG `pv-`), PHY#28 Mechanics III (Ohm/Poiseuille, resistance by generation, autonomic + humoral tone, bronchodilator pharm table, radial traction, EPP/dynamic compression, pursed lips, variable vs fixed obstruction + breath sounds, PFT obstructive vs restrictive table incl. DLCO, work of breathing; SVG `rw-`), PHY L#29 V/Q (pulmonary vs bronchial circulation, PVR determinants incl. alveolar vs extra-alveolar, HPV + PH/cor pulmonale, West zones table, regional V/Q, local V/Q feedback, 5 causes of hypoxemia with A–a, shunt vs V/Q on 100% O₂, dead space/Bohr, PE; good-lung-down positioning; SVG `vq-`). Flags: 'medium-size bronchioles (4–5th gen)' = medium-sized bronchi; histamine not a major asthma target (antihistamines aren’t asthma therapy); RV set by chest wall in the young, airway closure with age; work of breathing 3–5% vs texts ~1–3%; West zone 1 = no flow and normally absent, zone 2 not 'ideal', zone 3 not 'excess'; shunt usually normal/low PaCO₂ (not hypercapnia); Thebesian veins in physiologic shunt. Skipped the PHY#27 slide 32 patient photo and the PHY L#29 slide 37 TB gross specimen.
 - 2026-12-10 — Batch 62: PHY L#30 diffusion/gas transport/control of breathing (hypoxia types, alveolar gas eq + A–a arithmetic, partial pressures air→tissue, Fick, perfusion vs diffusion limitation, DLCO table, O₂ content/hypoxia-type blood-value table, CO poisoning, CO₂ forms + Bohr/Haldane, DRG/VRG/pre-Bötzinger/PRG, receptors, central vs peripheral chemoreceptors, altitude; SVG `gx-`), FMM4 Micronutrients 1 (DRIs, absorption, B1 beriberi/Wernicke, B2, B3 pellagra/Hartnup/carcinoid/flushing, B5, B6/isoniazid, B1–B6 table; SVG `vb-` PDH cofactors), Micronutrients 2 (biotin, folate vitamers/leucovorin/NTDs, B12 absorption table + methyl trap + SCD + N₂O, vitamin C/scurvy/transporters, choline; SVG `mt-` folate–methionine cycle). Flags: 'nitrogen oxide' = nitrous oxide; pneumonia/alveolar edema hypoxemia is mainly shunt, not diffusion; CO₂ gradient causality; COPD 'hypoxic drive' myth; riboflavin–preeclampsia unproven; 'black tongue' = canine pellagra and black hairy tongue is unrelated; burning feet reported in humans; 'almost all carboxylases' = four; 'pernicious anemia' is a cause, not the deficiency’s name; circulating B12 '35/430 µg' impossible (stores are hepatic); folic acid CNS-blocking mechanism speculative; choline has an AI, not an RDA. Skipped all patient, animal (rat/chick) and Mickey Mantle photos.
 - 2026-12-10 — Batch 63: FMM4 Micronutrients 3 (fat-soluble overview table; vitamin A metabolism/deficiency/toxicity/ATRA/isotretinoin; vitamin D synthesis, regulation, rickets/osteomalacia mechanism, resistant rickets table, CKD; vitamin E antioxidant + AVED/hemolysis; vitamin K Gla proteins, newborn VKDB, warfarin pearls; SVG `vk-` vitamin K cycle), Micronutrients 4 (iodine/thyroid synthesis, Graves vs Hashimoto table, Mg/Mn/Zn/Mo/Se table, acrodermatitis enteropathica, other trace elements, nutrient–drug interaction table, macronutrients/protein, EFAs + deficiency, fiber classification; SVG `ef-` ω-6/ω-3 pathways). Flags: 25(OH)D '50 ng/mL sufficient' (IOM ≥ 20 ng/mL; 50 nmol/L ≈ 20 ng/mL); vitamin E for ROP not routine; VKDB '3% of births' overstated; Mg sulfate is seizure prophylaxis, not preeclampsia treatment; restless legs → check ferritin; iron RDA 8 mg is men only; 1:1 ω-6:ω-3 'ideal' unproven. Skipped patient photos (eyes, children, goiter, Graves eyes, skin), rat photos, night-driving images and cartoons. Alcohol metabolism deferred.
+- 2026-12-10 — Batch 64: FMM4 Biosynthesis of fats/membrane lipids/eicosanoids (citrate shuttle, ACC regulation, FAS, elongation/desaturation, synthesis vs β-ox table, G3P/TAG/VLDL, CDP routes, PE→PC, cardiolipin, sphingomyelin, eicosanoid pharm table, aspirin vs COX-2 mechanism, AERD; SVG `fz-`), Mississippi newborn screen (principles, timing, panel/methods table, MS counts, organic acidemia table, FAO table, CF IRT→sweat chloride, SCID TRECs, ethics; SVG `mm-` propionate pathway), Endocrine histology (PDF; pituitary cell table, Herring bodies, pituicytes, pineal + corpora arenacea, thyroid follicles/C cells, parathyroid chief/oxyphil/water-clear, adrenal zones, chromaffin, fetal zone, neuroblasts; SVG `zg-`). Flags: slide-9 'Acetyl-CoA' = ACC and AMPK activated by AMP (glucagon acts via PKA); 'TXA₂ = COX-1, PGI₂ = COX-2' simplification; MSUD doesn’t get glycine (isovaleric acidemia does); oxyphils may be functional. Skipped heel-stick photo and the stress/sports/lizard-photo slides.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 181 · Pending: 31
+**Total lectures: 212** · Completed: 184 · Pending: 28
 
 | Course | Lectures | Done |
 |---|---|---|
@@ -117,7 +118,7 @@ Read this first at the start of every session.
 | fmm1 | 35 | 35 |
 | fmm2 | 35 | 35 |
 | fmm3 | 32 | 32 |
-| fmm4 | 24 | 4 |
+| fmm4 | 24 | 7 |
 | opp | 23 | 23 |
 | pop-health | 11 | 0 |
 
@@ -491,9 +492,9 @@ Read this first at the start of every session.
 
 - [ ] `fmm4/alcohol-metabolism` — Alcohol metabolism  
   <sub>Biochemistry.zip › Alcohol metabolism (Wednesday 11-4 11am).pptx</sub>
-- [ ] `fmm4/biosynthesis-of-fats-membrane-lipids-eicosanoids` — Biosynthesis of fats, membrane lipids, eicosanoids  
+- [x] `fmm4/biosynthesis-of-fats-membrane-lipids-eicosanoids` — Biosynthesis of fats, membrane lipids, eicosanoids  
   <sub>Biochemistry.zip › DSR- Biosynthesis of fats, membrane lipids, eicosanoids (Monday 11-9 8am).pptx</sub>
-- [ ] `fmm4/mississippi-newborn-screen` — Mississippi newborn screen  
+- [x] `fmm4/mississippi-newborn-screen` — Mississippi newborn screen  
   <sub>Biochemistry.zip › DSR-Mississippi newborn screen (Wednesday 11-11 8am).pptx</sub>
 - [x] `fmm4/micronutrients-1` — Micronutrients 1  
   <sub>Biochemistry.zip › DSR_Micronutrients_1_(Monday 11-2 8am).pptx</sub>
@@ -506,7 +507,7 @@ Read this first at the start of every session.
 
 ### fmm4 / histology
 
-- [ ] `fmm4/endocrine-histology` — Endocrine Histology  
+- [x] `fmm4/endocrine-histology` — Endocrine Histology  
   <sub>Histology.zip › Endocrine_Histology_Fall_2026_October_29_10am.pdf</sub>
 - [ ] `fmm4/female-pregnancy-histology` — Female Pregnancy Histology  
   <sub>Histology.zip › Female_Pregnancy_Histology_Fall_2026_November_12_10am_11am.pdf</sub>
