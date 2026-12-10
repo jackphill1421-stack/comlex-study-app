@@ -4,9 +4,9 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm1/smooth-muscle` — FMM1/Physiology.zip/PHY#7 - Smooth muscle DSR OMS Fall 2026.pptx (batch 36 also did PHY#5 ANS and PHY#6 Skeletal muscle). 101 blocks done; ANATOMY complete (75); FMM1 Biochemistry complete (14); FMM1 Histology complete (6); FMM1 Physiology 6 of 7.
-- **Next in queue:** FMM1/Physiology.zip/Visceral (autonomic) nervous system overview (Wednesday 8-19 1pm).pptx → `fmm1/visceral-autonomic-nervous-system-overview` (last FMM1 Physiology lecture), then FMM1 Genetics (Genetics_export (1).zip; see inventory). Physiology zip is unzipped at `/home/claude/work/zip/fmm1phys/` (re-stage `FMM1/Physiology_export (1).zip` in a new session). Manifest source convention: `FMM1/Physiology.zip/<file name>`, group `physiology`, discipline `Physiology`. **Use the block ids already listed in the inventory below.**
-- **Then:** FMM1 Genetics, then FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08) and at 101 blocks (2026-12-09, after Batch 36); merge again about every 50 blocks (~150) or when the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
+- **Last completed lecture:** `fmm3/erythrocyte-metabolism` — FMM3/Biochemistry_export (1).zip/Erythrocyte metabolism LG (Monday, 10-5 10AM).pptx (batch 52 also did Acidoses and alkaloses, Amino Acid Metabolism). 149 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 complete (35); FMM3 Biochemistry 4 of 13.
+- **Next in queue:** FMM3 Biochemistry: `fmm3/hb-and-o-transport` (Hb and O Transport DSR (Monday, 9-28 8AM.pptx), `fmm3/heme-metabolism` (Heme metabolism F26 CANVAS.pptx), `fmm3/hemoglobinopathies` (Hemoglobinapathies LG (Monday, 9-28 9AM).pptx), then iron/copper, nitrogen ×2, nucleotide, single carbon. Zip unzipped at `/home/claude/work/zip/fmm3bio/` (re-stage `C:\Users\jackp\Med School Powerpoints\FMM3\Biochemistry_export (1).zip` in a new session). Manifest: course `fmm3`, group `biochemistry`, discipline `Biochemistry`, lecturer 'FMM3 Biochemistry faculty'; insert after `fmm3/erythrocyte-metabolism`. **149 blocks: merge-to-main offer made after Batch 52; merge only if the user says yes.**
+- **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08) and at 101 blocks (2026-12-09, after Batch 36); merge again about every 50 blocks (~150) or when the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: 101 blocks (2026-12-09). When the completed count reaches ~150, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
@@ -78,18 +78,34 @@ Read this first at the start of every session.
 - 2026-12-09 — Batch 34: Cartilage and Bone (Friedlander, PDF: cartilage-types SVG, matrix table, territorial/isogenous terms, appositional vs interstitial growth, synovium A/B cells, compact/spongy, lamellar vs woven, osteon + cutting-cone SVG, bone cells, osteoclast mechanism, Gla proteins, intramembranous vs endochondral, growth plate zones, periosteum/Sharpey fibers; disc OMM callout and one omm question; 29 slides); Muscle (Friedlander, PDF: three-type comparison table, sarcomere relaxed/contracted SVG, wrappings SVG, T-tubules/triads, satellite cells, spindles vs GTO with counterstrain/muscle energy OMM callout and one omm question, fiber types and type grouping, cardiac intercalated discs/ARVC, smooth muscle dense bodies/calmodulin, myometrium; 28 slides). Flags: MACI chondrocyte implantation is FDA-approved, not preclinical; cement lines are reversal lines; periosteum isn't made by surface osteoblasts; mineral is ~65–70% of dry weight (lecture 80%); A/I = anisotropic/isotropic; titin anchors myosin, not actin; hypertrophy adds satellite-cell nuclei; lipofuscin is a lipid-peroxidation wear-and-tear pigment; caveolae aren't the smooth muscle SR; loss of venous tone causes distributive shock, not instant death.
 - 2026-12-09 — Batch 35: FMM1 Physiology begins. PHY#1 Homeostasis & Fluid Compartments (F. Johnson: feedback/feedforward SVG, local vs systemic control, osmosis/osmolarity, osmolal gap, 60-40-20 compartments SVG with the two membranes, Darrow-Yannet table, Starling/edema, lymphatic OMM callout; 2 omm questions); PHY#2 Transmembrane Signaling & Transport (R. & F. Johnson: receptor-family table, Gs/Gi/Gq SVG, G-protein receptor table, insulin RTK, JAK-STAT, transport-protein classes, carrier kinetics and renal glucose Tm, passive vs active transport SVG, digoxin, ORS); PHY#3 Resting Membrane Potential & APs (F. Johnson: Nernst, equilibrium-potential number line SVG, GHK, K⁺ and Ca²⁺ effects on excitability, AP + Na⁺ channel states SVG, refractory periods, local anesthetics, facilitated-segment OMM callout, 1 omm question). Mostly textbook-figure slides, so few slide images (6/12/9). Flags: GPCRs are ~⅓ of drugs (lecture: half); renal glucose threshold/Tm quoted as 250/350 (boards ~180–200/~375).
 - 2026-12-09 — Batch 36: PHY#5 Autonomic Nervous System (R. Johnson: divisions, transmitter/receptor table, adrenergic receptor table, epi vs NE hemodynamics, cholinergic receptors and toxidromes, adrenal medulla, catecholamine synthesis/breakdown SVG, pheochromocytoma; skipped cartoon fight-or-flight figures; 1 omm question); PHY#6 Skeletal Muscle (F. Johnson: NMJ, safety factor/myasthenia, NMJ agents, filament proteins, 8-step E-C coupling SVG, cross-bridge cycle SVG, malignant hyperthermia, summation/tetanus, length-tension, force-velocity, muscle energy contraction-type OMM callout; 1 omm question); PHY#7 Smooth Muscle (F. Johnson: single- vs multi-unit, filament/dense-body comparison, calmodulin-MLCK E-C coupling, latch, four electrical patterns, MLCK-vs-MLCP SVG, relaxing/contracting mediator tables, drug callout; 1 omm question). Flags: NE does circulate (spillover + 20% adrenal), high plasma NE isn't diagnostic of pheo (use metanephrines); fly agaric's effects are ibotenic acid/muscimol, not muscarine; plasma cholinesterase is butyrylcholinesterase; 'inotropic' → ionotropic; latch reduces but doesn't eliminate ATP use. Merged dev → main at 101 blocks.
+- 2026-12-09 — Batch 37: Visceral ANS Overview (Legradi: two-neuron chain SVG, sympathetic vs parasympathetic table, parasympathetic pathways, sympathetic-only targets, organ effects, enteric/Hirschsprung, viscerosomatic levels table + OMT callout; 4 omm questions); Autosomal Inheritance (Roark: drawn AD and AR pedigrees, FA AD/AR disease tables, the four lecture problems incl. 2/3 reasoning, penetrance/expressivity/heterogeneity/pleiotropy/mosaicism table; skipped patient photos); Sex-Linkage & Non-traditional Inheritance (Roark: X inactivation, drawn XLR/XLD/mitochondrial pedigrees, XLR cross table, heteroplasmy, PWS/AS imprinting SVG and table, UPD, Beckwith-Wiedemann, myotonic dystrophy and repeat-disease table; skipped patient photos). Flags: 'unaffected parents → zero AD risk' ignores de novo/mosaicism/penetrance; proband definition; X-inactivation timing (8–16-cell ≠ day 7–10); BWS is excess paternal 11p15 expression (↑IGF2), not an IGF2 deletion; mtDNA repair is limited, not absent.
+- 2026-12-09 — Batch 38: Pedigree Practice Problems (Roark: 4-question decision SVG, mode fingerprint table, all 11 answer pedigrees + 4 sample questions as slides with explanations, de novo/mosaicism/penetrance clue table); Linkage & Gene Mapping (Roark: recombination/θ SVG, cM units, genetic vs physical distance, marker types, NF1 RFLP pedigree walk-through, LOD scores, linkage vs association, HLA associations, GWAS, physical mapping methods); Population Genetics (Roark: probability rules, Hardy-Weinberg SVG with the lecture problem and the unanswered '10 affected' variant, assumptions, X-linked and rare-disease shortcuts). Flags: 'syntenic' means same chromosome (not <50 cM; that's linked); 1 cM ≈ 1 Mb only on average; the log-scale slide is written backwards (10⁴ = 10,000, log₁₀ 10,000 = 4); noted that pedigree B in the XLD question is consistent but not diagnostic.
+- 2026-12-09 — Batch 39 (FMM1 finished): Gene Regulation & Epigenetics (Roark: chromatin on/off SVG, histone code, DNA methylation, transcription machinery, enhancers/silencers, RNA processing SVG, translation, miRNA); Developmental Genetics (Roark: definitions, Hedgehog/Wnt/TGF-β/FGF/retinoic acid table, HOX colinearity SVG, homeotic flies, PAX6 master control, teratogens and timing); Genetics Drill Session (Roark PDF: all 12 drill answers taught — poly(A) stability, silencer, pedigree recognition, 60 cM → 50%, marker phase/uninformative pedigrees, 2/3 carrier risk SVG, Hardy-Weinberg, PWS, Antp → Scr). Flags: histone methylation effect depends on the residue; Apert syndrome is FGFR2 gain of function (slide 28 says FGFR3 under-activity); homeodomain is helix-turn-helix (slide 33 says helix-loop-helix); thalidomide was later FDA-approved and its enantiomers interconvert; PWS region is 15q, not 15p.
+- 2026-12-09 — Batch 40 (first FMM2): Coagulation & Fibrinolysis I (primary hemostasis SVG with GP Ib/IIb-IIIa disorders, granule table, cascade and factor-class tables, TFPI/cell-based model, fibrin and XIIIa, vitamin K cycle and warfarin, brakes-on-the-cascade SVG with heparins/DOACs/protein C, fibrinolysis and D-dimer, drug comparison); Coagulation & Fibrinolysis II (primary vs secondary bleeding, hemophilia A/B/C table, emicizumab mechanism, fitusiran and gene therapy, vWD, acquired bleeding, VTE vs arterial, FVL and G20210A, DIC, PT/aPTT/TT/D-dimer table, panel-interpretation SVG with mixing study); Coagulation Case Book (8 cases as comparison tables, DIC loop SVG, summary matrix; text-only PDF so no page images). Skipped patient photos (C&F II slides 5, 6, 10). Flags: phosphatidylserine is exposed mainly on activated platelets (slide says damaged endothelium); APC's profibrinolytic action is mainly PAI-1 inactivation; vWD '2× hemophilia A' understates the prevalence gap; case book matrix lists D-dimer normal for FVL though case 4 has an acute DVT; case 6 'autoantibodies' are drug-dependent antibodies; petechiae are atypical for vitamin K deficiency bleeding.
+- 2026-12-09 — Batch 41: Oxidative Stress (Bateman: redox vocabulary, O₂ biradical, half-life table, Fenton/Haber-Weiss, ROS sources table, respiratory burst + CGD, lipid/DNA/protein damage table, ROS cascade SVG with SOD/catalase/GPx/GR/NADPH, 'VERY IMPORTANT' glutathione slide + G6PD link, smoking/AAT, oxLDL and scavenger receptors, ischemia–reperfusion SVG); Lipoprotein Metabolism Disorders I (Parker: structure/density/composition, particle table, apo table with defects, LPL, three-pathway SVG, chylomicron and VLDL→LDL steps, PCSK9 mechanism, SREBP board pearl, HDL four roles, LCAT mechanism); Lipoprotein Metabolism Disorders II (Parker: atherosclerosis steps, lipid panel, primary vs secondary causes, TAG-pancreatitis mechanism, drug-group table, defect-and-drug SVG, types I–IV tables, FDB, apoE2 second hit, Fredrickson rapid review). Skipped patient photos (xanthomas, arcus, lipemia retinalis, plaque). Flags: 'IR injury leading cause of CVD death' overstated; HDL3 'TAG-rich' (HDL3 is small, lipid-poor; HDL2 CE-rich); lipid cutoffs (LDL ≥190, HDL <40 M/<50 F, screening from age 20); fibrates/niacin of little use in type I (LPL absent).
+- 2026-12-09 — Batch 42 (FMM2 Biochem + Genetics done): Diet & Cardiovascular Risk (Parker: plate-to-plaque SVG, saturated fat vs dietary cholesterol mechanism, statin intensity and follow-up, drug table, visceral obesity, Mediterranean/plant-based/TLC/DASH table, fats table, soluble fiber mechanism, Na/K/Mg); Cytogenetics (Roark: notation, karyotype/FISH/CGH table, euploidy terms, MI vs MII nondisjunction and maternal age, trisomy 21/18/13 table, 5 A's, prenatal screen, balanced vs unbalanced SVG, reciprocal and Robertsonian translocation segregation, familial DS and recurrence risks, deletions/microdeletions table); Multifactorial Inheritance (Roark: Gaussian traits, liability threshold SVG, recurrence factors table, √f, Carter effect, twin rules, heritability worked table, twin-study pitfalls/epigenetic drift, CAD family history, FH table, LDLR classes I–V, PCSK9/APOB, FH therapy). Skipped patient photos and the meme. Flags: isochromosome listed as balanced (it is unbalanced); 'familial DS up to 5%' (translocation DS ~3–4%, only ~¼ inherited); H > 1 misinterpreted (means non-additive effects, not large environment); statins 'reduce production of LDL receptors' (they increase it); FH 1 in 500 (now ~1 in 250); female-proband rule is really 'less commonly affected sex'; almonds are MUFA, not omega-6.
+- 2026-12-09 — Batch 43 (FMM2 Histology begins): Nervous Tissue (Friedlander: motor unit, synapse, neuron parts table, Nissl/axon hillock, peripheral nerve layers SVG, Schwann vs oligodendrocyte SVG, glia table, glymphatics, choroid plexus, cortex/cerebellum/spinal cord, DRG vs sympathetic ganglion, meninges; 26 page images); Blood (RBC design table, spectrin, retics, plasma vs serum, WBC recognition SVG, neutrophil granules, NETs, eos/baso/mast table, monocyte vs lymphocyte, platelet anatomy and response; 21 images); Blood Formation (marrow sites/sampling/cellularity, stem-cell hierarchy, erythroid and granulocytic series SVG with tables, erythroid islands, megakaryocyte endomitosis, left/right shift, plasma cell, sinusoid release; 21 images). Skipped injury/people/cartoon photos. Flags: CFU-GEMM's last M is megakaryocyte (slide says myelocytes); BFU-E precedes CFU-E (slide reverses); microglia are yolk-sac derived, not blood monocytes; CNS cells come from neuroepithelium, not ependyma; sensory ganglia also hold neuron cell bodies; Charcot-Leyden crystals = galectin-10, not the MBP granule core; factors VII/XII are not α-granule cargo.
+- 2026-12-09 — Batch 44 (FMM2 Histology done): Cardiovascular (Friedlander: heart wall table, fibrous skeleton/WPW, Thebesian microvasculature, valve layers and avascularity, conduction system table, ANP granules, vessel-wall spectrum SVG, vessel classes table, capillary types table, pericytes, special veins, lymphatics; 25 page images); Lymphoid/Immune (nodules and germinal centers, lymph node SVG with lymph path, HEVs, FDC vs DC, medullary cords, thymus and blood-thymus barrier, spleen open-circulation SVG, tonsils; 22 images); Skin (epidermal strata SVG, layer table, melanin caps, melanocyte/Langerhans/Merkel table, receptors table and Pacinian adaptation, appendage SVG, hair parts, eccrine vs apocrine table and CF sweat-test mechanism, secretion types, nail; 28 images). Skipped photos of people, animals, an autopsy spleen and biopsy procedures. Flags: Thebesian veins drain myocardium INTO chambers (slide wording reversed); Birbeck granules are Langerhans-cell specific (both lectures generalize them); melanocytes are neural crest (only a subset via Schwann cell precursors); 'apocrine' sweat glands secrete mostly by merocrine exocytosis.
+- 2026-12-09 — Batch 45 (FMM2 Physiology begins, Robert A. Johnson): Overview of the CV System (series/parallel circuit SVG with typical pressures and %CO, segment-function table, volume distribution, v = Q/A, hypoxemia vs hypoxia and 4-type hypoxia table with CO/cyanide boards, distributive shock mechanism and shock-type table, shunts table and Eisenmenger, failure/embolus table, compliance vs elasticity, MAP = CO × TPR worked examples; 12 images); Hemodynamics (coupling factors and drug callout, flow vs velocity and Doppler, Bernoulli, Ohm’s law and perfusion-pressure callout, Poiseuille SVG and fourth-power arithmetic, assumptions table, non-Newtonian blood/Fåhræus–Lindqvist/Waldenström, laminar vs turbulent SVG with Reynolds, sounds table; 14 images); Arterial System (pressure units, 3 gradient types and orthostatic pooling mechanism, direct vs indirect BP, Korotkoff mechanism, MAP estimate and pitfalls, Windkessel SVG with stiff vs compliant traces, SBP/DBP determinants table, pulse-pressure patterns, hematocrit table and polycythemia work-up, plasma skimming, series vs parallel SVG; 16 images). Flags: anemic hypoxia DOES reduce O₂ delivery (Berne & Levy table says normal); 'increased diameter' raises Re only with abrupt widening/flow separation (at constant flow wider = slower, Re falls); PRU conversion reversed on slide 46 (1 mmHg·s/mL = 1333 dyn·s/cm⁵); parallel resistance slide says 'minimal increase' (it decreases; R_T < smallest branch); PV is a myeloproliferative neoplasm, not 'RBC leukemia'.
+- 2026-12-09 — Batch 46: Venous System (R. Johnson: venous compliance by shape change, Rpre/Rpost capillary-pressure table and Pc-tracks-Pv callout, gravity column, muscle pump/valves SVG, valves in series, thoraco-abdominal pump with OMM and Kussmaul/PEEP/Valsalva callouts, varicose/DVT/PTS table, ambulatory venous hypertension; 12 images; skipped photos of fainting soldiers/guardsman/exercisers); Microcirculation & Lymphatics (R. Johnson: arteriolar systemic vs local roles, electromechanical vs pharmacomechanical coupling, MLCK/MLCP table and drug mechanisms, neural/hormonal/local control table, epinephrine dose callout, network and recruitment, capillary types table, Starling SVG with lecture values and arithmetic, k/Pc/πP table, Guyton-vs-lecture values note, edema 4-mechanism table, lymphedema/filariasis and OMM lymphatic sequence; 18 images); Cardiac Muscle (Fruzsina K. Johnson: 3-muscle comparison table, intercalated discs, sarcomere bands, troponins, O₂ extraction/coronary reserve, AP plateau and no tetanus, EC coupling SVG skeletal vs cardiac, Ca²⁺ handling, Frank-Starling SVG, inotropes table, digoxin, afterload incl. AS exception and Laplace; 18 images). Flags: continuous capillaries do exchange via intercellular clefts (only BBB is sealed) — slide says all exchange through endothelial cells; H band = thick-filament region without thin-filament overlap (bare zone is the no-heads part); NCX is 3 Na⁺:1 Ca²⁺ (slide says 2–3); −90 mV resting potential is shared with skeletal muscle (the −70 comparison is neurons); Harvey’s De Motu Cordis was 1628 (slide cites the 1653 English edition).
+- 2026-12-09 — Batch 47: Peripheral Circulation Intrinsic (R. Johnson: flow distribution and exercise table, arteriolar constrict/dilate table, systemic vs local hierarchy (vital-organ override), VSM Ca²⁺ and cAMP/cGMP, autoregulation + myogenic SVG, endothelial NO/PGI₂/ET-1 SVG, EDRF experiment, endothelial dysfunction table, COX-1/COX-2 table, metabolite table, active vs reactive hyperemia; 16 images); Peripheral Circulation Extrinsic (19-slide deck: systemic regulators SVG (NE α₁, epi β₂/α₁, Ang II, ADH V₁/V₂, ANP), neurogenic shock, vasopressor table and epinephrine reversal, ADH osmotic/non-osmotic, hormone table, capillary density and VEGF/HIF, anti-angiogenics, review table of all vasoactive terms from the final slide; 6 images); Renin–Angiotensin System (RAAS cascade SVG with controls/feedback/drug sites, renal Na⁺ handling, JGA and calcium paradox, pressure/sympathetic/macula densa controls, renovascular HTN, drug-effect table, hepatic renin clearance and secondary hyperaldosteronism, Conn vs secondary, OMM kidney viscerosomatic/Chapman; 13 images). Flags: JG renin receptor is β₁ (two slides say β-1/-3? and β2(3?); their own JGA figure says β₁); macula densa control of renin vs TGF terminology, PGE₂/NO stimulate and adenosine inhibits; slide labels renal sympathetic outflow T12–L2 while COMLEX viscerosomatic for kidney is T10–L1; PGI₂ is made by both COX isoforms in endothelium (platelets only COX-1), Vioxx withdrawn 2004; skin flow in exercise is biphasic.
+- 2026-12-09 — Batch 48: Special Circulations (R. Johnson: basal flow table and dominant-control table, skin thermoregulation and AVAs, muscle staged β₂/α₁/metabolic response and post-exercise pooling, phasic coronary flow SVG with regulators table, Prinzmetal/steal/dominance, OMM cardiac T1–T5, cerebral CO₂/autoregulation/Cushing, renal arteriole table, penile NO–cGMP and veno-occlusion, PDE5 safety; 15 images; skipped the Pheidippides painting); Cardiac Action Potentials (Fruzsina K. Johnson: cell-type table, fast vs slow AP SVG with currents, phase table, IKr/IKs naming note and long QT genetics, refractory periods and R-on-T, Ca²⁺/K⁺ excitability, HCN/If and ivabradine, autonomic three-dial table, antiarrhythmic class table; 10 images); Cardiac Cycle (R. Johnson: definitions table, chambers/valves table, Wiggers SVG with 7 phases, phase table with valves/ECG/JVP/sounds, heart sounds and JVP waves, EF and HF categories, Fick, PV-loop intro, vagal right-SA/left-AV and chrono/dromo/ino/lusi; 10 images). Flags: sweat glands are sympathetic cholinergic, not parasympathetic (slide 9); cerebral flow is most sensitive to PaCO₂, O₂ only below ~50–60 mmHg; AVAs mainly dissipate heat (freeze protection via hunting reaction); Pheidippides story is legend (Herodotus: run to Sparta) and post-exercise arrhythmias also contribute; SA node has little IK1 (declining K⁺ current is delayed-rectifier deactivation); IKr/IKs names refer to activation kinetics (slide order is fine); preload ≈ EDV/LVEDP, CVP only for the right side; 'residual volume' should be ESV.
+- 2026-12-10 — Batch 49: Cardiac Force (R. Johnson: preload/afterload/contractility table, dP/dt, Frank-Starling and RV/LV matching, length–tension + filament-overlap SVG, five-mechanism table (overlap, Ca²⁺ sensitivity, lattice spacing, titin passive tension, titin rotation), PV preload loops, function curves and β₁ shift, HF diuresis callout; 16 images; skipped Frank/Starling portraits); Factors Affecting Contractility (neural β₁/M₂ table, baroreflex + chemoreflex SVG (CN IX/X, NTS glutamate), standing and resetting, chemoreceptor glomus-cell mechanism, baro vs chemo table, Bainbridge and Bezold–Jarisch, glucagon/insulin/thyroxine, treppe, HR vs SV/CO; 17 images); Pressure–Volume Loops (normal loop SVG with A–F, ESPVR/EDPVR, reading a loop, work/power/efficiency/index, preload/afterload/contractility shift SVG with effects table incl. MVO₂, HFrEF/HFpEF/AS/AR/MR/MS table and isovolumetric-phase mnemonic; 17 images). Flags: Frank-Starling raises force, not 'contractility' (slide 48); 'volume in = out always' holds over several beats; carotid-body ATP is an excitatory transmitter released by depolarized glomus cells (hypoxia closes K⁺ channels), not an inhibitor depleted by hypoxia; baroreflex uses both vagal and sympathetic arms; Bainbridge receptors are type B atrial receptors (vagal afferents); ↑ afterload raises MVO₂ substantially even if loop area changes little (lecture: 'no effect on work/cheap fix'); cardiac index = CO/BSA, not weight; normal cardiac efficiency ~20–25% (5–10% in failure).
+- 2026-12-10 — Batch 50: Cardiac and Vascular Curves (R. Johnson: arteries vs veins, cardiac function curve with contractility/afterload shifts, vascular function curve with MSFP ~7 mmHg, parallel shifts for volume/venous tone vs rotation for arteriolar tone, 7-panel combined-curve SVG `vc-`, 19 slides). CV Curve Lab (R. & F. Johnson: PV-loop drills incl. AS/AR/HFrEF/HFpEF, function-curve drills, MI → HF → RAAS → ACEi case; 17 slides). Introduction to ECG (F. Johnson: conduction system, pacemaker rates, conduction velocity order, β₁/M₂/non-DHP CCB on AV node, vectors, Einthoven/Goldberger/precordial leads and placement, lead territories, waves/intervals, QRS vectors, QTc/Bazett, interval table; SVGs `eg-` ECG beat, `ld-` hexaxial + precordial territory map; 16 slides; torso-figure slides 16/19/21 skipped). Flags: 'residual volume' = ESV; ACEi 'by far preferred' is outdated (ARNI + four pillars); ↓Ang II → lab says CVP unchanged (unchanged-to-↓ defensible); slide 49 dx is acute MI → acute HF; P duration <0.12 s (slide says 'should be 0.12'); PR 0.12–0.20 (slide 33 says 0.22); QTc cutoffs differ (<0.45/0.46 vs ≤0.44). 2923 questions.
+- 2026-12-10 — Batch 51: ECG Approach to Analysis (F. Johnson: 8-step systematic read, calibration, sinus criteria, escape rhythms and AV blocks, three rate methods, intervals with worked QTc, 3-step axis with all 6 practice axes, LAD/RAD causes; SVGs `qr-` rate methods, `qa-` axis wheel + I/II quadrant table; 21 slides). ECG Axis Explanation (F. Johnson: vector facts, Case 1 aVL-isoelectric → +60°; SVG `qp-` projection of a +60° vector onto 6 leads; isoelectric-lead lookup table; 5 slides). FMM3 starts: ABG Analysis (Waechter handout PDF: format, equilibrium, 3 steps, all handout practice ABGs with answers, compensation rules; beyond: Winter's/expected compensation, anion gap, causes; SVG `bg-` flowchart; no slide images, it's a text handout). Flags: PR upper limit 0.20 not 0.22 (slides 13/19); P can be flat/biphasic in III; −90° axis is the LAD/extreme border. 2983 questions.
+- 2026-12-10 — Batch 52: Acidoses and Alkaloses (four disorders, defense speeds, reference ranges, lecture compensation table + Winter's, respiratory causes, AG mechanism + high-AG anion table, normal-AG causes, K⁺ shift, urine Cl⁻ split for metabolic alkalosis, decision algorithm; SVG `ma-`; 7 slides). Amino Acid Metabolism (transport + Hartnup/cystinuria, 7 carbon-skeleton entry points with SVG `ck-`, sulfur AAs/homocystinuria/MMA with cofactor table, BCAA/MSUD, PKU (classic vs BH4), alkaptonuria, tyrosinemia I, essential AAs, Gly/Ser/creatine/Phe-Tyr/Trp derivatives, summary table; 18 slides, patient-photo slides skipped). Erythrocyte Metabolism (no mitochondria, 4 pathways with SVG `ry-`, PK deficiency, PPP/G6PD, MetHb + methylene blue/G6PD caveat, 2,3-BPG shunt, CBC indices, smears, retics, anemia classification, hemolysis labs, HS; 14 slides). Flags: slide 38 'methylmalonyl-CoA reductase' → mutase; megaloblastic anemia belongs to B12 deficiency, not isolated MMA; porphyrias don't usually cause anemia (sideroblastic does); sickle cell is hemolytic, not low production; lecture 'complete compensation' reconciled with 'never over-corrects'. 3043 questions.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 101 · Pending: 111
+**Total lectures: 212** · Completed: 149 · Pending: 63
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
-| fmm1 | 35 | 26 |
-| fmm2 | 35 | 0 |
-| fmm3 | 32 | 0 |
+| fmm1 | 35 | 35 |
+| fmm2 | 35 | 35 |
+| fmm3 | 32 | 4 |
 | fmm4 | 24 | 0 |
 | opp | 23 | 23 |
 | pop-health | 11 | 0 |
@@ -253,21 +269,21 @@ Read this first at the start of every session.
 
 ### fmm1 / genetics
 
-- [ ] `fmm1/autosomal-inheritance` — Autosomal Inheritance  
+- [x] `fmm1/autosomal-inheritance` — Autosomal Inheritance  
   <sub>Genetics.zip › Autosomal Inheritance - Roark.pptx</sub>
-- [ ] `fmm1/developmental-genetics` — Developmental Genetics  
+- [x] `fmm1/developmental-genetics` — Developmental Genetics  
   <sub>Genetics.zip › Developmental Genetics - Roark.pptx</sub>
-- [ ] `fmm1/gene-regulation-epigenetics` — Gene Regulation and Epigenetics  
+- [x] `fmm1/gene-regulation-epigenetics` — Gene Regulation and Epigenetics  
   <sub>Genetics.zip › Gene Regulation and Epigenetics  -  Roark.pptx</sub>
-- [ ] `fmm1/genetics-drill-session` — Genetics Drill Session  
+- [x] `fmm1/genetics-drill-session` — Genetics Drill Session  
   <sub>Genetics.zip › Genetics Drill Session.pdf</sub>
-- [ ] `fmm1/linkage-and-gene-mapping` — Linkage and Gene Mapping  
+- [x] `fmm1/linkage-and-gene-mapping` — Linkage and Gene Mapping  
   <sub>Genetics.zip › Linkage and Gene Mapping -  EAR-1.pptx</sub>
-- [ ] `fmm1/pedigree-practice-problems` — Pedigree Practice Problems  
+- [x] `fmm1/pedigree-practice-problems` — Pedigree Practice Problems  
   <sub>Genetics.zip › Pedigree Practice Problems.pptx</sub>
-- [ ] `fmm1/population-genetics` — Population Genetics  
+- [x] `fmm1/population-genetics` — Population Genetics  
   <sub>Genetics.zip › Population Genetics - Roark.pptx</sub>
-- [ ] `fmm1/sex-linkage-and-non-traditional-inheritance` — Sex-Linkage and Non-traditional Inheritance  
+- [x] `fmm1/sex-linkage-and-non-traditional-inheritance` — Sex-Linkage and Non-traditional Inheritance  
   <sub>Genetics.zip › Sex-Linkage and Non-traditional Inheritance.pptx</sub>
 
 ### fmm1 / histology
@@ -299,100 +315,100 @@ Read this first at the start of every session.
   <sub>Physiology.zip › PHY#6 - Skeletal muscle Fall 2026.pptx</sub>
 - [x] `fmm1/smooth-muscle` — Smooth muscle  
   <sub>Physiology.zip › PHY#7 - Smooth muscle DSR OMS Fall 2026.pptx</sub>
-- [ ] `fmm1/visceral-autonomic-nervous-system-overview` — Visceral (autonomic) nervous system overview  
+- [x] `fmm1/visceral-autonomic-nervous-system-overview` — Visceral (autonomic) nervous system overview  
   <sub>Physiology.zip › Visceral (autonomic) nervous system overview (Wednesday 8-19 1pm).pptx</sub>
 
 ### fmm2 / biochemistry
 
-- [ ] `fmm2/coagulation-fibrinolysis-1` — Coagulation and Fibrinolysis 1  
+- [x] `fmm2/coagulation-fibrinolysis-1` — Coagulation and Fibrinolysis 1  
   <sub>Biochemistry.zip › Coagulation and Fibrinolysis1 FA26 CANVAS.pptx</sub>
-- [ ] `fmm2/coagulation-fibrinolysis-2` — Coagulation and Fibrinolysis 2  
+- [x] `fmm2/coagulation-fibrinolysis-2` — Coagulation and Fibrinolysis 2  
   <sub>Biochemistry.zip › Coagulation and Fibrinolysis2 FA26 CANVAS.pptx</sub>
-- [ ] `fmm2/coagulation-case-book-with-clinical-pearls` — Coagulation case book with clinical pearls  
+- [x] `fmm2/coagulation-case-book-with-clinical-pearls` — Coagulation case book with clinical pearls  
   <sub>Biochemistry.zip › Coagulation case book with clinical pearls.pdf</sub>
-- [ ] `fmm2/diet-cardiovascular-risk` — Diet & Cardiovascular Risk  
+- [x] `fmm2/diet-cardiovascular-risk` — Diet & Cardiovascular Risk  
   <sub>Biochemistry.zip › Diet & Cardiovascular Risk DSR (Wednesday, 9-2 8AM).pptx</sub>
-- [ ] `fmm2/lipoprotein-metabolism-disorders-i` — Lipoprotein Metabolism Disorders I  
+- [x] `fmm2/lipoprotein-metabolism-disorders-i` — Lipoprotein Metabolism Disorders I  
   <sub>Biochemistry.zip › Lipoprotein Metabolism Disorders I (Monday, 8-31 8AM).pptx</sub>
-- [ ] `fmm2/lipoprotein-metabolism-disorders-ii` — Lipoprotein Metabolism Disorders II  
+- [x] `fmm2/lipoprotein-metabolism-disorders-ii` — Lipoprotein Metabolism Disorders II  
   <sub>Biochemistry.zip › Lipoprotein Metabolism Disorders II (Monday, 8-31 9AM).pptx</sub>
-- [ ] `fmm2/oxidative-stress` — Oxidative Stress  
+- [x] `fmm2/oxidative-stress` — Oxidative Stress  
   <sub>Biochemistry.zip › Oxidative Stress- (Wednesday 8-26 8am).pptx</sub>
 
 ### fmm2 / genetics
 
-- [ ] `fmm2/cytogenetics` — Cytogenetics  
+- [x] `fmm2/cytogenetics` — Cytogenetics  
   <sub>Genetics.zip › Cytogenetics.pptx</sub>
-- [ ] `fmm2/multifactorial-inheritance` — Multifactorial Inheritance  
+- [x] `fmm2/multifactorial-inheritance` — Multifactorial Inheritance  
   <sub>Genetics.zip › Multifactorial Inheritance - Roark.pptx</sub>
 
 ### fmm2 / histology
 
-- [ ] `fmm2/blood-formation-histology` — Blood Formation Histology  
+- [x] `fmm2/blood-formation-histology` — Blood Formation Histology  
   <sub>Histology.zip › Blood_Formation_Histology_(Thursday 9-10 10am)</sub>
-- [ ] `fmm2/blood-histology` — Blood Histology  
+- [x] `fmm2/blood-histology` — Blood Histology  
   <sub>Histology.zip › Blood_Histology_Fall_2026_August_27_11am.pdf</sub>
-- [ ] `fmm2/cardiovascular-histology` — Cardiovascular Histology  
+- [x] `fmm2/cardiovascular-histology` — Cardiovascular Histology  
   <sub>Histology.zip › Cardiovascular_Histology_(Thursday 9-10 11am)</sub>
-- [ ] `fmm2/lymphoid-immune-histology` — Lymphoid Immune Histology  
+- [x] `fmm2/lymphoid-immune-histology` — Lymphoid Immune Histology  
   <sub>Histology.zip › Lymphoid_Immune_Histology_Fall_2026_September_24_9am.pdf</sub>
-- [ ] `fmm2/nervous-tissue-histology` — Nervous Tissue Histology  
+- [x] `fmm2/nervous-tissue-histology` — Nervous Tissue Histology  
   <sub>Histology.zip › Nervous_Tissue_Histology_Fall_2026_August_27_10am (1).pdf</sub>
-- [ ] `fmm2/skin-histology` — Skin Histology  
+- [x] `fmm2/skin-histology` — Skin Histology  
   <sub>Histology.zip › Skin_Histology_Fall_2026_September_24_10am (1).pdf</sub>
 
 ### fmm2 / physiology
 
-- [ ] `fmm2/cv-curve-lab` — CV Curve Lab  
+- [x] `fmm2/cv-curve-lab` — CV Curve Lab  
   <sub>Physiology.zip › CV Curve Lab SG.pptx</sub>
-- [ ] `fmm2/cardiac-and-vascular-curves` — Cardiac and Vascular Curves  
+- [x] `fmm2/cardiac-and-vascular-curves` — Cardiac and Vascular Curves  
   <sub>Physiology.zip › Cardiac and Vascular Curves.pptx</sub>
-- [ ] `fmm2/cardiac-cycle` — Cardiac cycle  
+- [x] `fmm2/cardiac-cycle` — Cardiac cycle  
   <sub>Physiology.zip › Cardiac cycle.pptx</sub>
-- [ ] `fmm2/cardiac-force-frank-starling-and-contractility` — Cardiac force Frank-Starling and contractility  
+- [x] `fmm2/cardiac-force-frank-starling-and-contractility` — Cardiac force Frank-Starling and contractility  
   <sub>Physiology.zip › Cardiac force Frank-Starling and contractility.pptx</sub>
-- [ ] `fmm2/ecg-axis-explanation` — ECG axis explanation  
+- [x] `fmm2/ecg-axis-explanation` — ECG axis explanation  
   <sub>Physiology.zip › ECG axis explanation.pptx</sub>
-- [ ] `fmm2/factors-that-affect-cardiac-contractility` — Factors that affect cardiac contractility  
+- [x] `fmm2/factors-that-affect-cardiac-contractility` — Factors that affect cardiac contractility  
   <sub>Physiology.zip › Factors that affect cardiac contractility.pptx</sub>
-- [ ] `fmm2/microcirculation-lymphatics` — Microcirculation & Lymphatics  
+- [x] `fmm2/microcirculation-lymphatics` — Microcirculation & Lymphatics  
   <sub>Physiology.zip › Microcirculation & Lymphatics 2026.pptx</sub>
-- [ ] `fmm2/the-arterial-system` — The arterial system  
+- [x] `fmm2/the-arterial-system` — The arterial system  
   <sub>Physiology.zip › PHY#10- The arterial system 2026.pptx</sub>
-- [ ] `fmm2/cardiac-muscle` — Cardiac muscle  
+- [x] `fmm2/cardiac-muscle` — Cardiac muscle  
   <sub>Physiology.zip › PHY#13 - Cardiac muscle Fall 2026 DSR.pptx</sub>
-- [ ] `fmm2/regulation-of-the-peripheral-circulation-intrinsic-control` — Regulation of the Peripheral Circulation - Intrinsic control  
+- [x] `fmm2/regulation-of-the-peripheral-circulation-intrinsic-control` — Regulation of the Peripheral Circulation - Intrinsic control  
   <sub>Physiology.zip › PHY#14 - Regulation of the Peripheral Circulation - Intrinsic control 2026.pptx</sub>
-- [ ] `fmm2/regulation-of-the-peripheral-circulation-extrinsic-control` — Regulation of the Peripheral Circulation - extrinsic control  
+- [x] `fmm2/regulation-of-the-peripheral-circulation-extrinsic-control` — Regulation of the Peripheral Circulation - extrinsic control  
   <sub>Physiology.zip › PHY#15 - Regulation of the Peripheral Circulation - extrinsic control 2026.pptx</sub>
-- [ ] `fmm2/cardiac-action-potentials` — Cardiac action potentials  
+- [x] `fmm2/cardiac-action-potentials` — Cardiac action potentials  
   <sub>Physiology.zip › PHY#16 - Cardiac action potentials Fall 2026.pptx</sub>
-- [ ] `fmm2/ecg-approach-to-analysis` — ECG approach to analysis  
+- [x] `fmm2/ecg-approach-to-analysis` — ECG approach to analysis  
   <sub>Physiology.zip › PHY#20 - ECG approach to analysis.pptx</sub>
-- [ ] `fmm2/overview-of-the-cardiovascular-system` — Overview of the Cardiovascular System  
+- [x] `fmm2/overview-of-the-cardiovascular-system` — Overview of the Cardiovascular System  
   <sub>Physiology.zip › PHY#8 - Overview  of the Cardiovascular System.pptx</sub>
-- [ ] `fmm2/hemodynamics` — Hemodynamics  
+- [x] `fmm2/hemodynamics` — Hemodynamics  
   <sub>Physiology.zip › PHY#9 - Hemodynamics 2026.pptx</sub>
-- [ ] `fmm2/introduction-to-ecg-revised` — Introduction to ECG revised  
+- [x] `fmm2/introduction-to-ecg-revised` — Introduction to ECG revised  
   <sub>Physiology.zip › PHY^N19 - Introduction to ECG Fall 2026 revised.pptx</sub>
-- [ ] `fmm2/pressure-volume-loops` — Pressure volume loops  
+- [x] `fmm2/pressure-volume-loops` — Pressure volume loops  
   <sub>Physiology.zip › Pressure volume loops.pptx</sub>
-- [ ] `fmm2/renin-angiotensin-system` — Renin Angiotensin System  
+- [x] `fmm2/renin-angiotensin-system` — Renin Angiotensin System  
   <sub>Physiology.zip › Renin Angiotensin System.pptx</sub>
-- [ ] `fmm2/special-circulations` — Special circulations  
+- [x] `fmm2/special-circulations` — Special circulations  
   <sub>Physiology.zip › Special circulations.pptx</sub>
-- [ ] `fmm2/venous-system` — Venous System  
+- [x] `fmm2/venous-system` — Venous System  
   <sub>Physiology.zip › Venous System 2026.pptx</sub>
 
 ### fmm3 / biochemistry
 
-- [ ] `fmm3/abg-analysis` — ABG Analysis  
+- [x] `fmm3/abg-analysis` — ABG Analysis  
   <sub>Biochemistry.zip › ABG_Analysis.pdf</sub>
-- [ ] `fmm3/acidoses-and-alkaloses` — Acidoses and alkaloses  
+- [x] `fmm3/acidoses-and-alkaloses` — Acidoses and alkaloses  
   <sub>Biochemistry.zip › Acidoses and alkaloses LG (10-22 11am).pptx</sub>
-- [ ] `fmm3/amino-acid-metabolism` — Amino Acid Metabolism  
+- [x] `fmm3/amino-acid-metabolism` — Amino Acid Metabolism  
   <sub>Biochemistry.zip › Amino Acid Metabolism DSR (10-6 8am).pptx</sub>
-- [ ] `fmm3/erythrocyte-metabolism` — Erythrocyte metabolism  
+- [x] `fmm3/erythrocyte-metabolism` — Erythrocyte metabolism  
   <sub>Biochemistry.zip › Erythrocyte metabolism LG (Monday, 10-5 10AM).pptx</sub>
 - [ ] `fmm3/hb-and-o-transport` — Hb and O Transport  
   <sub>Biochemistry.zip › Hb and O Transport DSR (Monday, 9-28 8AM.pptx</sub>
