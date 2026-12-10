@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm2/introduction-to-ecg-revised` — FMM2/Physiology_export (1).zip/PHY^N19 - Introduction to ECG Fall 2026 revised.pptx (batch 50 also did Cardiac and Vascular Curves, and CV Curve Lab SG). 143 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 Biochemistry, Genetics, Histology complete (15); FMM2 Physiology 18 of 20.
-- **Next in queue:** FMM2 Physiology (last 2): `fmm2/ecg-approach-to-analysis` (PHY#20 - ECG approach to analysis.pptx), `fmm2/ecg-axis-explanation` (ECG axis explanation.pptx). Zip unzipped at `/home/claude/work/zip/fmm2phys/` (re-stage `C:\Users\jackp\Med School Powerpoints\FMM2\Physiology_export (1).zip` in a new session). Manifest: course `fmm2`, group `physiology`, discipline `Physiology`; lecturer from the title slide. Then FMM3 (inventory order; e.g. `fmm3/abg-analysis`, `fmm3/acidoses-and-alkaloses`). Offer the next merge to main at ~150 blocks (≈ after Batch 52).
+- **Last completed lecture:** `fmm3/abg-analysis` — FMM3/Biochemistry_export (1).zip/ABG_Analysis.pdf (batch 51 also finished FMM2 Physiology: ECG approach to analysis, ECG axis explanation). 146 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 complete (35); FMM3 Biochemistry 1 of 13.
+- **Next in queue:** FMM3 Biochemistry in inventory order: `fmm3/acidoses-and-alkaloses` (Acidoses and alkaloses LG (10-22 11am).pptx), `fmm3/amino-acid-metabolism` (Amino Acid Metabolism DSR (10-6 8am).pptx), `fmm3/erythrocyte-metabolism` (Erythrocyte metabolism LG (Monday, 10-5 10AM).pptx), then hb-and-o-transport, heme, hemoglobinopathies, iron/copper, nitrogen ×2, nucleotide, single carbon. Zip unzipped at `/home/claude/work/zip/fmm3bio/` (re-stage `C:\Users\jackp\Med School Powerpoints\FMM3\Biochemistry_export (1).zip` in a new session). Manifest: course `fmm3`, group `biochemistry`, discipline `Biochemistry`; insert after `fmm3/abg-analysis`. **Batch 52 reaches ~149 blocks: offer the merge to main then.**
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08) and at 101 blocks (2026-12-09, after Batch 36); merge again about every 50 blocks (~150) or when the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: 101 blocks (2026-12-09). When the completed count reaches ~150, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -92,18 +92,19 @@ Read this first at the start of every session.
 - 2026-12-09 — Batch 48: Special Circulations (R. Johnson: basal flow table and dominant-control table, skin thermoregulation and AVAs, muscle staged β₂/α₁/metabolic response and post-exercise pooling, phasic coronary flow SVG with regulators table, Prinzmetal/steal/dominance, OMM cardiac T1–T5, cerebral CO₂/autoregulation/Cushing, renal arteriole table, penile NO–cGMP and veno-occlusion, PDE5 safety; 15 images; skipped the Pheidippides painting); Cardiac Action Potentials (Fruzsina K. Johnson: cell-type table, fast vs slow AP SVG with currents, phase table, IKr/IKs naming note and long QT genetics, refractory periods and R-on-T, Ca²⁺/K⁺ excitability, HCN/If and ivabradine, autonomic three-dial table, antiarrhythmic class table; 10 images); Cardiac Cycle (R. Johnson: definitions table, chambers/valves table, Wiggers SVG with 7 phases, phase table with valves/ECG/JVP/sounds, heart sounds and JVP waves, EF and HF categories, Fick, PV-loop intro, vagal right-SA/left-AV and chrono/dromo/ino/lusi; 10 images). Flags: sweat glands are sympathetic cholinergic, not parasympathetic (slide 9); cerebral flow is most sensitive to PaCO₂, O₂ only below ~50–60 mmHg; AVAs mainly dissipate heat (freeze protection via hunting reaction); Pheidippides story is legend (Herodotus: run to Sparta) and post-exercise arrhythmias also contribute; SA node has little IK1 (declining K⁺ current is delayed-rectifier deactivation); IKr/IKs names refer to activation kinetics (slide order is fine); preload ≈ EDV/LVEDP, CVP only for the right side; 'residual volume' should be ESV.
 - 2026-12-10 — Batch 49: Cardiac Force (R. Johnson: preload/afterload/contractility table, dP/dt, Frank-Starling and RV/LV matching, length–tension + filament-overlap SVG, five-mechanism table (overlap, Ca²⁺ sensitivity, lattice spacing, titin passive tension, titin rotation), PV preload loops, function curves and β₁ shift, HF diuresis callout; 16 images; skipped Frank/Starling portraits); Factors Affecting Contractility (neural β₁/M₂ table, baroreflex + chemoreflex SVG (CN IX/X, NTS glutamate), standing and resetting, chemoreceptor glomus-cell mechanism, baro vs chemo table, Bainbridge and Bezold–Jarisch, glucagon/insulin/thyroxine, treppe, HR vs SV/CO; 17 images); Pressure–Volume Loops (normal loop SVG with A–F, ESPVR/EDPVR, reading a loop, work/power/efficiency/index, preload/afterload/contractility shift SVG with effects table incl. MVO₂, HFrEF/HFpEF/AS/AR/MR/MS table and isovolumetric-phase mnemonic; 17 images). Flags: Frank-Starling raises force, not 'contractility' (slide 48); 'volume in = out always' holds over several beats; carotid-body ATP is an excitatory transmitter released by depolarized glomus cells (hypoxia closes K⁺ channels), not an inhibitor depleted by hypoxia; baroreflex uses both vagal and sympathetic arms; Bainbridge receptors are type B atrial receptors (vagal afferents); ↑ afterload raises MVO₂ substantially even if loop area changes little (lecture: 'no effect on work/cheap fix'); cardiac index = CO/BSA, not weight; normal cardiac efficiency ~20–25% (5–10% in failure).
 - 2026-12-10 — Batch 50: Cardiac and Vascular Curves (R. Johnson: arteries vs veins, cardiac function curve with contractility/afterload shifts, vascular function curve with MSFP ~7 mmHg, parallel shifts for volume/venous tone vs rotation for arteriolar tone, 7-panel combined-curve SVG `vc-`, 19 slides). CV Curve Lab (R. & F. Johnson: PV-loop drills incl. AS/AR/HFrEF/HFpEF, function-curve drills, MI → HF → RAAS → ACEi case; 17 slides). Introduction to ECG (F. Johnson: conduction system, pacemaker rates, conduction velocity order, β₁/M₂/non-DHP CCB on AV node, vectors, Einthoven/Goldberger/precordial leads and placement, lead territories, waves/intervals, QRS vectors, QTc/Bazett, interval table; SVGs `eg-` ECG beat, `ld-` hexaxial + precordial territory map; 16 slides; torso-figure slides 16/19/21 skipped). Flags: 'residual volume' = ESV; ACEi 'by far preferred' is outdated (ARNI + four pillars); ↓Ang II → lab says CVP unchanged (unchanged-to-↓ defensible); slide 49 dx is acute MI → acute HF; P duration <0.12 s (slide says 'should be 0.12'); PR 0.12–0.20 (slide 33 says 0.22); QTc cutoffs differ (<0.45/0.46 vs ≤0.44). 2923 questions.
+- 2026-12-10 — Batch 51: ECG Approach to Analysis (F. Johnson: 8-step systematic read, calibration, sinus criteria, escape rhythms and AV blocks, three rate methods, intervals with worked QTc, 3-step axis with all 6 practice axes, LAD/RAD causes; SVGs `qr-` rate methods, `qa-` axis wheel + I/II quadrant table; 21 slides). ECG Axis Explanation (F. Johnson: vector facts, Case 1 aVL-isoelectric → +60°; SVG `qp-` projection of a +60° vector onto 6 leads; isoelectric-lead lookup table; 5 slides). FMM3 starts: ABG Analysis (Waechter handout PDF: format, equilibrium, 3 steps, all handout practice ABGs with answers, compensation rules; beyond: Winter's/expected compensation, anion gap, causes; SVG `bg-` flowchart; no slide images, it's a text handout). Flags: PR upper limit 0.20 not 0.22 (slides 13/19); P can be flat/biphasic in III; −90° axis is the LAD/extreme border. 2983 questions.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 143 · Pending: 69
+**Total lectures: 212** · Completed: 146 · Pending: 66
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
 | fmm1 | 35 | 35 |
-| fmm2 | 35 | 33 |
-| fmm3 | 32 | 0 |
+| fmm2 | 35 | 35 |
+| fmm3 | 32 | 1 |
 | fmm4 | 24 | 0 |
 | opp | 23 | 23 |
 | pop-health | 11 | 0 |
@@ -365,7 +366,7 @@ Read this first at the start of every session.
   <sub>Physiology.zip › Cardiac cycle.pptx</sub>
 - [x] `fmm2/cardiac-force-frank-starling-and-contractility` — Cardiac force Frank-Starling and contractility  
   <sub>Physiology.zip › Cardiac force Frank-Starling and contractility.pptx</sub>
-- [ ] `fmm2/ecg-axis-explanation` — ECG axis explanation  
+- [x] `fmm2/ecg-axis-explanation` — ECG axis explanation  
   <sub>Physiology.zip › ECG axis explanation.pptx</sub>
 - [x] `fmm2/factors-that-affect-cardiac-contractility` — Factors that affect cardiac contractility  
   <sub>Physiology.zip › Factors that affect cardiac contractility.pptx</sub>
@@ -381,7 +382,7 @@ Read this first at the start of every session.
   <sub>Physiology.zip › PHY#15 - Regulation of the Peripheral Circulation - extrinsic control 2026.pptx</sub>
 - [x] `fmm2/cardiac-action-potentials` — Cardiac action potentials  
   <sub>Physiology.zip › PHY#16 - Cardiac action potentials Fall 2026.pptx</sub>
-- [ ] `fmm2/ecg-approach-to-analysis` — ECG approach to analysis  
+- [x] `fmm2/ecg-approach-to-analysis` — ECG approach to analysis  
   <sub>Physiology.zip › PHY#20 - ECG approach to analysis.pptx</sub>
 - [x] `fmm2/overview-of-the-cardiovascular-system` — Overview of the Cardiovascular System  
   <sub>Physiology.zip › PHY#8 - Overview  of the Cardiovascular System.pptx</sub>
@@ -400,7 +401,7 @@ Read this first at the start of every session.
 
 ### fmm3 / biochemistry
 
-- [ ] `fmm3/abg-analysis` — ABG Analysis  
+- [x] `fmm3/abg-analysis` — ABG Analysis  
   <sub>Biochemistry.zip › ABG_Analysis.pdf</sub>
 - [ ] `fmm3/acidoses-and-alkaloses` — Acidoses and alkaloses  
   <sub>Biochemistry.zip › Acidoses and alkaloses LG (10-22 11am).pptx</sub>
