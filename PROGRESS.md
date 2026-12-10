@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm2/coagulation-case-book-with-clinical-pearls` — FMM2/Biochemistry.zip/Coagulation case book with clinical pearls.pdf (batch 40 also did Coagulation & Fibrinolysis I and II). 113 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 Biochemistry 3 of 7.
-- **Next in queue:** FMM2 Biochemistry in teaching-date order: `fmm2/oxidative-stress` (Oxidative Stress- (Wednesday 8-26 8am).pptx), `fmm2/lipoprotein-metabolism-disorders-i` (Monday 8-31 8AM), `fmm2/lipoprotein-metabolism-disorders-ii` (8-31 9AM), then `fmm2/diet-cardiovascular-risk` (9-2). FMM2 Biochemistry zip is unzipped at `/home/claude/work/zip/fmm2bio/` (re-stage `C:\Users\jackp\Med School Powerpoints\FMM2\Biochemistry_export (1).zip` in a new session; FMM2 also has Genetics_, Histology_, Physiology_export (1).zip). Manifest: course `fmm2`, group `biochemistry`, discipline `Biochemistry`, source `FMM2/Biochemistry.zip/<file name>`; pptx metadata: creator Amanda Parker, last modified by Robert Bateman (coag decks credited to Bateman). **Use the block ids already listed in the inventory below.**
+- **Last completed lecture:** `fmm2/lipoprotein-metabolism-disorders-ii` — FMM2/Biochemistry.zip/Lipoprotein Metabolism Disorders II (Monday, 8-31 9AM).pptx (batch 41 also did Oxidative Stress and Lipoprotein Metabolism Disorders I). 116 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 Biochemistry 6 of 7.
+- **Next in queue:** `fmm2/diet-cardiovascular-risk` (FMM2/Biochemistry.zip/Diet & Cardiovascular Risk DSR (Wednesday, 9-2 8AM).pptx) finishes FMM2 Biochemistry; then FMM2 Genetics (`fmm2/cytogenetics`, `fmm2/multifactorial-inheritance`; stage `C:\Users\jackp\Med School Powerpoints\FMM2\Genetics_export (1).zip`). FMM2 Biochemistry zip is unzipped at `/home/claude/work/zip/fmm2bio/` (re-stage `Biochemistry_export (1).zip` in a new session). Manifest: course `fmm2`, group `biochemistry`, discipline `Biochemistry`, source `FMM2/Biochemistry.zip/<file name>`; lecturer from pptx core.xml creator (Oxidative Stress = Bateman; Lipoprotein I/II = Parker). **Use the block ids already listed in the inventory below.**
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08) and at 101 blocks (2026-12-09, after Batch 36); merge again about every 50 blocks (~150) or when the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: 101 blocks (2026-12-09). When the completed count reaches ~150, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -82,17 +82,18 @@ Read this first at the start of every session.
 - 2026-12-09 — Batch 38: Pedigree Practice Problems (Roark: 4-question decision SVG, mode fingerprint table, all 11 answer pedigrees + 4 sample questions as slides with explanations, de novo/mosaicism/penetrance clue table); Linkage & Gene Mapping (Roark: recombination/θ SVG, cM units, genetic vs physical distance, marker types, NF1 RFLP pedigree walk-through, LOD scores, linkage vs association, HLA associations, GWAS, physical mapping methods); Population Genetics (Roark: probability rules, Hardy-Weinberg SVG with the lecture problem and the unanswered '10 affected' variant, assumptions, X-linked and rare-disease shortcuts). Flags: 'syntenic' means same chromosome (not <50 cM; that's linked); 1 cM ≈ 1 Mb only on average; the log-scale slide is written backwards (10⁴ = 10,000, log₁₀ 10,000 = 4); noted that pedigree B in the XLD question is consistent but not diagnostic.
 - 2026-12-09 — Batch 39 (FMM1 finished): Gene Regulation & Epigenetics (Roark: chromatin on/off SVG, histone code, DNA methylation, transcription machinery, enhancers/silencers, RNA processing SVG, translation, miRNA); Developmental Genetics (Roark: definitions, Hedgehog/Wnt/TGF-β/FGF/retinoic acid table, HOX colinearity SVG, homeotic flies, PAX6 master control, teratogens and timing); Genetics Drill Session (Roark PDF: all 12 drill answers taught — poly(A) stability, silencer, pedigree recognition, 60 cM → 50%, marker phase/uninformative pedigrees, 2/3 carrier risk SVG, Hardy-Weinberg, PWS, Antp → Scr). Flags: histone methylation effect depends on the residue; Apert syndrome is FGFR2 gain of function (slide 28 says FGFR3 under-activity); homeodomain is helix-turn-helix (slide 33 says helix-loop-helix); thalidomide was later FDA-approved and its enantiomers interconvert; PWS region is 15q, not 15p.
 - 2026-12-09 — Batch 40 (first FMM2): Coagulation & Fibrinolysis I (primary hemostasis SVG with GP Ib/IIb-IIIa disorders, granule table, cascade and factor-class tables, TFPI/cell-based model, fibrin and XIIIa, vitamin K cycle and warfarin, brakes-on-the-cascade SVG with heparins/DOACs/protein C, fibrinolysis and D-dimer, drug comparison); Coagulation & Fibrinolysis II (primary vs secondary bleeding, hemophilia A/B/C table, emicizumab mechanism, fitusiran and gene therapy, vWD, acquired bleeding, VTE vs arterial, FVL and G20210A, DIC, PT/aPTT/TT/D-dimer table, panel-interpretation SVG with mixing study); Coagulation Case Book (8 cases as comparison tables, DIC loop SVG, summary matrix; text-only PDF so no page images). Skipped patient photos (C&F II slides 5, 6, 10). Flags: phosphatidylserine is exposed mainly on activated platelets (slide says damaged endothelium); APC's profibrinolytic action is mainly PAI-1 inactivation; vWD '2× hemophilia A' understates the prevalence gap; case book matrix lists D-dimer normal for FVL though case 4 has an acute DVT; case 6 'autoantibodies' are drug-dependent antibodies; petechiae are atypical for vitamin K deficiency bleeding.
+- 2026-12-09 — Batch 41: Oxidative Stress (Bateman: redox vocabulary, O₂ biradical, half-life table, Fenton/Haber-Weiss, ROS sources table, respiratory burst + CGD, lipid/DNA/protein damage table, ROS cascade SVG with SOD/catalase/GPx/GR/NADPH, 'VERY IMPORTANT' glutathione slide + G6PD link, smoking/AAT, oxLDL and scavenger receptors, ischemia–reperfusion SVG); Lipoprotein Metabolism Disorders I (Parker: structure/density/composition, particle table, apo table with defects, LPL, three-pathway SVG, chylomicron and VLDL→LDL steps, PCSK9 mechanism, SREBP board pearl, HDL four roles, LCAT mechanism); Lipoprotein Metabolism Disorders II (Parker: atherosclerosis steps, lipid panel, primary vs secondary causes, TAG-pancreatitis mechanism, drug-group table, defect-and-drug SVG, types I–IV tables, FDB, apoE2 second hit, Fredrickson rapid review). Skipped patient photos (xanthomas, arcus, lipemia retinalis, plaque). Flags: 'IR injury leading cause of CVD death' overstated; HDL3 'TAG-rich' (HDL3 is small, lipid-poor; HDL2 CE-rich); lipid cutoffs (LDL ≥190, HDL <40 M/<50 F, screening from age 20); fibrates/niacin of little use in type I (LPL absent).
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 113 · Pending: 99
+**Total lectures: 212** · Completed: 116 · Pending: 96
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
 | fmm1 | 35 | 35 |
-| fmm2 | 35 | 3 |
+| fmm2 | 35 | 6 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
 | opp | 23 | 23 |
@@ -316,11 +317,11 @@ Read this first at the start of every session.
   <sub>Biochemistry.zip › Coagulation case book with clinical pearls.pdf</sub>
 - [ ] `fmm2/diet-cardiovascular-risk` — Diet & Cardiovascular Risk  
   <sub>Biochemistry.zip › Diet & Cardiovascular Risk DSR (Wednesday, 9-2 8AM).pptx</sub>
-- [ ] `fmm2/lipoprotein-metabolism-disorders-i` — Lipoprotein Metabolism Disorders I  
+- [x] `fmm2/lipoprotein-metabolism-disorders-i` — Lipoprotein Metabolism Disorders I  
   <sub>Biochemistry.zip › Lipoprotein Metabolism Disorders I (Monday, 8-31 8AM).pptx</sub>
-- [ ] `fmm2/lipoprotein-metabolism-disorders-ii` — Lipoprotein Metabolism Disorders II  
+- [x] `fmm2/lipoprotein-metabolism-disorders-ii` — Lipoprotein Metabolism Disorders II  
   <sub>Biochemistry.zip › Lipoprotein Metabolism Disorders II (Monday, 8-31 9AM).pptx</sub>
-- [ ] `fmm2/oxidative-stress` — Oxidative Stress  
+- [x] `fmm2/oxidative-stress` — Oxidative Stress  
   <sub>Biochemistry.zip › Oxidative Stress- (Wednesday 8-26 8am).pptx</sub>
 
 ### fmm2 / genetics
