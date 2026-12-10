@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm3/ventilation-v-perfusion-q-relationships` — FMM3/Physiology_export (1).zip › PHY L#29 - Ventilation (V) -perfusion (Q) relationships Fall 2026.pptx (batch 61 also did PHY#27 Mechanics I & II and PHY#28 Mechanics III). 176 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 complete (35); FMM3 Biochemistry (13) + Genetics (1) + Histology (4) complete + Physiology 14 of 15.
-- **Next in queue:** `fmm3/diffusion-gas-transport-and-control-of-breathing` (PHY L#30 - Diffusion, gas transport and control of breathing, last FMM3 Physiology lecture); then stage FMM4 (Canvas-export zips in `C:\Users\jackp\Med School Powerpoints\FMM4`), then OPP, Pop Health. FMM3 zip already staged at `/mnt/user-data/uploads/Med School Powerpoints/FMM3/Physiology_export (1).zip` (unzip to `/home/claude/work/zip/fmm3phys/` if the workspace was reset). Manifest for PHY L#30: course `fmm3`, group `physiology`, discipline `Physiology`, lecturer Fruzsina K. Johnson (check slide 1), systems `Respiratory`; insert after `fmm3/ventilation-v-perfusion-q-relationships`.
+- **Last completed lecture:** `fmm4/micronutrients-2` — FMM4/Biochemistry_export (1).zip › DSR_Micronutrients_2_(Monday 11-2 9am).pptx (batch 62 also did PHY L#30 diffusion/gas transport/control of breathing, finishing FMM3, and Micronutrients 1). 179 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 complete (35); FMM3 complete (32); FMM4 2 of 24.
+- **Next in queue:** FMM4 Biochemistry: `fmm4/micronutrients-3` (DSR_Micronutrients_3_(Wednesday 11-4 8am).pptx), `fmm4/micronutrients-4` (Micronutrients_4_(Wednesday 11-4 9am).pptx), `fmm4/alcohol-metabolism`, `fmm4/biosynthesis-of-fats-membrane-lipids-eicosanoids`, `fmm4/mississippi-newborn-screen`; then FMM4 Histology (2 are PDFs: render pages with pdftoppm), FMM4 Physiology, OPP, Pop Health. FMM4 zips are already staged at `/mnt/user-data/uploads/Med School Powerpoints/FMM4/{Biochemistry,Histology,Physiology}_export (1).zip` (unzip to `/home/claude/work/zip/fmm4bio|fmm4his|fmm4phys/` if the workspace was reset). Manifest: course `fmm4`, group `biochemistry`, discipline `Biochemistry`, lecturer Robert Bateman (pptx author; check), insert after `fmm4/micronutrients-2` (FMM4 entries sit right after the last FMM3 entry, `fmm3/diffusion-gas-transport-and-control-of-breathing`).
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08), 101 blocks (2026-12-09, after Batch 36) and 149 blocks (2026-12-10, after Batch 52); **next merge only when all 212 blocks are complete** (user's rule, 2026-12-10) or if the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** **do not merge `dev` → `main` until all 212 blocks are complete** (user's rule, set 2026-12-10 after the 149-block merge); then offer one final merge. Last merge: 149 blocks (2026-12-10, commit 4f87a77). Merge earlier only if the user asks. Push to `dev` only (branch deploys are free).
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -103,19 +103,20 @@ Read this first at the start of every session.
 - 2026-12-10 — Batch 59: L#35 ECF volume (ECV, volume–pressure loop, pressure natriuresis set point, SNS/low-pressure receptors NTS→CVLM→RVLM, Ang II/aldosterone, ADH vs ANP, obesity/nephron loss/HF; SVG `pn-`), L#36 ECF osmolarity (tonicity, free water clearance with worked examples, TF/P along nephron, countercurrent multiplier/exchanger, urea recycling, factors table, AVP V1/V2, central vs nephrogenic DI vs SIADH, safe correction; SVG `fw-`), L#37 K⁺/Mg²⁺ (internal shifts, segment table low vs high intake, three determinants, ROMK/BK, regulators table, Mg²⁺ handling, hyper/hypokalemia causes/effects/emergency Rx, diuretics; SVG `kk-`). Flags: ECV ≠ blood volume (HF/cirrhosis); HF therapy now four pillars, HF not necessarily hypotensive; SIADH causes are well known (slide 43 'unclear'); ADH acts on CNT + cortical and medullary CD, only AQP2 is ADH-gated; UT-A2 is thin (descending) limb; V1-renin is research-level; ROMK is an inward rectifier, not ATP-dependent transport; HCTZ is renal wasting not a shift; 'increased GFR' isn't a hypokalemia cause; ACEi/ARBs are K⁺-retaining but not diuretics; spironolactone blocks MR, not Na⁺ entry directly. Skipped stock photo (L#36 slide 1) and the unreadable Guyton system diagram (L#35 slide 6).
 - 2026-12-10 — Batch 60: L#38 Ca/phosphate (segment table, TAL voltage, DCT TRPV5/NCX, CaSR/FHH, NaPi + PTH/FGF23, Ca vs Mg table, loops/Bartter vs thiazides/Gitelman; SVG `dv-`), PHY#39 renal acid–base (buffers, acid load, 3 renal roles, HCO₃⁻ reabsorption, NAE = NH₄⁺ + TA − HCO₃⁻, ammoniagenesis relay, UAG, α vs β IC, transporters, contraction alkalosis, RTA 1/2/3/4 table; SVG `nh-`), PHY#26 lung volumes (hypoxia types, airway divisions, non-respiratory functions incl. ACE/bradykinin/serotonin, volumes/capacities, He dilution + pleth, obstructive vs restrictive, V̇E/V̇A, depth vs rate, Bohr, regional ventilation; SVG `lu-`). Flags: TAL Ca²⁺/Mg²⁺ driven by lumen-positive voltage (ROMK) rather than 'chloride negativity'; thiazide hypocalciuria mechanism incl. proximal component; Bartter usually not hypomagnesemic; proximal RTA is self-limited, not 'severe'; NH₄⁺ relay (NHE3 → NKCC2 → Rhcg trapping) vs simple diffusion; '20 mmol/l' = mmol/day; carcinoid heart disease = ~50% of carcinoid *syndrome* (liver mets), classic not 'major' TR cause; Bohr 'must know' vs notes. Skipped the plethysmography photo of a person (PHY#26 slide 35).
 - 2026-12-10 — Batch 61: PHY#27 Mechanics I & II (pleura/pressures, P_TP, pneumothorax incl. tension, respiratory cycle table, muscles + C3–C5, compliance/elastance, disease compliance table, Laplace/surfactant/hysteresis, NRDS vs ARDS; rib ME muscles OMM; SVG `pv-`), PHY#28 Mechanics III (Ohm/Poiseuille, resistance by generation, autonomic + humoral tone, bronchodilator pharm table, radial traction, EPP/dynamic compression, pursed lips, variable vs fixed obstruction + breath sounds, PFT obstructive vs restrictive table incl. DLCO, work of breathing; SVG `rw-`), PHY L#29 V/Q (pulmonary vs bronchial circulation, PVR determinants incl. alveolar vs extra-alveolar, HPV + PH/cor pulmonale, West zones table, regional V/Q, local V/Q feedback, 5 causes of hypoxemia with A–a, shunt vs V/Q on 100% O₂, dead space/Bohr, PE; good-lung-down positioning; SVG `vq-`). Flags: 'medium-size bronchioles (4–5th gen)' = medium-sized bronchi; histamine not a major asthma target (antihistamines aren’t asthma therapy); RV set by chest wall in the young, airway closure with age; work of breathing 3–5% vs texts ~1–3%; West zone 1 = no flow and normally absent, zone 2 not 'ideal', zone 3 not 'excess'; shunt usually normal/low PaCO₂ (not hypercapnia); Thebesian veins in physiologic shunt. Skipped the PHY#27 slide 32 patient photo and the PHY L#29 slide 37 TB gross specimen.
+- 2026-12-10 — Batch 62: PHY L#30 diffusion/gas transport/control of breathing (hypoxia types, alveolar gas eq + A–a arithmetic, partial pressures air→tissue, Fick, perfusion vs diffusion limitation, DLCO table, O₂ content/hypoxia-type blood-value table, CO poisoning, CO₂ forms + Bohr/Haldane, DRG/VRG/pre-Bötzinger/PRG, receptors, central vs peripheral chemoreceptors, altitude; SVG `gx-`), FMM4 Micronutrients 1 (DRIs, absorption, B1 beriberi/Wernicke, B2, B3 pellagra/Hartnup/carcinoid/flushing, B5, B6/isoniazid, B1–B6 table; SVG `vb-` PDH cofactors), Micronutrients 2 (biotin, folate vitamers/leucovorin/NTDs, B12 absorption table + methyl trap + SCD + N₂O, vitamin C/scurvy/transporters, choline; SVG `mt-` folate–methionine cycle). Flags: 'nitrogen oxide' = nitrous oxide; pneumonia/alveolar edema hypoxemia is mainly shunt, not diffusion; CO₂ gradient causality; COPD 'hypoxic drive' myth; riboflavin–preeclampsia unproven; 'black tongue' = canine pellagra and black hairy tongue is unrelated; burning feet reported in humans; 'almost all carboxylases' = four; 'pernicious anemia' is a cause, not the deficiency’s name; circulating B12 '35/430 µg' impossible (stores are hepatic); folic acid CNS-blocking mechanism speculative; choline has an AI, not an RDA. Skipped all patient, animal (rat/chick) and Mickey Mantle photos.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 176 · Pending: 36
+**Total lectures: 212** · Completed: 179 · Pending: 33
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
 | fmm1 | 35 | 35 |
 | fmm2 | 35 | 35 |
-| fmm3 | 32 | 31 |
-| fmm4 | 24 | 0 |
+| fmm3 | 32 | 32 |
+| fmm4 | 24 | 2 |
 | opp | 23 | 23 |
 | pop-health | 11 | 0 |
 
@@ -474,7 +475,7 @@ Read this first at the start of every session.
   <sub>Physiology.zip › L#38 - Calcium and phosphate homeostasis.pptx</sub>
 - [x] `fmm3/ventilation-v-perfusion-q-relationships` — Ventilation (V) -perfusion (Q) relationships  
   <sub>Physiology.zip › PHY L#29 - Ventilation (V) -perfusion (Q) relationships Fall 2026.pptx</sub>
-- [ ] `fmm3/diffusion-gas-transport-and-control-of-breathing` — Diffusion, gas transport and control of breathing  
+- [x] `fmm3/diffusion-gas-transport-and-control-of-breathing` — Diffusion, gas transport and control of breathing  
   <sub>Physiology.zip › PHY L#30 - Diffusion, gas transport and control of breathing Fall 2026.pptx</sub>
 - [x] `fmm3/lung-volumes-and-alveolar-ventilation` — Lung volumes and alveolar ventilation  
   <sub>Physiology.zip › PHY#26 - Lung volumes and alveolar ventilation Fall 2026.pptx</sub>
@@ -493,9 +494,9 @@ Read this first at the start of every session.
   <sub>Biochemistry.zip › DSR- Biosynthesis of fats, membrane lipids, eicosanoids (Monday 11-9 8am).pptx</sub>
 - [ ] `fmm4/mississippi-newborn-screen` — Mississippi newborn screen  
   <sub>Biochemistry.zip › DSR-Mississippi newborn screen (Wednesday 11-11 8am).pptx</sub>
-- [ ] `fmm4/micronutrients-1` — Micronutrients 1  
+- [x] `fmm4/micronutrients-1` — Micronutrients 1  
   <sub>Biochemistry.zip › DSR_Micronutrients_1_(Monday 11-2 8am).pptx</sub>
-- [ ] `fmm4/micronutrients-2` — Micronutrients 2  
+- [x] `fmm4/micronutrients-2` — Micronutrients 2  
   <sub>Biochemistry.zip › DSR_Micronutrients_2_(Monday 11-2 9am).pptx</sub>
 - [ ] `fmm4/micronutrients-3` — Micronutrients 3  
   <sub>Biochemistry.zip › DSR_Micronutrients_3_(Wednesday 11-4 8am).pptx</sub>
