@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm3/respiratory-histology` — FMM3/Histology_export (1).zip › Respiratory_Histology_Fall_2026_October_01_8am.pdf (batch 56 also did Liver/Pancreas and Oral/GI histology). 161 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 complete (35); FMM3 Biochemistry complete (13) + Genetics complete (1) + Histology 3 of 4.
-- **Next in queue:** `fmm3/urinary-histology` — Urinary_Histology_Fall_2026_October_15_11am.pdf (already in the FMM3 Histology zip; re-stage `C:\Users\jackp\Med School Powerpoints\FMM3\Histology_export (1).zip` and unzip to `/home/claude/work/zip/fmm3histo/` if the workspace was reset). Manifest: course `fmm3`, group `histology`, discipline `Histology`, lecturer Edward Friedlander (PDF author field Eduardo Garcia); insert after `fmm3/respiratory-histology`. Then FMM3 Physiology (`C:\Users\jackp\Med School Powerpoints\FMM3\Physiology_export (1).zip`, not yet staged).
+- **Last completed lecture:** `fmm3/assessment-of-renal-function-clearance-and-gfr` — FMM3/Physiology_export (1).zip › L#32 Assessment of renal function - clearance and GFR .pptx (batch 57 also did Urinary Histology, finishing FMM3 Histology, and L#31 Urinary tract overview). 164 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 complete (35); FMM3 Biochemistry complete (13) + Genetics complete (1) + Histology complete (4) + Physiology 2 of 15.
+- **Next in queue:** FMM3 Physiology, renal sequence: `fmm3/renal-blood-flow` (L#33 Renal blood flow.pptx), `fmm3/tubular-functions-i` (L#34 - Tubular functions I.pptx), `fmm3/tubular-functions-2` (L#34 (2) - Tubular functions 2 (1).pptx); then L#35–L#38, PHY#39 acid-base, and the respiratory set PHY#26–L#30. Zip already staged at `/mnt/user-data/uploads/Med School Powerpoints/FMM3/Physiology_export (1).zip` (unzip to `/home/claude/work/zip/fmm3phys/` if the workspace was reset). Manifest: course `fmm3`, group `physiology`, discipline `Physiology`, lecturer Robert A. Johnson (check slide 1 of each deck), systems `Renal & Urinary` or `Respiratory`; insert after `fmm3/assessment-of-renal-function-clearance-and-gfr`.
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08), 101 blocks (2026-12-09, after Batch 36) and 149 blocks (2026-12-10, after Batch 52); **next merge only when all 212 blocks are complete** (user's rule, 2026-12-10) or if the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** **do not merge `dev` → `main` until all 212 blocks are complete** (user's rule, set 2026-12-10 after the 149-block merge); then offer one final merge. Last merge: 149 blocks (2026-12-10, commit 4f87a77). Merge earlier only if the user asks. Push to `dev` only (branch deploys are free).
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -98,18 +98,19 @@ Read this first at the start of every session.
 - 2026-12-10 — Batch 54: Iron and Copper Metabolism (absorption Dcytb/DMT1/ferroportin/hephaestin/transferrin, hepcidin regulation, IDA, iron panel incl. ACD, hemochromatosis + treatment, acute iron poisoning, Wilson vs Menkes, Cu enzymes; SVG `fe-` enterocyte + hepcidin; 10 slides; nail/eye photo slides skipped). Nitrogen Metabolism (transamination/PLP, ALT/AST, deamination enzymes + GDH regulation, glutamine and glucose–alanine transport, urea cycle steps/locations/bookkeeping, Krebs bicycle, NAG regulation; SVG `uc-` nitrogen flow + urea cycle; 16 slides). Urea Cycle Disorders (hyperammonemia thresholds/toxicity/presentations, scavengers, defect table, OTC vs CPS I vs UMP synthase orotic aciduria, arginase (pegzilarginase FDA accelerated approval 2026-02-23, verified), HHH; SVG `ha-` work-up algorithm; 8 slides). Flags: alcohol → AST>ALT (slide 8 lists under ALT); 'glutamine synthase' → synthetase; '25–30 mg' is recycled erythropoietic iron, not dietary absorption. 3163 questions.
 - 2026-12-10 — Batch 55: Nucleotide Metabolism (de novo vs salvage, purine atoms/PRPP/committed step/IMP, RNR, inhibitor table incl. 6-MP/mycophenolate/hydroxyurea, gout vs pseudogout, Lesch-Nyhan/ADA/PNP, CPS I vs II, CAD/UMP synthase, TS/DHFR/5-FU/MTX, salvage/degradation, orotic aciduria, compare tables; SVG `nu-`; 16 slides; gout/hand photo slides skipped). Single Carbon Metabolism (carriers by oxidation state, SAM reactions, Met cycle, THF forms, MTHFR, methyl trap, folate deficiency/pregnancy, homocysteine causes table, B12 reactions/absorption/causes, MMA, SCD neuropathy, megaloblastic anemia, lecture practice answers; SVG `oc-` Met + folate cycles; 16 slides). Hemoglobin Disorder (Genetics, Roark: Hb progression, clusters/LCR, structural variant table, β⁰ vs β⁺ mutation classes, HPFH, ex vivo vs in vivo gene therapy, Casgevy vs Lyfgenia; verified Casgevy TDT approval 2024-01-16 and Lyfgenia boxed warning; SVG `gz-` gene clusters; 5 slides; patient-photo slide 6 skipped). Flags: 'dinucleotides' → nucleoside diphosphates; purine-rich vegetables not restricted in current gout guidance; ↑XO activity not a classic gout cause; slide 13 'methenylene/methenyl' → methylene/methyl; MTHFR uses FAD (not B12). 3223 questions.
 - 2026-12-10 — Batch 56: FMM3 Histology (PDF decks, no speaker notes): Liver/Biliary/Pancreas (dual supply, classic lobule vs portal lobule vs acinus + zone table, triad/limiting plate, Disse/Kupffer/stellate, canaliculus → canal of Hering, gallbladder layers, exocrine pancreas vs parotid, islet cells + tumors; SVG `lz-`), Oral/GI (hollow-organ layers, papillae/taste buds, salivary glands + striated duct mechanism, esophagus, gastric regions/cells, crypt/villus cells, segment ID, colon/appendix/anal canal, B12 pathway; SVG `gw-`), Respiratory (respiratory + olfactory epithelium, larynx, trachea/bronchi, airway ladder, club cells, emphysema by acinus, alveolar cells, blood–air barrier, vessels/lymphatics; SVG `aw-`). Flags: islet 'EC cells make secretin/motilin/substance P' follows Ross but boards EC = serotonin; G cells are antral (slide 55 places them in fundic glands); human B cells mature in marrow, not GALT (slide 71); answer the textbook esophageal thirds on boards (slide 43 is the lecturer's view); smokers' cilia claim is true against the exaggeration but smoking still impairs clearance and causes metaplasia/goblet hyperplasia; serous demilune noted as an artifact. Skipped cartoon/news-photo pages (oral 34, 81; resp 17, 39, 78). Four oversized oral-GI images re-encoded ≤160 KB.
+- 2026-12-10 — Batch 57: Urinary Histology (gross/lobes/rays, renal corpuscle + filtration barrier, mesangium, JGA, tubule ID table, vasculature, urothelium/ureter/bladder; SVG `rn-`), L#31 Urinary tract overview (corticopapillary gradient, segments, leaky vs tight epithelium, nephron types, 3 capillary beds, JGA/TGF, excretion math + Guyton table; SVG `jg-`), L#32 Clearance & GFR (barrier size/charge, autoregulation/myogenic, clearance equation, inulin/creatinine/PAH, RBF from Hct, interpretation + FENa; SVG `gf-`). Flags: L#31 nephron count is per kidney; aldosterone acts mainly on principal cells (late DCT/CNT/CCD), not 'distal tubule' generally; resistance units Ω·cm²; L#32 single 66.5 kDa cutoff oversimplifies (graded 7–70 kDa, myoglobin partly filtered); charge loss in minimal change is the classic but debated explanation; CrCl normalization is 1.73 m² and the normal range is wider; GBM three layers called artifact by histology lecturer (names still used on boards). Skipped the Goormaghtigh portrait, cartoons and icon slides.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 161 · Pending: 51
+**Total lectures: 212** · Completed: 164 · Pending: 48
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
 | fmm1 | 35 | 35 |
 | fmm2 | 35 | 35 |
-| fmm3 | 32 | 16 |
+| fmm3 | 32 | 19 |
 | fmm4 | 24 | 0 |
 | opp | 23 | 23 |
 | pop-health | 11 | 0 |
@@ -444,14 +445,14 @@ Read this first at the start of every session.
   <sub>Histology.zip › Oral_GI_Histology_Fall_2026_October_01_9am.pdf</sub>
 - [x] `fmm3/respiratory-histology` — Respiratory Histology  
   <sub>Histology.zip › Respiratory_Histology_Fall_2026_October_01_8am.pdf</sub>
-- [ ] `fmm3/urinary-histology` — Urinary Histology  
+- [x] `fmm3/urinary-histology` — Urinary Histology  
   <sub>Histology.zip › Urinary_Histology_Fall_2026_October_15_11am.pdf</sub>
 
 ### fmm3 / physiology
 
-- [ ] `fmm3/urinary-tract-overview-functional-anatomy-of-the-kidneys` — Urinary tract overview Functional anatomy of the kidneys  
+- [x] `fmm3/urinary-tract-overview-functional-anatomy-of-the-kidneys` — Urinary tract overview Functional anatomy of the kidneys  
   <sub>Physiology.zip › L#31 Urinary tract overviewFunctional anatomy of the kidneys .pptx</sub>
-- [ ] `fmm3/assessment-of-renal-function-clearance-and-gfr` — Assessment of renal function - clearance and GFR  
+- [x] `fmm3/assessment-of-renal-function-clearance-and-gfr` — Assessment of renal function - clearance and GFR  
   <sub>Physiology.zip › L#32 Assessment of renal function - clearance and GFR .pptx</sub>
 - [ ] `fmm3/renal-blood-flow` — Renal blood flow  
   <sub>Physiology.zip › L#33 Renal blood flow.pptx</sub>
