@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm3/hemoglobinopathies` — FMM3/Biochemistry_export (1).zip/Hemoglobinapathies LG (Monday, 9-28 9AM).pptx (batch 53 also did Hb and O₂ Transport, Heme metabolism). 152 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 complete (35); FMM3 Biochemistry 7 of 13.
-- **Next in queue:** FMM3 Biochemistry: `fmm3/iron-and-copper-metabolism` (Iron and copper metabolism F26 CANVAS.pptx), `fmm3/nitrogen-metabolism` (Nitrogen metabolism DSR (Wednesday 9-30 10am).pptx), `fmm3/nitrogen-metabolism-disorders` (Nitrogen metabolism disorders CANVAS.pptx), then nucleotide, single carbon; then FMM3 genetics/histology/physiology. Zip unzipped at `/home/claude/work/zip/fmm3bio/` (re-stage `C:\Users\jackp\Med School Powerpoints\FMM3\Biochemistry_export (1).zip` in a new session). Manifest: course `fmm3`, group `biochemistry`, discipline `Biochemistry`, lecturer 'FMM3 Biochemistry faculty'; insert after `fmm3/hemoglobinopathies`. Merged to `main` at 149 blocks (2026-12-10). **No further merges until all 212 blocks are done** (user's rule).
+- **Last completed lecture:** `fmm3/nitrogen-metabolism-disorders` — FMM3/Biochemistry_export (1).zip/Nitrogen metabolism disorders CANVAS.pptx (batch 54 also did Iron and copper metabolism, Nitrogen metabolism). 155 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 complete (35); FMM3 Biochemistry 10 of 13.
+- **Next in queue:** FMM3 Biochemistry: `fmm3/nucleotide-metabolism` (Nucleotide Metabolism - FA26.pptx), `fmm3/single-carbon-metabolism` (Single Carbon Metabolism LG (10-12 9am).pptx), then FMM3 genetics `fmm3/hemoglobin-disorder` (FMM3/Hemoglobin Disorder (Genetics) (1).pptx, a standalone file, not in a zip), then FMM3 histology/physiology. Zip unzipped at `/home/claude/work/zip/fmm3bio/` (re-stage `C:\Users\jackp\Med School Powerpoints\FMM3\Biochemistry_export (1).zip` in a new session). Manifest: course `fmm3`, group `biochemistry`, discipline `Biochemistry`, lecturer 'FMM3 Biochemistry faculty'; insert after `fmm3/nitrogen-metabolism-disorders`. Merged to `main` at 149 blocks (2026-12-10). **No further merges until all 212 blocks are done** (user's rule).
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08), 101 blocks (2026-12-09, after Batch 36) and 149 blocks (2026-12-10, after Batch 52); **next merge only when all 212 blocks are complete** (user's rule, 2026-12-10) or if the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** **do not merge `dev` → `main` until all 212 blocks are complete** (user's rule, set 2026-12-10 after the 149-block merge); then offer one final merge. Last merge: 149 blocks (2026-12-10, commit 4f87a77). Merge earlier only if the user asks. Push to `dev` only (branch deploys are free).
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -95,18 +95,19 @@ Read this first at the start of every session.
 - 2026-12-10 — Batch 51: ECG Approach to Analysis (F. Johnson: 8-step systematic read, calibration, sinus criteria, escape rhythms and AV blocks, three rate methods, intervals with worked QTc, 3-step axis with all 6 practice axes, LAD/RAD causes; SVGs `qr-` rate methods, `qa-` axis wheel + I/II quadrant table; 21 slides). ECG Axis Explanation (F. Johnson: vector facts, Case 1 aVL-isoelectric → +60°; SVG `qp-` projection of a +60° vector onto 6 leads; isoelectric-lead lookup table; 5 slides). FMM3 starts: ABG Analysis (Waechter handout PDF: format, equilibrium, 3 steps, all handout practice ABGs with answers, compensation rules; beyond: Winter's/expected compensation, anion gap, causes; SVG `bg-` flowchart; no slide images, it's a text handout). Flags: PR upper limit 0.20 not 0.22 (slides 13/19); P can be flat/biphasic in III; −90° axis is the LAD/extreme border. 2983 questions.
 - 2026-12-10 — Batch 52: Acidoses and Alkaloses (four disorders, defense speeds, reference ranges, lecture compensation table + Winter's, respiratory causes, AG mechanism + high-AG anion table, normal-AG causes, K⁺ shift, urine Cl⁻ split for metabolic alkalosis, decision algorithm; SVG `ma-`; 7 slides). Amino Acid Metabolism (transport + Hartnup/cystinuria, 7 carbon-skeleton entry points with SVG `ck-`, sulfur AAs/homocystinuria/MMA with cofactor table, BCAA/MSUD, PKU (classic vs BH4), alkaptonuria, tyrosinemia I, essential AAs, Gly/Ser/creatine/Phe-Tyr/Trp derivatives, summary table; 18 slides, patient-photo slides skipped). Erythrocyte Metabolism (no mitochondria, 4 pathways with SVG `ry-`, PK deficiency, PPP/G6PD, MetHb + methylene blue/G6PD caveat, 2,3-BPG shunt, CBC indices, smears, retics, anemia classification, hemolysis labs, HS; 14 slides). Flags: slide 38 'methylmalonyl-CoA reductase' → mutase; megaloblastic anemia belongs to B12 deficiency, not isolated MMA; porphyrias don't usually cause anemia (sideroblastic does); sickle cell is hemolytic, not low production; lecture 'complete compensation' reconciled with 'never over-corrects'. 3043 questions.
 - 2026-12-10 — Batch 53: Hb and O₂ Transport (O₂ carrying math, ligand binding/Kd, Mb vs Hb, heme pocket His F8/E7, T/R cooperativity, Bohr/CO₂ carbamate/2,3-BPG, effector table, CO poisoning with COHb levels and extra-Hb effects; SVG `od-` curves + shifts; 17 slides; news-photo slides skipped). Heme Metabolism (synthesis with ALAS1/ALAS2 regulation, sideroblastic anemia, lead, porphyria toxicity types, AIP vs PCT, excretion, degradation, bilirubin disorders, jaundice patterns, direct/indirect; SVG `hs-` pathway with compartments/enzymes/disorders; 12 slides; erythrodontia photo skipped). Hemoglobinopathies (HbA/A₂/F, switching, HPFH, HbS mechanism/complications/treatment, HbC/HbSC, α- and β-thal tables, smear, transfusion iron overload, electrophoresis, HbS/β-thal, HbM Boston, comparison; SVG `aq-` α-thal ladder; 12 slides; patient-photo slides 9/23 skipped). Flags: voxelotor withdrawn worldwide Sept 2024 (FDA alert); methylene blue doesn't correct HbM; 'β1' → β⁺; microcytes ≠ RBC pieces (schistocytes); HbC not rare in West Africa; Kd ratio 3.75× not 3×; PCT mostly acquired (familial AD). 3103 questions.
+- 2026-12-10 — Batch 54: Iron and Copper Metabolism (absorption Dcytb/DMT1/ferroportin/hephaestin/transferrin, hepcidin regulation, IDA, iron panel incl. ACD, hemochromatosis + treatment, acute iron poisoning, Wilson vs Menkes, Cu enzymes; SVG `fe-` enterocyte + hepcidin; 10 slides; nail/eye photo slides skipped). Nitrogen Metabolism (transamination/PLP, ALT/AST, deamination enzymes + GDH regulation, glutamine and glucose–alanine transport, urea cycle steps/locations/bookkeeping, Krebs bicycle, NAG regulation; SVG `uc-` nitrogen flow + urea cycle; 16 slides). Urea Cycle Disorders (hyperammonemia thresholds/toxicity/presentations, scavengers, defect table, OTC vs CPS I vs UMP synthase orotic aciduria, arginase (pegzilarginase FDA accelerated approval 2026-02-23, verified), HHH; SVG `ha-` work-up algorithm; 8 slides). Flags: alcohol → AST>ALT (slide 8 lists under ALT); 'glutamine synthase' → synthetase; '25–30 mg' is recycled erythropoietic iron, not dietary absorption. 3163 questions.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 152 · Pending: 60
+**Total lectures: 212** · Completed: 155 · Pending: 57
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
 | fmm1 | 35 | 35 |
 | fmm2 | 35 | 35 |
-| fmm3 | 32 | 7 |
+| fmm3 | 32 | 10 |
 | fmm4 | 24 | 0 |
 | opp | 23 | 23 |
 | pop-health | 11 | 0 |
@@ -417,11 +418,11 @@ Read this first at the start of every session.
   <sub>Biochemistry.zip › Heme metabolism F26 CANVAS.pptx</sub>
 - [x] `fmm3/hemoglobinopathies` — Hemoglobinopathies  
   <sub>Biochemistry.zip › Hemoglobinapathies LG (Monday, 9-28 9AM).pptx</sub>
-- [ ] `fmm3/iron-and-copper-metabolism` — Iron and copper metabolism  
+- [x] `fmm3/iron-and-copper-metabolism` — Iron and copper metabolism  
   <sub>Biochemistry.zip › Iron and copper metabolism F26 CANVAS.pptx</sub>
-- [ ] `fmm3/nitrogen-metabolism` — Nitrogen metabolism  
+- [x] `fmm3/nitrogen-metabolism` — Nitrogen metabolism  
   <sub>Biochemistry.zip › Nitrogen metabolism DSR (Wednesday 9-30 10am).pptx</sub>
-- [ ] `fmm3/nitrogen-metabolism-disorders` — Nitrogen metabolism disorders  
+- [x] `fmm3/nitrogen-metabolism-disorders` — Nitrogen metabolism disorders  
   <sub>Biochemistry.zip › Nitrogen metabolism disorders CANVAS.pptx</sub>
 - [ ] `fmm3/nucleotide-metabolism` — Nucleotide Metabolism  
   <sub>Biochemistry.zip › Nucleotide Metabolism - FA26.pptx</sub>
