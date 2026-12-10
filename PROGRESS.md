@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm2/multifactorial-inheritance` — FMM2/Genetics.zip/Multifactorial Inheritance - Roark.pptx (batch 42 also did Diet & Cardiovascular Risk and Cytogenetics). 119 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 Biochemistry (7) and Genetics (2) complete.
-- **Next in queue:** FMM2 Histology in teaching-date order: `fmm2/nervous-tissue-histology` (8-27 10am PDF), `fmm2/blood-histology` (8-27 11am PDF), `fmm2/blood-formation-histology` (9-10 10am), `fmm2/cardiovascular-histology` (9-10 11am), `fmm2/lymphoid-immune-histology` (9-24 9am PDF), `fmm2/skin-histology` (9-24 10am PDF). Stage `C:\Users\jackp\Med School Powerpoints\FMM2\Histology_export (1).zip` (~49 MB) and unzip to `/home/claude/work/zip/fmm2histo/`. PDFs: pdftotext -layout + render pages directly. Manifest: course `fmm2`, group `histology`, discipline `Histology`, source `FMM2/Histology.zip/<file name>`. **Use the block ids already listed in the inventory below.**
+- **Last completed lecture:** `fmm2/blood-formation-histology` — FMM2/Histology.zip/Blood_Formation_Histology_(Thursday 9-10 10am) (batch 43 also did Nervous Tissue and Blood Histology). 122 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 Biochemistry + Genetics complete; FMM2 Histology 3 of 6.
+- **Next in queue:** FMM2 Histology: `fmm2/cardiovascular-histology` (Cardiovascular_Histology_(Thursday 9-10 11am), a PDF without extension), `fmm2/lymphoid-immune-histology` (9-24 9am PDF), `fmm2/skin-histology` (9-24 10am PDF); then FMM2 Physiology (stage `Physiology_export (1).zip`, ~132 MB). Histology zip is unzipped at `/home/claude/work/zip/fmm2histo/` (re-stage `C:\Users\jackp\Med School Powerpoints\FMM2\Histology_export (1).zip`). These histology PDFs are Friedlander's decks (PDF author field 'Eduardo Garcia'); credit lecturer 'Edward Friedlander' as in FMM1. Each page = caption text + image; render pages with tools/render_slides.py. Manifest: course `fmm2`, group `histology`, discipline `Histology`, source `FMM2/Histology.zip/<file name>`. **Use the block ids already listed in the inventory below.**
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08) and at 101 blocks (2026-12-09, after Batch 36); merge again about every 50 blocks (~150) or when the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: 101 blocks (2026-12-09). When the completed count reaches ~150, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -84,17 +84,18 @@ Read this first at the start of every session.
 - 2026-12-09 — Batch 40 (first FMM2): Coagulation & Fibrinolysis I (primary hemostasis SVG with GP Ib/IIb-IIIa disorders, granule table, cascade and factor-class tables, TFPI/cell-based model, fibrin and XIIIa, vitamin K cycle and warfarin, brakes-on-the-cascade SVG with heparins/DOACs/protein C, fibrinolysis and D-dimer, drug comparison); Coagulation & Fibrinolysis II (primary vs secondary bleeding, hemophilia A/B/C table, emicizumab mechanism, fitusiran and gene therapy, vWD, acquired bleeding, VTE vs arterial, FVL and G20210A, DIC, PT/aPTT/TT/D-dimer table, panel-interpretation SVG with mixing study); Coagulation Case Book (8 cases as comparison tables, DIC loop SVG, summary matrix; text-only PDF so no page images). Skipped patient photos (C&F II slides 5, 6, 10). Flags: phosphatidylserine is exposed mainly on activated platelets (slide says damaged endothelium); APC's profibrinolytic action is mainly PAI-1 inactivation; vWD '2× hemophilia A' understates the prevalence gap; case book matrix lists D-dimer normal for FVL though case 4 has an acute DVT; case 6 'autoantibodies' are drug-dependent antibodies; petechiae are atypical for vitamin K deficiency bleeding.
 - 2026-12-09 — Batch 41: Oxidative Stress (Bateman: redox vocabulary, O₂ biradical, half-life table, Fenton/Haber-Weiss, ROS sources table, respiratory burst + CGD, lipid/DNA/protein damage table, ROS cascade SVG with SOD/catalase/GPx/GR/NADPH, 'VERY IMPORTANT' glutathione slide + G6PD link, smoking/AAT, oxLDL and scavenger receptors, ischemia–reperfusion SVG); Lipoprotein Metabolism Disorders I (Parker: structure/density/composition, particle table, apo table with defects, LPL, three-pathway SVG, chylomicron and VLDL→LDL steps, PCSK9 mechanism, SREBP board pearl, HDL four roles, LCAT mechanism); Lipoprotein Metabolism Disorders II (Parker: atherosclerosis steps, lipid panel, primary vs secondary causes, TAG-pancreatitis mechanism, drug-group table, defect-and-drug SVG, types I–IV tables, FDB, apoE2 second hit, Fredrickson rapid review). Skipped patient photos (xanthomas, arcus, lipemia retinalis, plaque). Flags: 'IR injury leading cause of CVD death' overstated; HDL3 'TAG-rich' (HDL3 is small, lipid-poor; HDL2 CE-rich); lipid cutoffs (LDL ≥190, HDL <40 M/<50 F, screening from age 20); fibrates/niacin of little use in type I (LPL absent).
 - 2026-12-09 — Batch 42 (FMM2 Biochem + Genetics done): Diet & Cardiovascular Risk (Parker: plate-to-plaque SVG, saturated fat vs dietary cholesterol mechanism, statin intensity and follow-up, drug table, visceral obesity, Mediterranean/plant-based/TLC/DASH table, fats table, soluble fiber mechanism, Na/K/Mg); Cytogenetics (Roark: notation, karyotype/FISH/CGH table, euploidy terms, MI vs MII nondisjunction and maternal age, trisomy 21/18/13 table, 5 A's, prenatal screen, balanced vs unbalanced SVG, reciprocal and Robertsonian translocation segregation, familial DS and recurrence risks, deletions/microdeletions table); Multifactorial Inheritance (Roark: Gaussian traits, liability threshold SVG, recurrence factors table, √f, Carter effect, twin rules, heritability worked table, twin-study pitfalls/epigenetic drift, CAD family history, FH table, LDLR classes I–V, PCSK9/APOB, FH therapy). Skipped patient photos and the meme. Flags: isochromosome listed as balanced (it is unbalanced); 'familial DS up to 5%' (translocation DS ~3–4%, only ~¼ inherited); H > 1 misinterpreted (means non-additive effects, not large environment); statins 'reduce production of LDL receptors' (they increase it); FH 1 in 500 (now ~1 in 250); female-proband rule is really 'less commonly affected sex'; almonds are MUFA, not omega-6.
+- 2026-12-09 — Batch 43 (FMM2 Histology begins): Nervous Tissue (Friedlander: motor unit, synapse, neuron parts table, Nissl/axon hillock, peripheral nerve layers SVG, Schwann vs oligodendrocyte SVG, glia table, glymphatics, choroid plexus, cortex/cerebellum/spinal cord, DRG vs sympathetic ganglion, meninges; 26 page images); Blood (RBC design table, spectrin, retics, plasma vs serum, WBC recognition SVG, neutrophil granules, NETs, eos/baso/mast table, monocyte vs lymphocyte, platelet anatomy and response; 21 images); Blood Formation (marrow sites/sampling/cellularity, stem-cell hierarchy, erythroid and granulocytic series SVG with tables, erythroid islands, megakaryocyte endomitosis, left/right shift, plasma cell, sinusoid release; 21 images). Skipped injury/people/cartoon photos. Flags: CFU-GEMM's last M is megakaryocyte (slide says myelocytes); BFU-E precedes CFU-E (slide reverses); microglia are yolk-sac derived, not blood monocytes; CNS cells come from neuroepithelium, not ependyma; sensory ganglia also hold neuron cell bodies; Charcot-Leyden crystals = galectin-10, not the MBP granule core; factors VII/XII are not α-granule cargo.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 119 · Pending: 93
+**Total lectures: 212** · Completed: 122 · Pending: 90
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
 | fmm1 | 35 | 35 |
-| fmm2 | 35 | 9 |
+| fmm2 | 35 | 12 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
 | opp | 23 | 23 |
@@ -334,15 +335,15 @@ Read this first at the start of every session.
 
 ### fmm2 / histology
 
-- [ ] `fmm2/blood-formation-histology` — Blood Formation Histology  
+- [x] `fmm2/blood-formation-histology` — Blood Formation Histology  
   <sub>Histology.zip › Blood_Formation_Histology_(Thursday 9-10 10am)</sub>
-- [ ] `fmm2/blood-histology` — Blood Histology  
+- [x] `fmm2/blood-histology` — Blood Histology  
   <sub>Histology.zip › Blood_Histology_Fall_2026_August_27_11am.pdf</sub>
 - [ ] `fmm2/cardiovascular-histology` — Cardiovascular Histology  
   <sub>Histology.zip › Cardiovascular_Histology_(Thursday 9-10 11am)</sub>
 - [ ] `fmm2/lymphoid-immune-histology` — Lymphoid Immune Histology  
   <sub>Histology.zip › Lymphoid_Immune_Histology_Fall_2026_September_24_9am.pdf</sub>
-- [ ] `fmm2/nervous-tissue-histology` — Nervous Tissue Histology  
+- [x] `fmm2/nervous-tissue-histology` — Nervous Tissue Histology  
   <sub>Histology.zip › Nervous_Tissue_Histology_Fall_2026_August_27_10am (1).pdf</sub>
 - [ ] `fmm2/skin-histology` — Skin Histology  
   <sub>Histology.zip › Skin_Histology_Fall_2026_September_24_10am (1).pdf</sub>
