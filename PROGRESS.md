@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm3/potassium-and-magnesium-homeostasis` — FMM3/Physiology_export (1).zip › L#37 - Potassium and magnesium homeostasis.pptx (batch 59 also did L#35 ECF volume and L#36 ECF osmolarity). 170 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 complete (35); FMM3 Biochemistry (13) + Genetics (1) + Histology (4) complete + Physiology 8 of 15.
-- **Next in queue:** FMM3 Physiology: `fmm3/calcium-and-phosphate-homeostasis` (L#38 - Calcium and phosphate homeostasis.pptx), `fmm3/renal-regulation-of-acid-base-balance` (PHY#39 - Renal regulation of acid-base balance Fall 2026.pptx), `fmm3/lung-volumes-and-alveolar-ventilation` (PHY#26); then PHY#27, PHY#28, PHY L#29, PHY L#30 (respiratory). Zip already staged at `/mnt/user-data/uploads/Med School Powerpoints/FMM3/Physiology_export (1).zip` (unzip to `/home/claude/work/zip/fmm3phys/` if the workspace was reset). Manifest: course `fmm3`, group `physiology`, discipline `Physiology`, lecturer per slide 1, systems `Renal & Urinary` or `Respiratory`; insert after `fmm3/potassium-and-magnesium-homeostasis`.
+- **Last completed lecture:** `fmm3/lung-volumes-and-alveolar-ventilation` — FMM3/Physiology_export (1).zip › PHY#26 - Lung volumes and alveolar ventilation Fall 2026.pptx (batch 60 also did L#38 Ca/phosphate and PHY#39 renal acid–base, finishing the renal physiology series). 173 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 complete (35); FMM3 Biochemistry (13) + Genetics (1) + Histology (4) complete + Physiology 11 of 15.
+- **Next in queue:** FMM3 Physiology respiratory set: `fmm3/mechanics-i-and-ii-respiratory-pressures-and-elastic-propert` (PHY#27 - Mechanics I and II - respiratory pressures and elastic properties Fall 2026.pptx), `fmm3/mechanics-iii-airway-resistance-and-work-of-breathing` (PHY#28), `fmm3/ventilation-v-perfusion-q-relationships` (PHY L#29), `fmm3/diffusion-gas-transport-and-control-of-breathing` (PHY L#30); then FMM4 (not yet staged), OPP, Pop Health. Zip already staged at `/mnt/user-data/uploads/Med School Powerpoints/FMM3/Physiology_export (1).zip` (unzip to `/home/claude/work/zip/fmm3phys/` if the workspace was reset). Manifest: course `fmm3`, group `physiology`, discipline `Physiology`, lecturer Fruzsina K. Johnson (check slide 1), systems `Respiratory`; insert after `fmm3/lung-volumes-and-alveolar-ventilation`.
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08), 101 blocks (2026-12-09, after Batch 36) and 149 blocks (2026-12-10, after Batch 52); **next merge only when all 212 blocks are complete** (user's rule, 2026-12-10) or if the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** **do not merge `dev` → `main` until all 212 blocks are complete** (user's rule, set 2026-12-10 after the 149-block merge); then offer one final merge. Last merge: 149 blocks (2026-12-10, commit 4f87a77). Merge earlier only if the user asks. Push to `dev` only (branch deploys are free).
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -101,18 +101,19 @@ Read this first at the start of every session.
 - 2026-12-10 — Batch 57: Urinary Histology (gross/lobes/rays, renal corpuscle + filtration barrier, mesangium, JGA, tubule ID table, vasculature, urothelium/ureter/bladder; SVG `rn-`), L#31 Urinary tract overview (corticopapillary gradient, segments, leaky vs tight epithelium, nephron types, 3 capillary beds, JGA/TGF, excretion math + Guyton table; SVG `jg-`), L#32 Clearance & GFR (barrier size/charge, autoregulation/myogenic, clearance equation, inulin/creatinine/PAH, RBF from Hct, interpretation + FENa; SVG `gf-`). Flags: L#31 nephron count is per kidney; aldosterone acts mainly on principal cells (late DCT/CNT/CCD), not 'distal tubule' generally; resistance units Ω·cm²; L#32 single 66.5 kDa cutoff oversimplifies (graded 7–70 kDa, myoglobin partly filtered); charge loss in minimal change is the classic but debated explanation; CrCl normalization is 1.73 m² and the normal range is wider; GBM three layers called artifact by histology lecturer (names still used on boards). Skipped the Goormaghtigh portrait, cartoons and icon slides.
 - 2026-12-10 — Batch 58: L#33 Renal blood flow (Starling forces, afferent vs efferent table, peritubular/glomerulotubular balance, Ohm's law, SNS/Ang II, NO/PGs/NSAIDs, autoregulation myogenic vs TGF, renin stimuli; SVG `ae-`), L#34 Tubular functions I (Na⁺ balance, PT incl. HCO₃⁻ reclamation, loop, DCT, CCD hormones aldosterone/ADH/ANP, diuretic targets; SVG `na-`), L#34(2) Tubular functions II (urea handling/recycling, glucose SGLT2/SGLT1/GLUT + titration curve, amino acids, oligopeptides/proteins, organic ions, phosphate; SVG `tm-`). Flags: renal-dose dopamine does not protect the kidney (ANZICS 2000, KDIGO); TGF mediator is adenosine on the afferent arteriole, not RAAS/efferent; '0.04% lost' should be ~0.8% (FENa 0.5–1%); TAL builds the medullary (not cortical) interstitium, ~25% not 30%, and is not the last K⁺-reabsorbing site; early DCT is water-impermeable; ENaC ≠ Na⁺/K⁺-ATPase; ADH acts on CNT/CD, not DCT; PT is not where final urine pH is set; Tm vs threshold (180–200 vs ~300–350 mg/dL); cystinosis vs homocystinuria (slide 22 describes both identically; added cystinuria/Hartnup table).
 - 2026-12-10 — Batch 59: L#35 ECF volume (ECV, volume–pressure loop, pressure natriuresis set point, SNS/low-pressure receptors NTS→CVLM→RVLM, Ang II/aldosterone, ADH vs ANP, obesity/nephron loss/HF; SVG `pn-`), L#36 ECF osmolarity (tonicity, free water clearance with worked examples, TF/P along nephron, countercurrent multiplier/exchanger, urea recycling, factors table, AVP V1/V2, central vs nephrogenic DI vs SIADH, safe correction; SVG `fw-`), L#37 K⁺/Mg²⁺ (internal shifts, segment table low vs high intake, three determinants, ROMK/BK, regulators table, Mg²⁺ handling, hyper/hypokalemia causes/effects/emergency Rx, diuretics; SVG `kk-`). Flags: ECV ≠ blood volume (HF/cirrhosis); HF therapy now four pillars, HF not necessarily hypotensive; SIADH causes are well known (slide 43 'unclear'); ADH acts on CNT + cortical and medullary CD, only AQP2 is ADH-gated; UT-A2 is thin (descending) limb; V1-renin is research-level; ROMK is an inward rectifier, not ATP-dependent transport; HCTZ is renal wasting not a shift; 'increased GFR' isn't a hypokalemia cause; ACEi/ARBs are K⁺-retaining but not diuretics; spironolactone blocks MR, not Na⁺ entry directly. Skipped stock photo (L#36 slide 1) and the unreadable Guyton system diagram (L#35 slide 6).
+- 2026-12-10 — Batch 60: L#38 Ca/phosphate (segment table, TAL voltage, DCT TRPV5/NCX, CaSR/FHH, NaPi + PTH/FGF23, Ca vs Mg table, loops/Bartter vs thiazides/Gitelman; SVG `dv-`), PHY#39 renal acid–base (buffers, acid load, 3 renal roles, HCO₃⁻ reabsorption, NAE = NH₄⁺ + TA − HCO₃⁻, ammoniagenesis relay, UAG, α vs β IC, transporters, contraction alkalosis, RTA 1/2/3/4 table; SVG `nh-`), PHY#26 lung volumes (hypoxia types, airway divisions, non-respiratory functions incl. ACE/bradykinin/serotonin, volumes/capacities, He dilution + pleth, obstructive vs restrictive, V̇E/V̇A, depth vs rate, Bohr, regional ventilation; SVG `lu-`). Flags: TAL Ca²⁺/Mg²⁺ driven by lumen-positive voltage (ROMK) rather than 'chloride negativity'; thiazide hypocalciuria mechanism incl. proximal component; Bartter usually not hypomagnesemic; proximal RTA is self-limited, not 'severe'; NH₄⁺ relay (NHE3 → NKCC2 → Rhcg trapping) vs simple diffusion; '20 mmol/l' = mmol/day; carcinoid heart disease = ~50% of carcinoid *syndrome* (liver mets), classic not 'major' TR cause; Bohr 'must know' vs notes. Skipped the plethysmography photo of a person (PHY#26 slide 35).
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 170 · Pending: 42
+**Total lectures: 212** · Completed: 173 · Pending: 39
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
 | fmm1 | 35 | 35 |
 | fmm2 | 35 | 35 |
-| fmm3 | 32 | 25 |
+| fmm3 | 32 | 28 |
 | fmm4 | 24 | 0 |
 | opp | 23 | 23 |
 | pop-health | 11 | 0 |
@@ -468,19 +469,19 @@ Read this first at the start of every session.
   <sub>Physiology.zip › L#36- Control of extracellular osmolarity.pptx</sub>
 - [x] `fmm3/potassium-and-magnesium-homeostasis` — Potassium and magnesium homeostasis  
   <sub>Physiology.zip › L#37 - Potassium and magnesium homeostasis.pptx</sub>
-- [ ] `fmm3/calcium-and-phosphate-homeostasis` — Calcium and phosphate homeostasis  
+- [x] `fmm3/calcium-and-phosphate-homeostasis` — Calcium and phosphate homeostasis  
   <sub>Physiology.zip › L#38 - Calcium and phosphate homeostasis.pptx</sub>
 - [ ] `fmm3/ventilation-v-perfusion-q-relationships` — Ventilation (V) -perfusion (Q) relationships  
   <sub>Physiology.zip › PHY L#29 - Ventilation (V) -perfusion (Q) relationships Fall 2026.pptx</sub>
 - [ ] `fmm3/diffusion-gas-transport-and-control-of-breathing` — Diffusion, gas transport and control of breathing  
   <sub>Physiology.zip › PHY L#30 - Diffusion, gas transport and control of breathing Fall 2026.pptx</sub>
-- [ ] `fmm3/lung-volumes-and-alveolar-ventilation` — Lung volumes and alveolar ventilation  
+- [x] `fmm3/lung-volumes-and-alveolar-ventilation` — Lung volumes and alveolar ventilation  
   <sub>Physiology.zip › PHY#26 - Lung volumes and alveolar ventilation Fall 2026.pptx</sub>
 - [ ] `fmm3/mechanics-i-and-ii-respiratory-pressures-and-elastic-propert` — Mechanics I and II - respiratory pressures and elastic properties  
   <sub>Physiology.zip › PHY#27 - Mechanics I and II - respiratory pressures and elastic properties Fall 2026.pptx</sub>
 - [ ] `fmm3/mechanics-iii-airway-resistance-and-work-of-breathing` — Mechanics III - Airway resistance and work of breathing  
   <sub>Physiology.zip › PHY#28 - Mechanics III - Airway resistance and work of breathing Fall 2026.pptx</sub>
-- [ ] `fmm3/renal-regulation-of-acid-base-balance` — Renal regulation of acid-base balance  
+- [x] `fmm3/renal-regulation-of-acid-base-balance` — Renal regulation of acid-base balance  
   <sub>Physiology.zip › PHY#39 - Renal regulation of acid-base balance Fall 2026.pptx</sub>
 
 ### fmm4 / biochemistry
