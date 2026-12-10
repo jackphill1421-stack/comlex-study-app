@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm2/the-arterial-system` — FMM2/Physiology_export (1).zip/PHY#10- The arterial system 2026.pptx (batch 45 also did PHY#8 Overview and PHY#9 Hemodynamics). 128 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 Biochemistry, Genetics, Histology complete (15); FMM2 Physiology 3 of 20.
-- **Next in queue:** FMM2 Physiology, following the PHY# numbering (unnumbered decks slotted by topic): `fmm2/venous-system` (Venous System 2026.pptx, likely PHY#11), `fmm2/microcirculation-lymphatics` (Microcirculation & Lymphatics 2026.pptx, likely PHY#12), `fmm2/cardiac-muscle` (PHY#13), then `regulation-of-the-peripheral-circulation-intrinsic-control` (#14), `...-extrinsic-control` (#15), `renin-angiotensin-system`, `special-circulations`, `cardiac-action-potentials` (#16), `cardiac-cycle`, `cardiac-force-frank-starling-and-contractility`, `factors-that-affect-cardiac-contractility`, `pressure-volume-loops`, `cardiac-and-vascular-curves`, `cv-curve-lab`, `introduction-to-ecg-revised` (#19), `ecg-approach-to-analysis` (#20), `ecg-axis-explanation`. Zip already unzipped this session at `/home/claude/work/zip/fmm2phys/` (re-stage `C:\Users\jackp\Med School Powerpoints\FMM2\Physiology_export (1).zip` in a new session). Manifest: course `fmm2`, group `physiology`, discipline `Physiology`, lecturer 'Robert A. Johnson' (check each deck's title slide; FMM1 decks were Fruzsina K. Johnson). Offer the next merge to main at ~150 blocks.
+- **Last completed lecture:** `fmm2/cardiac-muscle` — FMM2/Physiology_export (1).zip/PHY#13 - Cardiac muscle Fall 2026 DSR.pptx (batch 46 also did Venous System and Microcirculation & Lymphatics). 131 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 Biochemistry, Genetics, Histology complete (15); FMM2 Physiology 6 of 20.
+- **Next in queue:** FMM2 Physiology, continuing by PHY# number and topic: `fmm2/regulation-of-the-peripheral-circulation-intrinsic-control` (PHY#14), `fmm2/regulation-of-the-peripheral-circulation-extrinsic-control` (PHY#15), `fmm2/renin-angiotensin-system`, then `special-circulations`, `cardiac-action-potentials` (#16), `cardiac-cycle`, `cardiac-force-frank-starling-and-contractility`, `factors-that-affect-cardiac-contractility`, `pressure-volume-loops`, `cardiac-and-vascular-curves`, `cv-curve-lab`, `introduction-to-ecg-revised` (#19), `ecg-approach-to-analysis` (#20), `ecg-axis-explanation`. Zip unzipped at `/home/claude/work/zip/fmm2phys/` this session (re-stage `C:\Users\jackp\Med School Powerpoints\FMM2\Physiology_export (1).zip` in a new session). Manifest: course `fmm2`, group `physiology`, discipline `Physiology`; lecturer from the title slide (Robert A. Johnson or Fruzsina K. Johnson — PHY#13 was Fruzsina). Offer the next merge to main at ~150 blocks.
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08) and at 101 blocks (2026-12-09, after Batch 36); merge again about every 50 blocks (~150) or when the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: 101 blocks (2026-12-09). When the completed count reaches ~150, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -87,17 +87,18 @@ Read this first at the start of every session.
 - 2026-12-09 — Batch 43 (FMM2 Histology begins): Nervous Tissue (Friedlander: motor unit, synapse, neuron parts table, Nissl/axon hillock, peripheral nerve layers SVG, Schwann vs oligodendrocyte SVG, glia table, glymphatics, choroid plexus, cortex/cerebellum/spinal cord, DRG vs sympathetic ganglion, meninges; 26 page images); Blood (RBC design table, spectrin, retics, plasma vs serum, WBC recognition SVG, neutrophil granules, NETs, eos/baso/mast table, monocyte vs lymphocyte, platelet anatomy and response; 21 images); Blood Formation (marrow sites/sampling/cellularity, stem-cell hierarchy, erythroid and granulocytic series SVG with tables, erythroid islands, megakaryocyte endomitosis, left/right shift, plasma cell, sinusoid release; 21 images). Skipped injury/people/cartoon photos. Flags: CFU-GEMM's last M is megakaryocyte (slide says myelocytes); BFU-E precedes CFU-E (slide reverses); microglia are yolk-sac derived, not blood monocytes; CNS cells come from neuroepithelium, not ependyma; sensory ganglia also hold neuron cell bodies; Charcot-Leyden crystals = galectin-10, not the MBP granule core; factors VII/XII are not α-granule cargo.
 - 2026-12-09 — Batch 44 (FMM2 Histology done): Cardiovascular (Friedlander: heart wall table, fibrous skeleton/WPW, Thebesian microvasculature, valve layers and avascularity, conduction system table, ANP granules, vessel-wall spectrum SVG, vessel classes table, capillary types table, pericytes, special veins, lymphatics; 25 page images); Lymphoid/Immune (nodules and germinal centers, lymph node SVG with lymph path, HEVs, FDC vs DC, medullary cords, thymus and blood-thymus barrier, spleen open-circulation SVG, tonsils; 22 images); Skin (epidermal strata SVG, layer table, melanin caps, melanocyte/Langerhans/Merkel table, receptors table and Pacinian adaptation, appendage SVG, hair parts, eccrine vs apocrine table and CF sweat-test mechanism, secretion types, nail; 28 images). Skipped photos of people, animals, an autopsy spleen and biopsy procedures. Flags: Thebesian veins drain myocardium INTO chambers (slide wording reversed); Birbeck granules are Langerhans-cell specific (both lectures generalize them); melanocytes are neural crest (only a subset via Schwann cell precursors); 'apocrine' sweat glands secrete mostly by merocrine exocytosis.
 - 2026-12-09 — Batch 45 (FMM2 Physiology begins, Robert A. Johnson): Overview of the CV System (series/parallel circuit SVG with typical pressures and %CO, segment-function table, volume distribution, v = Q/A, hypoxemia vs hypoxia and 4-type hypoxia table with CO/cyanide boards, distributive shock mechanism and shock-type table, shunts table and Eisenmenger, failure/embolus table, compliance vs elasticity, MAP = CO × TPR worked examples; 12 images); Hemodynamics (coupling factors and drug callout, flow vs velocity and Doppler, Bernoulli, Ohm’s law and perfusion-pressure callout, Poiseuille SVG and fourth-power arithmetic, assumptions table, non-Newtonian blood/Fåhræus–Lindqvist/Waldenström, laminar vs turbulent SVG with Reynolds, sounds table; 14 images); Arterial System (pressure units, 3 gradient types and orthostatic pooling mechanism, direct vs indirect BP, Korotkoff mechanism, MAP estimate and pitfalls, Windkessel SVG with stiff vs compliant traces, SBP/DBP determinants table, pulse-pressure patterns, hematocrit table and polycythemia work-up, plasma skimming, series vs parallel SVG; 16 images). Flags: anemic hypoxia DOES reduce O₂ delivery (Berne & Levy table says normal); 'increased diameter' raises Re only with abrupt widening/flow separation (at constant flow wider = slower, Re falls); PRU conversion reversed on slide 46 (1 mmHg·s/mL = 1333 dyn·s/cm⁵); parallel resistance slide says 'minimal increase' (it decreases; R_T < smallest branch); PV is a myeloproliferative neoplasm, not 'RBC leukemia'.
+- 2026-12-09 — Batch 46: Venous System (R. Johnson: venous compliance by shape change, Rpre/Rpost capillary-pressure table and Pc-tracks-Pv callout, gravity column, muscle pump/valves SVG, valves in series, thoraco-abdominal pump with OMM and Kussmaul/PEEP/Valsalva callouts, varicose/DVT/PTS table, ambulatory venous hypertension; 12 images; skipped photos of fainting soldiers/guardsman/exercisers); Microcirculation & Lymphatics (R. Johnson: arteriolar systemic vs local roles, electromechanical vs pharmacomechanical coupling, MLCK/MLCP table and drug mechanisms, neural/hormonal/local control table, epinephrine dose callout, network and recruitment, capillary types table, Starling SVG with lecture values and arithmetic, k/Pc/πP table, Guyton-vs-lecture values note, edema 4-mechanism table, lymphedema/filariasis and OMM lymphatic sequence; 18 images); Cardiac Muscle (Fruzsina K. Johnson: 3-muscle comparison table, intercalated discs, sarcomere bands, troponins, O₂ extraction/coronary reserve, AP plateau and no tetanus, EC coupling SVG skeletal vs cardiac, Ca²⁺ handling, Frank-Starling SVG, inotropes table, digoxin, afterload incl. AS exception and Laplace; 18 images). Flags: continuous capillaries do exchange via intercellular clefts (only BBB is sealed) — slide says all exchange through endothelial cells; H band = thick-filament region without thin-filament overlap (bare zone is the no-heads part); NCX is 3 Na⁺:1 Ca²⁺ (slide says 2–3); −90 mV resting potential is shared with skeletal muscle (the −70 comparison is neurons); Harvey’s De Motu Cordis was 1628 (slide cites the 1653 English edition).
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 128 · Pending: 84
+**Total lectures: 212** · Completed: 131 · Pending: 81
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
 | fmm1 | 35 | 35 |
-| fmm2 | 35 | 18 |
+| fmm2 | 35 | 21 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
 | opp | 23 | 23 |
@@ -364,11 +365,11 @@ Read this first at the start of every session.
   <sub>Physiology.zip › ECG axis explanation.pptx</sub>
 - [ ] `fmm2/factors-that-affect-cardiac-contractility` — Factors that affect cardiac contractility  
   <sub>Physiology.zip › Factors that affect cardiac contractility.pptx</sub>
-- [ ] `fmm2/microcirculation-lymphatics` — Microcirculation & Lymphatics  
+- [x] `fmm2/microcirculation-lymphatics` — Microcirculation & Lymphatics  
   <sub>Physiology.zip › Microcirculation & Lymphatics 2026.pptx</sub>
 - [x] `fmm2/the-arterial-system` — The arterial system  
   <sub>Physiology.zip › PHY#10- The arterial system 2026.pptx</sub>
-- [ ] `fmm2/cardiac-muscle` — Cardiac muscle  
+- [x] `fmm2/cardiac-muscle` — Cardiac muscle  
   <sub>Physiology.zip › PHY#13 - Cardiac muscle Fall 2026 DSR.pptx</sub>
 - [ ] `fmm2/regulation-of-the-peripheral-circulation-intrinsic-control` — Regulation of the Peripheral Circulation - Intrinsic control  
   <sub>Physiology.zip › PHY#14 - Regulation of the Peripheral Circulation - Intrinsic control 2026.pptx</sub>
@@ -390,7 +391,7 @@ Read this first at the start of every session.
   <sub>Physiology.zip › Renin Angiotensin System.pptx</sub>
 - [ ] `fmm2/special-circulations` — Special circulations  
   <sub>Physiology.zip › Special circulations.pptx</sub>
-- [ ] `fmm2/venous-system` — Venous System  
+- [x] `fmm2/venous-system` — Venous System  
   <sub>Physiology.zip › Venous System 2026.pptx</sub>
 
 ### fmm3 / biochemistry
