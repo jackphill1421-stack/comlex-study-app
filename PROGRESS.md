@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm2/renin-angiotensin-system` — FMM2/Physiology_export (1).zip/Renin Angiotensin System.pptx (batch 47 also did PHY#14 intrinsic and PHY#15 extrinsic peripheral circulation). 134 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 Biochemistry, Genetics, Histology complete (15); FMM2 Physiology 9 of 20.
-- **Next in queue:** FMM2 Physiology: `fmm2/special-circulations` (Special circulations.pptx), `fmm2/cardiac-action-potentials` (PHY#16), `fmm2/cardiac-cycle`, then `cardiac-force-frank-starling-and-contractility`, `factors-that-affect-cardiac-contractility`, `pressure-volume-loops`, `cardiac-and-vascular-curves`, `cv-curve-lab`, `introduction-to-ecg-revised` (#19), `ecg-approach-to-analysis` (#20), `ecg-axis-explanation`. Zip unzipped at `/home/claude/work/zip/fmm2phys/` this session (re-stage `C:\Users\jackp\Med School Powerpoints\FMM2\Physiology_export (1).zip` in a new session). Manifest: course `fmm2`, group `physiology`, discipline `Physiology`; lecturer from the title slide. Offer the next merge to main at ~150 blocks.
+- **Last completed lecture:** `fmm2/cardiac-cycle` — FMM2/Physiology_export (1).zip/Cardiac cycle.pptx (batch 48 also did Special circulations and PHY#16 Cardiac action potentials). 137 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 Biochemistry, Genetics, Histology complete (15); FMM2 Physiology 12 of 20.
+- **Next in queue:** FMM2 Physiology: `fmm2/cardiac-force-frank-starling-and-contractility` (Cardiac force Frank-Starling and contractility.pptx), `fmm2/factors-that-affect-cardiac-contractility`, `fmm2/pressure-volume-loops`, then `cardiac-and-vascular-curves`, `cv-curve-lab` (CV Curve Lab SG.pptx), `introduction-to-ecg-revised` (PHY^N19), `ecg-approach-to-analysis` (#20), `ecg-axis-explanation`. Zip unzipped at `/home/claude/work/zip/fmm2phys/` this session (re-stage `C:\Users\jackp\Med School Powerpoints\FMM2\Physiology_export (1).zip` in a new session). Manifest: course `fmm2`, group `physiology`, discipline `Physiology`; lecturer from the title slide. Offer the next merge to main at ~150 blocks.
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08) and at 101 blocks (2026-12-09, after Batch 36); merge again about every 50 blocks (~150) or when the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: 101 blocks (2026-12-09). When the completed count reaches ~150, tell the user and offer the merge; otherwise push to `dev` only.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -89,17 +89,18 @@ Read this first at the start of every session.
 - 2026-12-09 — Batch 45 (FMM2 Physiology begins, Robert A. Johnson): Overview of the CV System (series/parallel circuit SVG with typical pressures and %CO, segment-function table, volume distribution, v = Q/A, hypoxemia vs hypoxia and 4-type hypoxia table with CO/cyanide boards, distributive shock mechanism and shock-type table, shunts table and Eisenmenger, failure/embolus table, compliance vs elasticity, MAP = CO × TPR worked examples; 12 images); Hemodynamics (coupling factors and drug callout, flow vs velocity and Doppler, Bernoulli, Ohm’s law and perfusion-pressure callout, Poiseuille SVG and fourth-power arithmetic, assumptions table, non-Newtonian blood/Fåhræus–Lindqvist/Waldenström, laminar vs turbulent SVG with Reynolds, sounds table; 14 images); Arterial System (pressure units, 3 gradient types and orthostatic pooling mechanism, direct vs indirect BP, Korotkoff mechanism, MAP estimate and pitfalls, Windkessel SVG with stiff vs compliant traces, SBP/DBP determinants table, pulse-pressure patterns, hematocrit table and polycythemia work-up, plasma skimming, series vs parallel SVG; 16 images). Flags: anemic hypoxia DOES reduce O₂ delivery (Berne & Levy table says normal); 'increased diameter' raises Re only with abrupt widening/flow separation (at constant flow wider = slower, Re falls); PRU conversion reversed on slide 46 (1 mmHg·s/mL = 1333 dyn·s/cm⁵); parallel resistance slide says 'minimal increase' (it decreases; R_T < smallest branch); PV is a myeloproliferative neoplasm, not 'RBC leukemia'.
 - 2026-12-09 — Batch 46: Venous System (R. Johnson: venous compliance by shape change, Rpre/Rpost capillary-pressure table and Pc-tracks-Pv callout, gravity column, muscle pump/valves SVG, valves in series, thoraco-abdominal pump with OMM and Kussmaul/PEEP/Valsalva callouts, varicose/DVT/PTS table, ambulatory venous hypertension; 12 images; skipped photos of fainting soldiers/guardsman/exercisers); Microcirculation & Lymphatics (R. Johnson: arteriolar systemic vs local roles, electromechanical vs pharmacomechanical coupling, MLCK/MLCP table and drug mechanisms, neural/hormonal/local control table, epinephrine dose callout, network and recruitment, capillary types table, Starling SVG with lecture values and arithmetic, k/Pc/πP table, Guyton-vs-lecture values note, edema 4-mechanism table, lymphedema/filariasis and OMM lymphatic sequence; 18 images); Cardiac Muscle (Fruzsina K. Johnson: 3-muscle comparison table, intercalated discs, sarcomere bands, troponins, O₂ extraction/coronary reserve, AP plateau and no tetanus, EC coupling SVG skeletal vs cardiac, Ca²⁺ handling, Frank-Starling SVG, inotropes table, digoxin, afterload incl. AS exception and Laplace; 18 images). Flags: continuous capillaries do exchange via intercellular clefts (only BBB is sealed) — slide says all exchange through endothelial cells; H band = thick-filament region without thin-filament overlap (bare zone is the no-heads part); NCX is 3 Na⁺:1 Ca²⁺ (slide says 2–3); −90 mV resting potential is shared with skeletal muscle (the −70 comparison is neurons); Harvey’s De Motu Cordis was 1628 (slide cites the 1653 English edition).
 - 2026-12-09 — Batch 47: Peripheral Circulation Intrinsic (R. Johnson: flow distribution and exercise table, arteriolar constrict/dilate table, systemic vs local hierarchy (vital-organ override), VSM Ca²⁺ and cAMP/cGMP, autoregulation + myogenic SVG, endothelial NO/PGI₂/ET-1 SVG, EDRF experiment, endothelial dysfunction table, COX-1/COX-2 table, metabolite table, active vs reactive hyperemia; 16 images); Peripheral Circulation Extrinsic (19-slide deck: systemic regulators SVG (NE α₁, epi β₂/α₁, Ang II, ADH V₁/V₂, ANP), neurogenic shock, vasopressor table and epinephrine reversal, ADH osmotic/non-osmotic, hormone table, capillary density and VEGF/HIF, anti-angiogenics, review table of all vasoactive terms from the final slide; 6 images); Renin–Angiotensin System (RAAS cascade SVG with controls/feedback/drug sites, renal Na⁺ handling, JGA and calcium paradox, pressure/sympathetic/macula densa controls, renovascular HTN, drug-effect table, hepatic renin clearance and secondary hyperaldosteronism, Conn vs secondary, OMM kidney viscerosomatic/Chapman; 13 images). Flags: JG renin receptor is β₁ (two slides say β-1/-3? and β2(3?); their own JGA figure says β₁); macula densa control of renin vs TGF terminology, PGE₂/NO stimulate and adenosine inhibits; slide labels renal sympathetic outflow T12–L2 while COMLEX viscerosomatic for kidney is T10–L1; PGI₂ is made by both COX isoforms in endothelium (platelets only COX-1), Vioxx withdrawn 2004; skin flow in exercise is biphasic.
+- 2026-12-09 — Batch 48: Special Circulations (R. Johnson: basal flow table and dominant-control table, skin thermoregulation and AVAs, muscle staged β₂/α₁/metabolic response and post-exercise pooling, phasic coronary flow SVG with regulators table, Prinzmetal/steal/dominance, OMM cardiac T1–T5, cerebral CO₂/autoregulation/Cushing, renal arteriole table, penile NO–cGMP and veno-occlusion, PDE5 safety; 15 images; skipped the Pheidippides painting); Cardiac Action Potentials (Fruzsina K. Johnson: cell-type table, fast vs slow AP SVG with currents, phase table, IKr/IKs naming note and long QT genetics, refractory periods and R-on-T, Ca²⁺/K⁺ excitability, HCN/If and ivabradine, autonomic three-dial table, antiarrhythmic class table; 10 images); Cardiac Cycle (R. Johnson: definitions table, chambers/valves table, Wiggers SVG with 7 phases, phase table with valves/ECG/JVP/sounds, heart sounds and JVP waves, EF and HF categories, Fick, PV-loop intro, vagal right-SA/left-AV and chrono/dromo/ino/lusi; 10 images). Flags: sweat glands are sympathetic cholinergic, not parasympathetic (slide 9); cerebral flow is most sensitive to PaCO₂, O₂ only below ~50–60 mmHg; AVAs mainly dissipate heat (freeze protection via hunting reaction); Pheidippides story is legend (Herodotus: run to Sparta) and post-exercise arrhythmias also contribute; SA node has little IK1 (declining K⁺ current is delayed-rectifier deactivation); IKr/IKs names refer to activation kinetics (slide order is fine); preload ≈ EDV/LVEDP, CVP only for the right side; 'residual volume' should be ESV.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 134 · Pending: 78
+**Total lectures: 212** · Completed: 137 · Pending: 75
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
 | fmm1 | 35 | 35 |
-| fmm2 | 35 | 24 |
+| fmm2 | 35 | 27 |
 | fmm3 | 32 | 0 |
 | fmm4 | 24 | 0 |
 | opp | 23 | 23 |
@@ -358,7 +359,7 @@ Read this first at the start of every session.
   <sub>Physiology.zip › CV Curve Lab SG.pptx</sub>
 - [ ] `fmm2/cardiac-and-vascular-curves` — Cardiac and Vascular Curves  
   <sub>Physiology.zip › Cardiac and Vascular Curves.pptx</sub>
-- [ ] `fmm2/cardiac-cycle` — Cardiac cycle  
+- [x] `fmm2/cardiac-cycle` — Cardiac cycle  
   <sub>Physiology.zip › Cardiac cycle.pptx</sub>
 - [ ] `fmm2/cardiac-force-frank-starling-and-contractility` — Cardiac force Frank-Starling and contractility  
   <sub>Physiology.zip › Cardiac force Frank-Starling and contractility.pptx</sub>
@@ -376,7 +377,7 @@ Read this first at the start of every session.
   <sub>Physiology.zip › PHY#14 - Regulation of the Peripheral Circulation - Intrinsic control 2026.pptx</sub>
 - [x] `fmm2/regulation-of-the-peripheral-circulation-extrinsic-control` — Regulation of the Peripheral Circulation - extrinsic control  
   <sub>Physiology.zip › PHY#15 - Regulation of the Peripheral Circulation - extrinsic control 2026.pptx</sub>
-- [ ] `fmm2/cardiac-action-potentials` — Cardiac action potentials  
+- [x] `fmm2/cardiac-action-potentials` — Cardiac action potentials  
   <sub>Physiology.zip › PHY#16 - Cardiac action potentials Fall 2026.pptx</sub>
 - [ ] `fmm2/ecg-approach-to-analysis` — ECG approach to analysis  
   <sub>Physiology.zip › PHY#20 - ECG approach to analysis.pptx</sub>
@@ -390,7 +391,7 @@ Read this first at the start of every session.
   <sub>Physiology.zip › Pressure volume loops.pptx</sub>
 - [x] `fmm2/renin-angiotensin-system` — Renin Angiotensin System  
   <sub>Physiology.zip › Renin Angiotensin System.pptx</sub>
-- [ ] `fmm2/special-circulations` — Special circulations  
+- [x] `fmm2/special-circulations` — Special circulations  
   <sub>Physiology.zip › Special circulations.pptx</sub>
 - [x] `fmm2/venous-system` — Venous System  
   <sub>Physiology.zip › Venous System 2026.pptx</sub>
