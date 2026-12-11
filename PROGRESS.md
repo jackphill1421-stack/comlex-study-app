@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm4/endocrine-histology` — FMM4/Histology_export (1).zip › Endocrine_Histology_Fall_2026_October_29_10am.pdf (batch 64 also did Biosynthesis of fats/membrane lipids/eicosanoids and the Mississippi newborn screen). 184 blocks done; ANATOMY, FMM1, FMM2, FMM3 complete; FMM4 7 of 24.
-- **Next in queue:** FMM4 Histology: `fmm4/female-pregnancy-histology` (Female_Pregnancy_Histology_Fall_2026_November_12_10am_11am.pdf: extract with pdftotext, render pages from the PDF directly), `fmm4/male-histology` (Male_Histology_Fall_2026_October_29_11am.pptx); then FMM4 Physiology starting `fmm4/endocrine-overview` (Endocrine overview.pptx), `fmm4/gi-tract-overview-and-regulation-of-gi-functions` (PHY#40)… Still pending from batch 63: `fmm4/alcohol-metabolism` (Alcohol metabolism (Wednesday 11-4 11am).pptx, Amanda Parker), started but not finished; revisit later. Then OPP, Pop Health. FMM4 zips staged at `/mnt/user-data/uploads/Med School Powerpoints/FMM4/{Biochemistry,Histology,Physiology}_export (1).zip` (unzip to `/home/claude/work/zip/fmm4bio|fmm4his|fmm4phys/` if reset). Manifest: course `fmm4`; histology group `histology`, discipline `Histology`, lecturer Edward Friedlander (WCUCOM Histology PDFs; check), insert after `fmm4/endocrine-histology`; physiology group `physiology`, discipline `Physiology`.
+- **Last completed lecture:** `fmm4/endocrine-overview` — FMM4/Physiology_export (1).zip › Endocrine overview.pptx (batch 65 also did Female & Pregnancy histology and Male histology). 187 blocks done; ANATOMY, FMM1, FMM2, FMM3 complete; FMM4 10 of 24 (`fmm4/alcohol-metabolism` still pending: deferred after a safety stop in Batch 63).
+- **Next in queue:** FMM4 Physiology: `fmm4/gi-tract-overview-and-regulation-of-gi-functions` (PHY#40), `fmm4/gastrointestinal-motility` (PHY#41), `fmm4/gastrointestinal-secretions` (PHY#42); then PHY#43–45, 47–50, 52, 53 and Thyroid function; then OPP and Pop Health. Revisit `fmm4/alcohol-metabolism` at the end.
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08), 101 blocks (2026-12-09, after Batch 36) and 149 blocks (2026-12-10, after Batch 52); **next merge only when all 212 blocks are complete** (user's rule, 2026-12-10) or if the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** **do not merge `dev` → `main` until all 212 blocks are complete** (user's rule, set 2026-12-10 after the 149-block merge); then offer one final merge. Last merge: 149 blocks (2026-12-10, commit 4f87a77). Merge earlier only if the user asks. Push to `dev` only (branch deploys are free).
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -106,11 +106,12 @@ Read this first at the start of every session.
 - 2026-12-10 — Batch 62: PHY L#30 diffusion/gas transport/control of breathing (hypoxia types, alveolar gas eq + A–a arithmetic, partial pressures air→tissue, Fick, perfusion vs diffusion limitation, DLCO table, O₂ content/hypoxia-type blood-value table, CO poisoning, CO₂ forms + Bohr/Haldane, DRG/VRG/pre-Bötzinger/PRG, receptors, central vs peripheral chemoreceptors, altitude; SVG `gx-`), FMM4 Micronutrients 1 (DRIs, absorption, B1 beriberi/Wernicke, B2, B3 pellagra/Hartnup/carcinoid/flushing, B5, B6/isoniazid, B1–B6 table; SVG `vb-` PDH cofactors), Micronutrients 2 (biotin, folate vitamers/leucovorin/NTDs, B12 absorption table + methyl trap + SCD + N₂O, vitamin C/scurvy/transporters, choline; SVG `mt-` folate–methionine cycle). Flags: 'nitrogen oxide' = nitrous oxide; pneumonia/alveolar edema hypoxemia is mainly shunt, not diffusion; CO₂ gradient causality; COPD 'hypoxic drive' myth; riboflavin–preeclampsia unproven; 'black tongue' = canine pellagra and black hairy tongue is unrelated; burning feet reported in humans; 'almost all carboxylases' = four; 'pernicious anemia' is a cause, not the deficiency’s name; circulating B12 '35/430 µg' impossible (stores are hepatic); folic acid CNS-blocking mechanism speculative; choline has an AI, not an RDA. Skipped all patient, animal (rat/chick) and Mickey Mantle photos.
 - 2026-12-10 — Batch 63: FMM4 Micronutrients 3 (fat-soluble overview table; vitamin A metabolism/deficiency/toxicity/ATRA/isotretinoin; vitamin D synthesis, regulation, rickets/osteomalacia mechanism, resistant rickets table, CKD; vitamin E antioxidant + AVED/hemolysis; vitamin K Gla proteins, newborn VKDB, warfarin pearls; SVG `vk-` vitamin K cycle), Micronutrients 4 (iodine/thyroid synthesis, Graves vs Hashimoto table, Mg/Mn/Zn/Mo/Se table, acrodermatitis enteropathica, other trace elements, nutrient–drug interaction table, macronutrients/protein, EFAs + deficiency, fiber classification; SVG `ef-` ω-6/ω-3 pathways). Flags: 25(OH)D '50 ng/mL sufficient' (IOM ≥ 20 ng/mL; 50 nmol/L ≈ 20 ng/mL); vitamin E for ROP not routine; VKDB '3% of births' overstated; Mg sulfate is seizure prophylaxis, not preeclampsia treatment; restless legs → check ferritin; iron RDA 8 mg is men only; 1:1 ω-6:ω-3 'ideal' unproven. Skipped patient photos (eyes, children, goiter, Graves eyes, skin), rat photos, night-driving images and cartoons. Alcohol metabolism deferred.
 - 2026-12-10 — Batch 64: FMM4 Biosynthesis of fats/membrane lipids/eicosanoids (citrate shuttle, ACC regulation, FAS, elongation/desaturation, synthesis vs β-ox table, G3P/TAG/VLDL, CDP routes, PE→PC, cardiolipin, sphingomyelin, eicosanoid pharm table, aspirin vs COX-2 mechanism, AERD; SVG `fz-`), Mississippi newborn screen (principles, timing, panel/methods table, MS counts, organic acidemia table, FAO table, CF IRT→sweat chloride, SCID TRECs, ethics; SVG `mm-` propionate pathway), Endocrine histology (PDF; pituitary cell table, Herring bodies, pituicytes, pineal + corpora arenacea, thyroid follicles/C cells, parathyroid chief/oxyphil/water-clear, adrenal zones, chromaffin, fetal zone, neuroblasts; SVG `zg-`). Flags: slide-9 'Acetyl-CoA' = ACC and AMPK activated by AMP (glucagon acts via PKA); 'TXA₂ = COX-1, PGI₂ = COX-2' simplification; MSUD doesn’t get glycine (isovaleric acidemia does); oxyphils may be functional. Skipped heel-stick photo and the stress/sports/lizard-photo slides.
+- 2026-12-10 — Batch 65: FMM4 Female & Pregnancy histology (PDF; ovarian surface mesothelium, follicle stages, corona/cumulus, theca vs granulosa lutein cells, corpus albicans, endometrial phases + spiral arteries, decidua, transformation zone, vagina, placenta villi/syncytiotrophoblast, umbilical cord, breast TDLU and pregnancy/lactation; SVG `ov-` follicle + endometrial cycle), Male histology (testis, spermatogenesis layers, Sertoli/BTB, Leydig + Reinke crystals, spermiogenesis, duct pathway, epididymis stereocilia, seminal vesicle, prostate basal cells/corpora amylacea/zones, penis; SVG `tz-`), Endocrine overview (Johnson: local vs systemic, non-classic hormones, chemical-class table, prohormone processing/C-peptide/POMC/proglucagon, Ca²⁺ exceptions renin/PTH, binding proteins + TBG table, elimination, receptor regulation, GPCR/RTK/JAK-STAT/cGMP/nuclear; SVG `rx-`). Flags: ovarian 'surface epithelium origin' now mostly tubal STIC; prostate zones do matter (BPH transition, cancer peripheral); slide 42 GH/prolactin are JAK-STAT not catalytic RTKs; '>99% bound' not true for cortisol/aldosterone; T2DM resistance mostly post-receptor. Skipped bodybuilder photo.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 184 · Pending: 28
+**Total lectures: 212** · Completed: 187 · Pending: 25
 
 | Course | Lectures | Done |
 |---|---|---|
@@ -118,7 +119,7 @@ Read this first at the start of every session.
 | fmm1 | 35 | 35 |
 | fmm2 | 35 | 35 |
 | fmm3 | 32 | 32 |
-| fmm4 | 24 | 7 |
+| fmm4 | 24 | 10 |
 | opp | 23 | 23 |
 | pop-health | 11 | 0 |
 
@@ -509,14 +510,14 @@ Read this first at the start of every session.
 
 - [x] `fmm4/endocrine-histology` — Endocrine Histology  
   <sub>Histology.zip › Endocrine_Histology_Fall_2026_October_29_10am.pdf</sub>
-- [ ] `fmm4/female-pregnancy-histology` — Female Pregnancy Histology  
+- [x] `fmm4/female-pregnancy-histology` — Female Pregnancy Histology  
   <sub>Histology.zip › Female_Pregnancy_Histology_Fall_2026_November_12_10am_11am.pdf</sub>
-- [ ] `fmm4/male-histology` — Male Histology  
+- [x] `fmm4/male-histology` — Male Histology  
   <sub>Histology.zip › Male_Histology_Fall_2026_October_29_11am.pptx</sub>
 
 ### fmm4 / physiology
 
-- [ ] `fmm4/endocrine-overview` — Endocrine overview  
+- [x] `fmm4/endocrine-overview` — Endocrine overview  
   <sub>Physiology.zip › Endocrine overview.pptx</sub>
 - [ ] `fmm4/gi-tract-overview-and-regulation-of-gi-functions` — GI tract overview and regulation of GI functions  
   <sub>Physiology.zip › PHY#40 - GI tract overview and regulation of GI functions.pptx</sub>
