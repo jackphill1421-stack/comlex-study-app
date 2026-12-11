@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `pop-health/hall-soc-reference` — POP HEALTH › Hall SOC Reference.pptx (batch 70 also did FMM4 Thyroid function and Pop Health Health Care Providers). 202 blocks done; ANATOMY, FMM1, FMM2, FMM3, OPP complete; FMM4 23 of 24 (`fmm4/alcohol-metabolism` still pending: deferred after a safety stop in Batch 63); Pop Health 2 of 11.
-- **Next in queue:** Pop Health `pop-health/foundations-of-population-health-and-osteopathic-perspective`, `pop-health/digital-health-data-and-population-analytics`, `pop-health/behavior-change` (files staged from the device to /mnt/user-data/uploads/Med School Powerpoints/POP HEALTH/; re-stage in a new session). Then the remaining 6 Pop Health lectures. Revisit `fmm4/alcohol-metabolism` at the end.
+- **Last completed lecture:** `pop-health/behavior-change` — POP HEALTH › Module 3 - Behavior Change - slide deck.pptx (batch 71 also did Foundations of Population Health and Digital Health). 205 blocks done; ANATOMY, FMM1, FMM2, FMM3, OPP complete; FMM4 23 of 24 (`fmm4/alcohol-metabolism` still pending: deferred after a safety stop in Batch 63); Pop Health 5 of 11.
+- **Next in queue:** Pop Health `pop-health/special-populations` (Module 5), `pop-health/environmental-health` (Module 6), `pop-health/health-care-payors` (Module 9) (files staged from the device to /mnt/user-data/uploads/Med School Powerpoints/POP HEALTH/; re-stage in a new session). Then osteopathic-medicine-from-a-population-health-perspective, policy-advocacy-and-population-health-leadership, injury-and-violence-prevention. Revisit `fmm4/alcohol-metabolism` at the end.
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08), 101 blocks (2026-12-09, after Batch 36) and 149 blocks (2026-12-10, after Batch 52); **next merge only when all 212 blocks are complete** (user's rule, 2026-12-10) or if the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** **do not merge `dev` → `main` until all 212 blocks are complete** (user's rule, set 2026-12-10 after the 149-block merge); then offer one final merge. Last merge: 149 blocks (2026-12-10, commit 4f87a77). Merge earlier only if the user asks. Push to `dev` only (branch deploys are free).
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -112,11 +112,12 @@ Read this first at the start of every session.
 - 2026-12-10 — Batch 68: FMM4 Calcium-regulating hormones (F. Johnson: Ca/Pi pools, albumin/pH, excitability, hypo vs hyper table, CaSR, FHH, Mg²⁺, PTH actions, vitamin D/FGF23, PTH vs calcitriol vs calcitonin table, disorder lab table, calcitonin/MTC; SVG `kq-`), Pituitary gland (anatomy/sellar pearls, anterior vs posterior table, hormone families, hypothalamic factors, feedback localization table, GH/acromegaly, prolactin + hyperprolactinemia table, ADH disorders table, oxytocin/Ferguson; SVG `hq-` axes grid), Adrenal cortex (zones, steroidogenesis + CAH table, CBG, GR mechanism, cortisol effects table, 11β-HSD2, HPA/POMC/MC1R, Cushing localization table, Addison vs secondary table, aldosterone/SGK1, RAAS, renin-aldo patterns table, OMM; SVG `zq-` steroid pathway + CAH). Flags: hypercalcemia isn’t anti-arrhythmic; 25-OH-D usually low/normal in CKD; prolactin does have TRH stimulation and GH isn’t the only dual-control hormone; tropic vs trophic; glucocorticoids cause neutrophilia (not ↓ marrow release); PNMT = phenylethanolamine (not phentolamine); ovaries also make androgens; StAR vs desmolase rate-limiting reconciled.
 - 2026-12-10 — Batch 69: FMM4 Endocrine pancreas (F. Johnson: GLUT/SGLT table, renal threshold, islet table, insulin synthesis/C-peptide/clearance, β-cell secretion, incretins/DPP-4, diabetes drug table, receptor signaling, insulin vs glucagon table, K⁺, proglucagon processing, somatostatin/amylin, T1 vs T2 table, OMM; SVG `bc-` β cell), Male sexual function (R. Johnson: Leydig synthesis, SHBG, HPG axis, hypogonadism table, T vs DHT vs E2 table, 5α-reductase, lifespan changes, puberty, testis/sperm/duct anatomy, semen, erection/emission/ejaculation + pharm table, OMM; SVG `tq-`), Female sexual function (F. Johnson: hormone table, steroidogenesis, two-cell table, E vs P table, SERM/drug table, GnRH/kisspeptin/inhibins, nine-event table, cycle pearls, contraception, disorders table, OMM; SVG `mc-` cycle hormone curves). Flags: renal glucose threshold ~180–200; slide-36 liver glucose/glycogen slips; proglucagon = differential processing not splicing; octreotide caveat in insulinoma; slide-15 typo (DHT); GnRH neurons not mainly arcuate (kisspeptin); estradiol closes epiphyses; eunuchoidism ≠ delayed puberty; sperm survive up to ~5 d; HSD17B3 is testicular; inhibin selective for FSH; estrogen 'CV protection' WHI caveat.
 - 2026-12-10 — Batch 70: FMM4 Thyroid function (R. Johnson: anatomy/C cells/thyroglossal duct, synthesis steps + defects/drugs table, deiodinases, TBG/half-lives, TFT patterns table, nuclear receptor, systemic effects table hyper vs hypo, cardiac myocyte, disorders table, drug table, OMM; SVG `tf-` follicular cell). Pop Health Health Care Providers (Hall: FSMB 2024 workforce table, DOs, primary care 5 elements table, Starfield, teams, payment model table, DRG mechanism, EMR/APM burnout, NHE 2017, PCMH, scope of practice table, physician as agent; SVG `py-`). Systems of Care (Hall: hub-and-spoke, EMTALA table, four framework elements table, trauma levels, STEMI/stroke time targets, public health emergencies, equity, evidence table; SVG `sy-`). First Pop Health blocks; AI-people image slides skipped. Flags: TSH is from the anterior pituitary (slide 14); 'affinity' figures are half-lives (slide 23); adult cold/military thyroxine claim unsupported and thyroxine mislabeled T3 (slides 29–30); NHE data are 2017.
+- 2026-12-10 — Batch 71: Pop Health Foundations of Population Health (Hall: PH vs pop health vs health care table, Winslow, kinds-of-medicine table, 6 pillars, levels of prevention + screening biases, history milestones table, PH 1.0/2.0/3.0 table, 10 essential services/core functions, three systems, collaborative practice, cultural competence/humility, LEARN/BATHE, interpreters, OMM; SVG `lw-`). Digital Health (Keel: technology table, AI vs augmented, prevention tools, digital equity, incidence/prevalence table + PPV, vital statistics, surveillance types, data sources, analytic cycle, care gaps, percentage points, responsible data use; SVG `ia-` bathtub + cycle). Behavior Change (Keel: approaches table, TTM stage table, stage-matching mechanism, MI skills + OARS/DARN-CAT, 5 As/5 Rs, OMM; SVG `yv-`). Flags: slide-23 prevalence example uses 50 cases but computes 250/10,000; slide-32 completion formula '+' should be '÷' (and 'HER' = EHR); ambivalence is contemplation, not precontemplation; person-first language for alcohol use disorder.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 202 · Pending: 10
+**Total lectures: 212** · Completed: 205 · Pending: 7
 
 | Course | Lectures | Done |
 |---|---|---|
@@ -126,7 +127,7 @@ Read this first at the start of every session.
 | fmm3 | 32 | 32 |
 | fmm4 | 24 | 23 |
 | opp | 23 | 23 |
-| pop-health | 11 | 2 |
+| pop-health | 11 | 5 |
 
 
 ### anatomy / back
@@ -615,11 +616,11 @@ Read this first at the start of every session.
   <sub>Hall Health Care Providers - Reference.pptx</sub>
 - [x] `pop-health/hall-soc-reference` — Hall SOC Reference  
   <sub>Hall SOC Reference.pptx</sub>
-- [ ] `pop-health/foundations-of-population-health-and-osteopathic-perspective` — Foundations of Population Health and Osteopathic Perspective  
+- [x] `pop-health/foundations-of-population-health-and-osteopathic-perspective` — Foundations of Population Health and Osteopathic Perspective  
   <sub>Lesson 2, Part 1_Foundations of Population Health and Osteopathic Perspective_Reference Version.pptx</sub>
-- [ ] `pop-health/digital-health-data-and-population-analytics` — Digital Health, Data, and Population Analytics  
+- [x] `pop-health/digital-health-data-and-population-analytics` — Digital Health, Data, and Population Analytics  
   <sub>Module 13 - Digital Health, Data, and Population Analytics - slide deck.pptx</sub>
-- [ ] `pop-health/behavior-change` — Behavior Change  
+- [x] `pop-health/behavior-change` — Behavior Change  
   <sub>Module 3 - Behavior Change - slide deck.pptx</sub>
 - [ ] `pop-health/special-populations` — Special Populations  
   <sub>Module 5 - Special Populations - slide deck.pptx</sub>
