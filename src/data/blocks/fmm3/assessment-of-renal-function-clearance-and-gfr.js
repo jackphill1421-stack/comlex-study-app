@@ -5,7 +5,7 @@ const clearanceSvg = `
 <svg viewBox="0 0 680 352" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Typical renal clearances compared with GFR of about 120 mL/min. Albumin 0 (not filtered). Glucose 0 (filtered then fully reabsorbed, below the transport maximum). Sodium about 1 mL/min (filtered, over 99 percent reabsorbed). Urea about 60 mL/min (filtered, about half reabsorbed). Inulin 120 mL/min, equal to GFR (filtered only). Creatinine about 140 mL/min (filtered plus about 15 percent secreted, so it slightly overestimates GFR). PAH about 600 mL/min, equal to effective renal plasma flow (filtered plus secreted, about 90 percent extracted). A clearance below GFR means net reabsorption; above GFR means net secretion. Clearance equals urine concentration times urine flow divided by plasma concentration.">
 <style>.gf-t{fill:var(--ink);font-size:13px;font-weight:700}.gf-h{fill:var(--ink);font-size:11.5px;font-weight:700}.gf-v{fill:var(--ink);font-size:11px}.gf-s{fill:var(--muted);font-size:10.5px}</style>
 <text class="gf-t" x="340" y="18" text-anchor="middle">Clearance ladder: compare every clearance with GFR</text>
-<text class="gf-v" x="340" y="38" text-anchor="middle">C = (U × V̇) / P    ·    C < GFR → net reabsorption    ·    C > GFR → net secretion</text>
+<text class="gf-v" x="340" y="38" text-anchor="middle">C = (U × V̇) / P    ·    C &lt; GFR → net reabsorption    ·    C > GFR → net secretion</text>
 <text class="gf-h" x="140" y="75" text-anchor="end">Albumin</text>
 <rect x="150" y="62" width="2" height="18" rx="3" fill="var(--c4)"/>
 <text class="gf-v" x="160" y="75" text-anchor="start">0 · not filtered</text>

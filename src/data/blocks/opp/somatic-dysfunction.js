@@ -5,7 +5,7 @@ const LEVELS = ['T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9', 'T10', 'T1
 
 // Lecture chart (slide 29): sympathetic spinal levels by viscus.
 const VSR = [
-  ['Head & neck', 'T1', 'T4', 'c4'],
+  ['Head &amp; neck', 'T1', 'T4', 'c4'],
   ['Heart', 'T1', 'T5', 'c1'],
   ['Lungs', 'T2', 'T7', 'c1'],
   ['Esophagus', 'T3', 'T6', 'c1'],
@@ -19,7 +19,7 @@ const VSR = [
   ['Lower ureters', 'T12', 'L1', 'c2'],
   ['Bladder', 'T11', 'L2', 'c2'],
   ['Gonads', 'T10', 'T11', 'c2'],
-  ['Uterus & cervix', 'T10', 'L2', 'c2'],
+  ['Uterus &amp; cervix', 'T10', 'L2', 'c2'],
   ['Prostate, erectile tissue', 'T11', 'L2', 'c2'],
   ['Upper extremities', 'T2', 'T7', 'c6'],
   ['Lower extremities', 'T10', 'L2', 'c6'],

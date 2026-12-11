@@ -32,7 +32,7 @@ const yvSvg = `<svg viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" rol
 <line x1="405" y1="106" x2="412" y2="106" stroke="var(--ink)" stroke-width="1.4" marker-end="url(#yv-ar)"/>
 <rect x="413" y="40" width="124" height="132" rx="8" fill="var(--fill2)" stroke="var(--line)" stroke-width="1"/>
 <text class="yv-h" x="475" y="58" text-anchor="middle">Action</text>
-<text class="yv-s" x="475" y="72" text-anchor="middle">< 6 months</text>
+<text class="yv-s" x="475" y="72" text-anchor="middle">&lt; 6 months</text>
 <text class="yv-v" x="421" y="94" text-anchor="start">Daily effort</text>
 <text class="yv-v" x="421" y="111" text-anchor="start">→ self-monitoring,</text>
 <text class="yv-v" x="421" y="128" text-anchor="start">support, rewards</text>

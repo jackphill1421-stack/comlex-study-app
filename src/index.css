@@ -10,9 +10,9 @@
   --line: #94a3b8;
   --c1: #e11d48; /* roots / alerts */
   --c2: #2563eb; /* trunks */
-  --c3: #16a34a; /* anterior divisions */
+  --c3: #15803d; /* anterior divisions (green-700: readable as text on the pastel fills) */
   --c4: #9333ea; /* posterior divisions */
-  --c5: #d97706; /* cords / highlights */
+  --c5: #b45309; /* cords / highlights (amber-700: readable as text on the pastel fills) */
   --c6: #0d9488; /* teal accents */
   --fill1: #fee2e2;
   --fill2: #dbeafe;

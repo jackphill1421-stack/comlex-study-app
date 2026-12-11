@@ -412,7 +412,7 @@ export default {
           variant: 'omm',
           title: 'GI viscerosomatic levels (beyond lecture)',
           items: [
-            '**Esophagus:** T2–T8 (T3–T6 in some texts). **Stomach:** T5–T9 (often **left**). **Duodenum:** T6–T8. **Small intestine:** T8–T10 (superior mesenteric ganglion). **Appendix / cecum / ascending and transverse colon:** T10–T11 (right). **Descending/sigmoid colon and rectum:** T12–L2 (left; inferior mesenteric ganglion).',
+            '**Esophagus:** T2–T8 (your OPP lecture chart: T3–T6). **Upper GI — stomach, duodenum, liver, gallbladder, pancreas, spleen:** T5–T9 (celiac ganglion; stomach often **left**, liver/gallbladder **right**). **Middle GI — small intestine, appendix, cecum, ascending and proximal transverse colon:** T10–T11 (superior mesenteric ganglion; appendix/cecum **right**). **Lower GI — distal transverse, descending and sigmoid colon, rectum:** T12–L2 (inferior mesenteric ganglion; **left**).',
             'Parasympathetics: **vagus** to the transverse colon (address OA/C1–C2); **pelvic splanchnics S2–S4** from the splenic flexure down (sacral techniques).',
             'Collateral ganglion inhibition (celiac, superior and inferior mesenteric), rib raising, and **mesenteric lifts** support motility, e.g., postoperative ileus. Avoid them in suspected acute abdomen.',
           ],

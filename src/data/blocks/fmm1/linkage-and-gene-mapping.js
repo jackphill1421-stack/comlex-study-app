@@ -218,7 +218,7 @@ export default {
             '**B27**: ankylosing spondylitis, reactive arthritis, psoriatic arthritis, IBD-associated arthritis (PAIR).',
             '**DR3 and DR4**: type 1 diabetes (DR4 also rheumatoid arthritis).',
             '**DQ2 / DQ8**: celiac disease.',
-            '**DR2 (DRB1*15)**: multiple sclerosis, Goodpasture.',
+            '**DR2 (DRB1∗15)**: multiple sclerosis, Goodpasture.',
             '**B57:01**: abacavir hypersensitivity. **B15:02**: carbamazepine SJS/TEN in Southeast Asian patients.',
             'Association ≠ causation: most HLA-B27-positive people never get AS.',
           ],

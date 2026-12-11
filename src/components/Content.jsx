@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Rich } from '../lib/text.jsx'
+import { Rich, plain } from '../lib/text.jsx'
 import { BeyondBadge } from './Bits.jsx'
 import { XIcon } from './Icons.jsx'
 
@@ -197,7 +197,7 @@ function SlideFigure({ node, block }) {
         </div>
       ) : (
         <button onClick={() => setZoom(true)} className="block w-full bg-white" aria-label="Enlarge slide">
-          <img key={retry} src={src} alt={node.caption} loading="lazy" className="w-full" onError={() => setMissing(true)} />
+          <img key={retry} src={src} alt={plain(node.caption)} loading="lazy" className="w-full" onError={() => setMissing(true)} />
         </button>
       )}
       <figcaption className="space-y-1.5 bg-slate-50 p-3 text-sm dark:bg-slate-800/60">
@@ -222,7 +222,7 @@ function SlideFigure({ node, block }) {
             </button>
           </div>
           <div className="flex-1 overflow-auto" onClick={(e) => e.stopPropagation()}>
-            <img src={src} alt={node.caption} className="mx-auto w-[200%] max-w-none sm:w-full sm:max-w-full" />
+            <img src={src} alt={plain(node.caption)} className="mx-auto w-[200%] max-w-none sm:w-full sm:max-w-full" />
           </div>
           <p className="p-3 text-center text-xs text-slate-300">Scroll / pinch to inspect · tap outside to close</p>
         </div>

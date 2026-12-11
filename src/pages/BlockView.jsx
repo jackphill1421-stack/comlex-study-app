@@ -14,22 +14,43 @@ export default function BlockView() {
   const id = `${course}/${slug}`
   const meta = blockById[id]
   const [block, setBlock] = useState(null)
+  const [failed, setFailed] = useState(false)
+  const [attempt, setAttempt] = useState(0)
   const answers = useStore((s) => s.answers)
+  const hideOmm = useStore((s) => s.settings.hideOmm)
   const navigate = useNavigate()
 
   useEffect(() => {
     if (!meta) return
+    let alive = true
     setBlock(null)
-    loadBlock(id).then(setBlock)
+    setFailed(false)
+    loadBlock(id)
+      .then((b) => alive && setBlock(b))
+      .catch(() => alive && setFailed(true))
     markBlockOpened(id)
-  }, [id])
+    return () => {
+      alive = false
+    }
+  }, [id, attempt])
 
   if (!meta) return <p>Lecture not found.</p>
+  if (failed) {
+    return (
+      <div className="space-y-3 pt-10 text-center text-sm">
+        <p>Couldn't load this lecture. You may be offline and it hasn't been saved to this device yet.</p>
+        <button onClick={() => setAttempt((a) => a + 1)} className="rounded-xl bg-teal-600 px-4 py-2 font-semibold text-white">
+          Try again
+        </button>
+      </div>
+    )
+  }
   if (!block) return <Spinner />
 
   const qs = questionsOf(block)
-  const foundation = qs.filter((q) => q.kind === 'foundation')
-  const clinical = qs.filter((q) => q.kind === 'clinical')
+  const usable = (q) => !(hideOmm && q.omm)
+  const foundation = qs.filter((q) => q.kind === 'foundation' && usable(q))
+  const clinical = qs.filter((q) => q.kind === 'clinical' && usable(q))
   const mastery = masteryOf(qs.map((q) => q.qid), answers)
   const answered = qs.filter((q) => answers[q.qid]).length
 
@@ -64,12 +85,13 @@ export default function BlockView() {
         <ProgressBar pct={mastery} />
         <p className="mt-1.5 text-xs text-slate-500">
           {answered}/{qs.length} questions attempted · mastery = share of questions whose latest answer was right
+          {hideOmm && qs.some((q) => q.omm) ? ' · OMM questions hidden (Quiz Hub setting)' : ''}
         </p>
         <div className="mt-3 grid grid-cols-2 gap-2">
-          <button onClick={() => start('Foundation', foundation)} className="rounded-xl bg-teal-600 py-2.5 text-sm font-semibold text-white">
+          <button disabled={!foundation.length} onClick={() => start('Foundation', foundation)} className="rounded-xl bg-teal-600 py-2.5 text-sm font-semibold text-white disabled:opacity-40">
             Foundation quiz ({foundation.length})
           </button>
-          <button onClick={() => start('Clinical deep-dive', clinical)} className="rounded-xl bg-slate-900 py-2.5 text-sm font-semibold text-white dark:bg-slate-700">
+          <button disabled={!clinical.length} onClick={() => start('Clinical deep-dive', clinical)} className="rounded-xl bg-slate-900 py-2.5 text-sm font-semibold text-white disabled:opacity-40 dark:bg-slate-700">
             Clinical vignettes ({clinical.length})
           </button>
         </div>
@@ -94,10 +116,10 @@ export default function BlockView() {
       ))}
 
       <div className="grid grid-cols-2 gap-2 pt-2">
-        <button onClick={() => start('Foundation', foundation)} className="rounded-xl bg-teal-600 py-3 text-sm font-semibold text-white">
+        <button disabled={!foundation.length} onClick={() => start('Foundation', foundation)} className="rounded-xl bg-teal-600 py-3 text-sm font-semibold text-white disabled:opacity-40">
           Start foundation quiz
         </button>
-        <button onClick={() => start('Clinical deep-dive', clinical)} className="rounded-xl bg-slate-900 py-3 text-sm font-semibold text-white dark:bg-slate-700">
+        <button disabled={!clinical.length} onClick={() => start('Clinical deep-dive', clinical)} className="rounded-xl bg-slate-900 py-3 text-sm font-semibold text-white disabled:opacity-40 dark:bg-slate-700">
           Start clinical vignettes
         </button>
       </div>

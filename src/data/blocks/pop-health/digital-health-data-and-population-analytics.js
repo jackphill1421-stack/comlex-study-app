@@ -50,7 +50,7 @@ const iaSvg = `<svg viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" rol
 <text class="ia-s" x="506.8" y="291.3" text-anchor="middle">Investigate</text>
 <circle cx="477.0" cy="189.7" r="30" fill="var(--fill1)" stroke="var(--c1)" stroke-width="1.5"/>
 <text class="ia-h" x="477.0" y="186.7" text-anchor="middle">5</text>
-<text class="ia-s" x="477.0" y="199.7" text-anchor="middle">Act & refine</text>
+<text class="ia-s" x="477.0" y="199.7" text-anchor="middle">Act &amp; refine</text>
 <text class="ia-v" x="555" y="219" text-anchor="middle">Improve health</text>
 <text class="ia-s" x="555" y="336" text-anchor="middle">Stratify by geography, insurance,</text>
 <text class="ia-s" x="555" y="349" text-anchor="middle">language, age to expose disparities;</text>

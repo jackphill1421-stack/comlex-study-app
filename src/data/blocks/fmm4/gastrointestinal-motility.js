@@ -28,7 +28,7 @@ const swSvg = `<svg viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" rol
 <text class="sw-s" x="497" y="58" text-anchor="start">3/min</text>
 <text class="sw-v" x="432" y="90" text-anchor="end">Duodenum</text>
 <rect x="440" y="76" width="204" height="20" rx="3" fill="var(--c1)" opacity="0.85"/>
-<text class="sw-s" x="650" y="90" text-anchor="start">12/min (fastest)</text>
+<text class="sw-s" x="638" y="90" text-anchor="end" style="fill:var(--paper);font-weight:700">12/min (fastest)</text>
 <text class="sw-v" x="432" y="122" text-anchor="end">Jejunum</text>
 <rect x="440" y="108" width="187" height="20" rx="3" fill="var(--c3)" opacity="0.85"/>
 <text class="sw-s" x="633" y="122" text-anchor="start">~11/min</text>

@@ -37,9 +37,9 @@ const apSvg = `
 <text class="fp-p" x="410" y="246">4</text>
 <text class="fp-p" x="452" y="130">0</text>
 <text class="fp-p" x="512" y="160">3</text>
-<text class="fp-s" x="540" y="254">4: I_f (HCN, Na⁺ in) → I_Ca,T → ↓ I_K</text>
-<text class="fp-s" x="540" y="268">0: I_Ca,L in (slow upstroke)</text>
-<text class="fp-s" x="540" y="282">3: I_K out · no phases 1 or 2</text>
+<text class="fp-s" x="530" y="254">4: I_f (HCN), I_Ca,T, ↓ I_K</text>
+<text class="fp-s" x="530" y="268">0: I_Ca,L in (slow upstroke)</text>
+<text class="fp-s" x="530" y="282">3: I_K out · no phases 1 or 2</text>
 <text class="fp-s" x="404" y="174">threshold</text>
 <text class="fp-s" x="510" y="304" text-anchor="middle">no stable rest · max diastolic potential ≈ −65 mV</text>
 <text class="fp-s" x="510" y="318" text-anchor="middle">phase 4 slope sets heart rate</text>

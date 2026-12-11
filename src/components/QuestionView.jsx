@@ -4,8 +4,38 @@ import { StrikeIcon, CheckIcon, XIcon } from './Icons.jsx'
 
 export const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F']
 
-function sentences(text) {
-  return String(text).match(/[^.?!]+[.?!]+["')\]]*\s*|[^.?!]+$/g) || [text]
+// Abbreviations and initials that end in a period but don't end a sentence.
+const ABBR = /^(e\.g|i\.e|vs|etc|approx|Dr|Mr|Mrs|Ms|St|Fig|No|ca|cf|([A-Z]\.)*[A-Z])\.$/
+
+// Splits a stem into sentences for the highlighter. Never splits inside **bold** or *italic*
+// (so formatting survives), after a decimal point, or after an abbreviation like "E." or "e.g.".
+export function sentences(text) {
+  const s = String(text)
+  const out = []
+  let start = 0
+  let bold = false
+  let ital = false
+  for (let i = 0; i < s.length; i++) {
+    if (s[i] === '*') {
+      if (s[i + 1] === '*') {
+        bold = !bold
+        i++
+      } else ital = !ital
+      continue
+    }
+    if (bold || ital || !'.?!'.includes(s[i])) continue
+    let j = i + 1
+    while (j < s.length && '.?!"\')]”’'.includes(s[j])) j++
+    if (j < s.length && !/\s/.test(s[j])) continue
+    const word = s.slice(start, i + 1).match(/(\S+)$/)?.[1].replace(/^[*("'“‘[]+/, '') || ''
+    if (s[i] === '.' && ABBR.test(word)) continue
+    while (j < s.length && /\s/.test(s[j])) j++
+    out.push(s.slice(start, j))
+    start = j
+    i = j - 1
+  }
+  if (start < s.length) out.push(s.slice(start))
+  return out.length ? out : [s]
 }
 
 // One question. Used both while answering and when reviewing results.

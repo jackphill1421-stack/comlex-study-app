@@ -10,7 +10,7 @@ const abgSvg = `<svg viewBox="0 0 680 372" xmlns="http://www.w3.org/2000/svg" ro
 <rect x="250" y="74" width="180" height="32" rx="8" fill="var(--fill5)" stroke="var(--line)"/>
 <text class="bg-h" x="340.0" y="94.0" text-anchor="middle">Step 1 · look at the pH</text>
 <rect x="80" y="132" width="170" height="40" rx="8" fill="var(--fill1)" stroke="var(--line)"/>
-<text class="bg-h" x="165.0" y="148.0" text-anchor="middle">pH < 7.35</text>
+<text class="bg-h" x="165.0" y="148.0" text-anchor="middle">pH &lt; 7.35</text>
 <text class="bg-v" x="165.0" y="165.0" text-anchor="middle">acidemia</text>
 <rect x="270" y="132" width="140" height="40" rx="8" fill="var(--fill3)" stroke="var(--line)"/>
 <text class="bg-h" x="340.0" y="148.0" text-anchor="middle">7.35–7.45</text>
@@ -26,10 +26,10 @@ const abgSvg = `<svg viewBox="0 0 680 372" xmlns="http://www.w3.org/2000/svg" ro
 <text class="bg-h" x="95.0" y="233.0" text-anchor="middle">pCO₂ > 45</text>
 <text class="bg-v" x="95.0" y="250.0" text-anchor="middle">Respiratory acidosis</text>
 <rect x="180" y="214" width="150" height="46" rx="8" fill="var(--fill1)" stroke="var(--line)"/>
-<text class="bg-h" x="255.0" y="233.0" text-anchor="middle">HCO₃⁻ < 22</text>
+<text class="bg-h" x="255.0" y="233.0" text-anchor="middle">HCO₃⁻ &lt; 22</text>
 <text class="bg-v" x="255.0" y="250.0" text-anchor="middle">Metabolic acidosis</text>
 <rect x="350" y="214" width="150" height="46" rx="8" fill="var(--fill2)" stroke="var(--line)"/>
-<text class="bg-h" x="425.0" y="233.0" text-anchor="middle">pCO₂ < 35</text>
+<text class="bg-h" x="425.0" y="233.0" text-anchor="middle">pCO₂ &lt; 35</text>
 <text class="bg-v" x="425.0" y="250.0" text-anchor="middle">Respiratory alkalosis</text>
 <rect x="510" y="214" width="150" height="46" rx="8" fill="var(--fill2)" stroke="var(--line)"/>
 <text class="bg-h" x="585.0" y="233.0" text-anchor="middle">HCO₃⁻ > 26</text>

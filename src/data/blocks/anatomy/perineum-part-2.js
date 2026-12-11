@@ -437,7 +437,7 @@ export default {
       id: 'f7',
       stem: 'The left testicular vein drains into the:',
       choices: [
-        { text: 'IVC', why: 'Right.' },
+        { text: 'IVC', why: 'That is the right testicular vein.' },
         { text: 'Left renal vein', why: 'Correct.' },
         { text: 'Left internal iliac vein', why: 'No.' },
         { text: 'Hemiazygos vein', why: 'No.' },

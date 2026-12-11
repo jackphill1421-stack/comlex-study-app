@@ -48,25 +48,25 @@ const lwSvg = `<svg viewBox="0 0 680 430" xmlns="http://www.w3.org/2000/svg" rol
 <rect x="20" y="230" width="88" height="20" rx="3" fill="var(--paper)" stroke="var(--line)" stroke-width="1"/>
 <text class="lw-h" x="28" y="244" text-anchor="start">Goal</text>
 <rect x="110" y="230" width="188" height="20" rx="3" fill="var(--paper)" stroke="var(--line)" stroke-width="1"/>
-<text class="lw-v" x="204.0" y="244" text-anchor="middle">Prevention & promotion</text>
+<text class="lw-v" x="204.0" y="244" text-anchor="middle">Prevention &amp; promotion</text>
 <rect x="300" y="230" width="188" height="20" rx="3" fill="var(--paper)" stroke="var(--line)" stroke-width="1"/>
-<text class="lw-v" x="394.0" y="244" text-anchor="middle">Research & patterns</text>
+<text class="lw-v" x="394.0" y="244" text-anchor="middle">Research &amp; patterns</text>
 <rect x="490" y="230" width="170" height="20" rx="3" fill="var(--paper)" stroke="var(--line)" stroke-width="1"/>
-<text class="lw-v" x="575.0" y="244" text-anchor="middle">Diagnosis & treatment</text>
+<text class="lw-v" x="575.0" y="244" text-anchor="middle">Diagnosis &amp; treatment</text>
 <rect x="20" y="252" width="88" height="20" rx="3" fill="var(--paper)" stroke="var(--line)" stroke-width="1"/>
 <text class="lw-h" x="28" y="266" text-anchor="start">Subject</text>
 <rect x="110" y="252" width="188" height="20" rx="3" fill="var(--paper)" stroke="var(--line)" stroke-width="1"/>
 <text class="lw-v" x="204.0" y="266" text-anchor="middle">Entire populations</text>
 <rect x="300" y="252" width="188" height="20" rx="3" fill="var(--paper)" stroke="var(--line)" stroke-width="1"/>
-<text class="lw-v" x="394.0" y="266" text-anchor="middle">Data & populations</text>
+<text class="lw-v" x="394.0" y="266" text-anchor="middle">Data &amp; populations</text>
 <rect x="490" y="252" width="170" height="20" rx="3" fill="var(--paper)" stroke="var(--line)" stroke-width="1"/>
 <text class="lw-v" x="575.0" y="266" text-anchor="middle">Single patient</text>
 <rect x="20" y="274" width="88" height="20" rx="3" fill="var(--paper)" stroke="var(--line)" stroke-width="1"/>
 <text class="lw-h" x="28" y="288" text-anchor="start">Action</text>
 <rect x="110" y="274" width="188" height="20" rx="3" fill="var(--paper)" stroke="var(--line)" stroke-width="1"/>
-<text class="lw-v" x="204.0" y="288" text-anchor="middle">Policy & programs</text>
+<text class="lw-v" x="204.0" y="288" text-anchor="middle">Policy &amp; programs</text>
 <rect x="300" y="274" width="188" height="20" rx="3" fill="var(--paper)" stroke="var(--line)" stroke-width="1"/>
-<text class="lw-v" x="394.0" y="288" text-anchor="middle">Study & surveillance</text>
+<text class="lw-v" x="394.0" y="288" text-anchor="middle">Study &amp; surveillance</text>
 <rect x="490" y="274" width="170" height="20" rx="3" fill="var(--paper)" stroke="var(--line)" stroke-width="1"/>
 <text class="lw-v" x="575.0" y="288" text-anchor="middle">Clinical interventions</text>
 <rect x="20" y="296" width="88" height="20" rx="3" fill="var(--paper)" stroke="var(--line)" stroke-width="1"/>
@@ -80,7 +80,7 @@ const lwSvg = `<svg viewBox="0 0 680 430" xmlns="http://www.w3.org/2000/svg" rol
 <rect x="20" y="326" width="208" height="96" rx="8" fill="var(--fill4)" stroke="var(--line)" stroke-width="1"/>
 <text class="lw-h" x="30" y="344" text-anchor="start">Public Health 1.0</text>
 <text class="lw-s" x="218" y="344" text-anchor="end">late 1800s–1900s</text>
-<text class="lw-v" x="30" y="363" text-anchor="start">Sanitation, food & water safety,</text>
+<text class="lw-v" x="30" y="363" text-anchor="start">Sanitation, food &amp; water safety,</text>
 <text class="lw-v" x="30" y="379" text-anchor="start">vaccines, antibiotics →</text>
 <text class="lw-v" x="30" y="395" text-anchor="start">↓ infectious disease</text>
 <line x1="229" y1="374" x2="235" y2="374" stroke="var(--ink)" stroke-width="1.4" marker-end="url(#lw-ar)"/>

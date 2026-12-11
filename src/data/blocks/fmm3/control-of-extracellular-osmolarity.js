@@ -53,7 +53,7 @@ const fwSvg = `
 <text class="fw-s" x="514" y="226" text-anchor="start">every state.</text>
 <rect x="20" y="278" width="640" height="54" rx="6" fill="var(--fill4)" stroke="var(--line)"/>
 <text class="fw-h" x="32" y="296" text-anchor="start">C_osm = (U_osm × V̇) / P_osm    ·    C_H₂O = V̇ − C_osm</text>
-<text class="fw-v" x="32" y="314" text-anchor="start">C_H₂O < 0 → concentrated urine, free water retained (ADH, SIADH).  C_H₂O > 0 → dilute urine (no ADH, DI).</text>
+<text class="fw-v" x="32" y="314" text-anchor="start">C_H₂O &lt; 0 → concentrated urine, free water retained (ADH, SIADH).  C_H₂O > 0 → dilute urine (no ADH, DI).</text>
 <text class="fw-v" x="32" y="328" text-anchor="start">C_H₂O ≈ 0 → isosmotic urine (loop diuretics, osmotic diuresis).</text>
 </svg>
 `

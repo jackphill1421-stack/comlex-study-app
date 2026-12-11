@@ -41,14 +41,14 @@ const gzSvg = `<svg viewBox="0 0 680 322" xmlns="http://www.w3.org/2000/svg" rol
 <rect x="400" y="152" width="14" height="14" rx="3" fill="var(--fill3)" stroke="var(--line)"/>
 <text class="gz-s" x="420" y="164" text-anchor="start">adult (α made from fetal life on)</text>
 <rect x="20" y="188" width="640" height="28" rx="6" fill="var(--fill1)" stroke="var(--line)"/>
-<text class="gz-v" x="32" y="206" text-anchor="start">Embryonic (yolk sac, < 8 wk)</text>
+<text class="gz-v" x="32" y="206" text-anchor="start">Embryonic (yolk sac, &lt; 8 wk)</text>
 <text class="gz-v" x="260" y="206" text-anchor="start">Gower 1 ζ₂ε₂ · Gower 2 α₂ε₂ · Portland ζ₂γ₂</text>
 <rect x="20" y="220" width="640" height="28" rx="6" fill="var(--fill4)" stroke="var(--line)"/>
 <text class="gz-v" x="32" y="238" text-anchor="start">Fetal (liver/spleen → marrow)</text>
 <text class="gz-v" x="260" y="238" text-anchor="start">HbF α₂γ₂: high O₂ affinity (binds 2,3-BPG poorly)</text>
 <rect x="20" y="252" width="640" height="28" rx="6" fill="var(--fill3)" stroke="var(--line)"/>
 <text class="gz-v" x="32" y="270" text-anchor="start">Adult (marrow, after ~6 months)</text>
-<text class="gz-v" x="260" y="270" text-anchor="start">HbA α₂β₂ ~97% · HbA₂ α₂δ₂ ~2–3% · HbF < 1%</text>
+<text class="gz-v" x="260" y="270" text-anchor="start">HbA α₂β₂ ~97% · HbA₂ α₂δ₂ ~2–3% · HbF &lt; 1%</text>
 <text class="gz-s" x="20" y="298" text-anchor="start">Switch γ → β around birth: BCL11A represses γ.</text>
 <text class="gz-s" x="20" y="312" text-anchor="start">CRISPR editing of the BCL11A erythroid enhancer (Casgevy) turns HbF back on.</text>
 </svg>`;

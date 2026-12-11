@@ -42,7 +42,7 @@ const metSvg = `<svg viewBox="0 0 680 372" xmlns="http://www.w3.org/2000/svg" ro
 <text class="ma-s" x="190" y="304" text-anchor="start">HCO₃⁻, so the gap</text>
 <text class="ma-s" x="190" y="318" text-anchor="start">stays normal</text>
 <rect x="350" y="112" width="150" height="250" rx="8" fill="var(--fill5)" stroke="var(--line)"/>
-<text class="ma-b" x="425" y="132" text-anchor="middle">Urine Cl⁻ < 10</text>
+<text class="ma-b" x="425" y="132" text-anchor="middle">Urine Cl⁻ &lt; 10</text>
 <text class="ma-s" x="425" y="147" text-anchor="middle">chloride-responsive</text>
 <text class="ma-v" x="360" y="170" text-anchor="start">Vomiting / NG suction</text>
 <text class="ma-s" x="360" y="184" text-anchor="start">~90% of cases</text>

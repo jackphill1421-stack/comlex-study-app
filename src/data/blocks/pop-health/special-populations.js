@@ -11,15 +11,15 @@ const mzSvg = `<svg viewBox="0 0 680 420" xmlns="http://www.w3.org/2000/svg" rol
 <text class="mz-s" x="76" y="65" text-anchor="middle">stability</text>
 <rect x="146" y="32" width="124" height="42" rx="8" fill="var(--fill2)" stroke="var(--line)" stroke-width="1"/>
 <text class="mz-h" x="208" y="50" text-anchor="middle">Education</text>
-<text class="mz-s" x="208" y="65" text-anchor="middle">access & quality</text>
+<text class="mz-s" x="208" y="65" text-anchor="middle">access &amp; quality</text>
 <rect x="278" y="32" width="124" height="42" rx="8" fill="var(--fill1)" stroke="var(--line)" stroke-width="1"/>
 <text class="mz-h" x="340" y="50" text-anchor="middle">Health care</text>
-<text class="mz-s" x="340" y="65" text-anchor="middle">access & quality</text>
+<text class="mz-s" x="340" y="65" text-anchor="middle">access &amp; quality</text>
 <rect x="410" y="32" width="124" height="42" rx="8" fill="var(--fill4)" stroke="var(--line)" stroke-width="1"/>
-<text class="mz-h" x="472" y="50" text-anchor="middle">Neighborhood &</text>
+<text class="mz-h" x="472" y="50" text-anchor="middle">Neighborhood &amp;</text>
 <text class="mz-s" x="472" y="65" text-anchor="middle">built environment</text>
 <rect x="542" y="32" width="124" height="42" rx="8" fill="var(--fill5)" stroke="var(--line)" stroke-width="1"/>
-<text class="mz-h" x="604" y="50" text-anchor="middle">Social &</text>
+<text class="mz-h" x="604" y="50" text-anchor="middle">Social &amp;</text>
 <text class="mz-s" x="604" y="65" text-anchor="middle">community context</text>
 <text class="mz-s" x="340" y="90" text-anchor="middle">Healthy People 2030 SDOH domains: where people are born, grow, live, work, and age</text>
 <rect x="14" y="100" width="156" height="56" rx="8" fill="var(--paper)" stroke="var(--c2)" stroke-width="1.3"/>

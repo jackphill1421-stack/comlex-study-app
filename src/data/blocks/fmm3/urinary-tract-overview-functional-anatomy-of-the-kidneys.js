@@ -36,7 +36,7 @@ const nephronSvg = `
 <path d="M170 190 L170 112" fill="none" stroke="var(--c5)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="170" cy="100" r="5" fill="var(--c6)"/>
 <path d="M170 100 C185 92 195 80 205 70 L225 70" fill="none" stroke="var(--c2)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="jg-s" x="110" y="88" text-anchor="middle">cortical (80%)</text>
+<text class="jg-s" x="93" y="66" text-anchor="end">cortical (80%)</text>
 <circle cx="290" cy="122" r="17" fill="var(--c2)" opacity="0.85"/>
 <path d="M307 126 C335 118 335 148 320 154 C305 160 335 168 335 176 L335 320" fill="none" stroke="var(--c3)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M335 320 L345 330 L355 320" fill="none" stroke="var(--c4)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -69,10 +69,11 @@ const nephronSvg = `
 <rect x="530" y="204" width="12" height="8" rx="2" fill="var(--c2)"/>
 <text class="jg-v" x="548" y="212" text-anchor="start">DCT → connecting tubule</text>
 <rect x="530" y="224" width="12" height="8" rx="2" fill="var(--c4)"/>
-<text class="jg-v" x="548" y="232" text-anchor="start">Collecting duct → papillary duct</text>
-<rect x="530" y="244" width="12" height="8" rx="2" fill="var(--c1)"/>
-<text class="jg-v" x="548" y="252" text-anchor="start">Vasa recta</text>
-<text class="jg-s" x="548" y="264" text-anchor="start">(dashed)</text>
+<text class="jg-v" x="548" y="232" text-anchor="start">Collecting duct</text>
+<text class="jg-s" x="548" y="244" text-anchor="start">(→ papillary duct)</text>
+<rect x="530" y="254" width="12" height="8" rx="2" fill="var(--c1)"/>
+<text class="jg-v" x="548" y="262" text-anchor="start">Vasa recta</text>
+<text class="jg-s" x="548" y="274" text-anchor="start">(dashed)</text>
 <text class="jg-h" x="530" y="290" text-anchor="start">Thin ascending limb:</text>
 <text class="jg-s" x="530" y="304" text-anchor="start">inner medulla, long</text>
 <text class="jg-s" x="530" y="316" text-anchor="start">loops only</text>

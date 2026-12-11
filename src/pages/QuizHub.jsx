@@ -52,6 +52,7 @@ export default function QuizHub() {
     [bank, settings.hideOmm],
   )
   const due = visible.filter((q) => srs[q.qid] && srs[q.qid].due <= today)
+  const flagged = visible.filter((q) => flags[q.qid])
   const isWeak = (q) => {
     const a = answers[q.qid]
     return a && (a.lastCorrect === false || a.correct / a.attempts < 0.6)
@@ -62,12 +63,18 @@ export default function QuizHub() {
   if (!bank) return <Spinner label="Loading question bank…" />
 
   // Mode 3 pool
-  const examBlocks = selBlocks.length
-    ? selBlocks
-    : selCourses.length || selSystems.length
-      ? BLOCKS.filter((b) => selCourses.includes(b.course) || b.systems.some((s) => selSystems.includes(s))).map((b) => b.id)
-      : BLOCKS.map((b) => b.id)
-  let examPool = visible.filter((q) => examBlocks.includes(q.blockId))
+  // Picked lectures win. Otherwise courses and systems narrow each other:
+  // Anatomy + Cardiovascular = the cardiovascular lectures within Anatomy.
+  const examBlocks = new Set(
+    selBlocks.length
+      ? selBlocks
+      : BLOCKS.filter(
+          (b) =>
+            (!selCourses.length || selCourses.includes(b.course)) &&
+            (!selSystems.length || b.systems.some((s) => selSystems.includes(s))),
+        ).map((b) => b.id),
+  )
+  let examPool = visible.filter((q) => examBlocks.has(q.blockId))
   if (pool === 'clinical') examPool = examPool.filter((q) => q.kind === 'clinical')
   if (pool === 'weak') examPool = examPool.filter(isWeak)
   if (pool === 'due') examPool = examPool.filter((q) => srs[q.qid] && srs[q.qid].due <= today)
@@ -113,12 +120,9 @@ export default function QuizHub() {
             Review
           </button>
         </div>
-        {Object.keys(flags).length > 0 && (
-          <button
-            onClick={() => go('Flagged questions', visible.filter((q) => flags[q.qid]))}
-            className="mt-3 text-sm font-medium text-amber-600"
-          >
-            Review {Object.keys(flags).length} flagged question(s) →
+        {flagged.length > 0 && (
+          <button onClick={() => go('Flagged questions', flagged)} className="mt-3 text-sm font-medium text-amber-600">
+            Review {flagged.length} flagged question{flagged.length === 1 ? '' : 's'} →
           </button>
         )}
       </Card>
@@ -168,7 +172,10 @@ export default function QuizHub() {
       <Card className="space-y-4">
         <div>
           <h2 className="font-semibold">Practice exam builder</h2>
-          <p className="text-sm text-slate-500">Mix courses, systems, or specific lectures. Nothing selected = everything.</p>
+          <p className="text-sm text-slate-500">
+            Nothing selected = everything. Courses and systems combine (Anatomy + Cardiovascular = cardiovascular anatomy).
+            Picking individual lectures overrides both.
+          </p>
         </div>
 
         <div>

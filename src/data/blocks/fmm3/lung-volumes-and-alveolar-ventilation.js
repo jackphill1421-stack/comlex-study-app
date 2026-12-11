@@ -48,7 +48,7 @@ const luSvg = `
 <rect x="534" y="172" width="146" height="128" rx="6" fill="var(--fill4)" stroke="var(--line)"/>
 <text class="lu-h" x="542" y="190" text-anchor="start">Obstructive</text>
 <text class="lu-s" x="542" y="206" text-anchor="start">↑ RV, FRC, TLC</text>
-<text class="lu-s" x="542" y="220" text-anchor="start">↓ VC, FEV₁/FVC < 0.7</text>
+<text class="lu-s" x="542" y="220" text-anchor="start">↓ VC, FEV₁/FVC &lt; 0.7</text>
 <text class="lu-h" x="542" y="244" text-anchor="start">Restrictive</text>
 <text class="lu-s" x="542" y="260" text-anchor="start">↓ all volumes</text>
 <text class="lu-s" x="542" y="274" text-anchor="start">FEV₁/FVC normal</text>

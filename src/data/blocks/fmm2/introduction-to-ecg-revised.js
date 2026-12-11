@@ -67,10 +67,10 @@ const ecgSvg = `<svg viewBox="0 0 680 300" xmlns="http://www.w3.org/2000/svg" ro
 <line x1="124" y1="268" x2="284" y2="268" stroke="var(--c3)" stroke-width="2"/>
 <text class="eg-b" x="204.0" y="261" text-anchor="middle" style="fill:var(--c3)">QT interval</text>
 <text class="eg-h" x="384" y="52">Normal values (adult)</text>
-<text class="eg-v" x="384" y="71">P wave: < 0.12 s (≈ 0.08–0.11 s)</text>
+<text class="eg-v" x="384" y="71">P wave: &lt; 0.12 s (≈ 0.08–0.11 s)</text>
 <text class="eg-v" x="384" y="90">PR interval: 0.12–0.20 s (3–5 small boxes)</text>
 <text class="eg-v" x="384" y="109">QRS: ≤ 0.10 s (≤ 2.5 small boxes)</text>
-<text class="eg-v" x="384" y="128">QTc: < 0.45 s men, < 0.46 s women</text>
+<text class="eg-v" x="384" y="128">QTc: &lt; 0.45 s men, &lt; 0.46 s women</text>
 <text class="eg-v" x="384" y="147">Bazett: QTc = QT ÷ √RR (seconds)</text>
 <text class="eg-h" x="384" y="174">What each part means</text>
 <text class="eg-v" x="384" y="193">P = atrial depolarization</text>

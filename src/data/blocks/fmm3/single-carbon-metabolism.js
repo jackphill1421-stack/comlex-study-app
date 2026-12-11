@@ -43,8 +43,8 @@ const ocSvg = `<svg viewBox="0 0 680 380" xmlns="http://www.w3.org/2000/svg" rol
 <line x1="548" y1="80" x2="590" y2="146" stroke="var(--muted)" stroke-width="1.6" marker-end="url(#oc-ar)"/>
 <text class="oc-e" x="584" y="104" text-anchor="start">Ser → Gly</text>
 <line x1="556" y1="174" x2="470" y2="236" stroke="var(--muted)" stroke-width="1.6" marker-end="url(#oc-ar)"/>
-<text class="oc-k" x="432" y="196" text-anchor="start" style="fill:var(--c5)">MTHFR</text>
-<text class="oc-e" x="432" y="209" text-anchor="start">(FAD/riboflavin)</text>
+<text class="oc-k" x="448" y="198" text-anchor="start" style="fill:var(--c5)">MTHFR</text>
+<text class="oc-e" x="448" y="211" text-anchor="start">(FAD/riboflavin)</text>
 <line x1="610" y1="174" x2="610" y2="256" stroke="var(--muted)" stroke-width="1.6" marker-end="url(#oc-ar)"/>
 <text class="oc-e" x="620" y="200" text-anchor="start">dUMP→</text>
 <text class="oc-e" x="620" y="213" text-anchor="start">dTMP</text>
