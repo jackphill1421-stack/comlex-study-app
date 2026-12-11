@@ -41,6 +41,7 @@ const seriesSvg = `
 <text class="sr-n" x="335" y="298" text-anchor="middle">Metamyelocyte</text><text class="sr-s" x="335" y="311" text-anchor="middle">indent &lt; ½ width</text>
 <text class="sr-n" x="425" y="298" text-anchor="middle">Band</text><text class="sr-s" x="425" y="311" text-anchor="middle">indent &gt; ½ width</text>
 <text class="sr-n" x="515" y="298" text-anchor="middle">Segmented</text><text class="sr-s" x="515" y="311" text-anchor="middle">2–5 lobes</text>
+</g>
 <text class="sr-s" x="290" y="210" text-anchor="middle">← mitotic | post-mitotic →</text>
 <line x1="290" y1="214" x2="290" y2="330" stroke="var(--line)" stroke-dasharray="3 3"/>
 </svg>`

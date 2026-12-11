@@ -701,7 +701,7 @@ export default {
         'A 23-year-old pitcher has deep right shoulder pain after a doubleheader. DTRs are 2/4 throughout except the right biceps at 1/4, and he has right biceps weakness. Before further workup, which statement about OMT is most appropriate?',
       choices: [
         { text: 'Direct HVLA to the cervical spine is the best first treatment', why: 'Forceful direct technique is avoided with an unexplained neuro deficit.' },
-        { text: 'Gentle indirect techniques are appropriate; avoid forceful direct techniques until the deficit is explained', why: 'Most consistent with standard teaching.' },
+        { text: 'Gentle indirect techniques are appropriate; avoid forceful direct techniques until the deficit is explained', why: 'Correct. Most consistent with standard teaching.' },
         { text: 'Spencer stage 6 to test stability', why: 'High dislocation risk and doesn\'t address the deficit.' },
         { text: 'Reflex changes are irrelevant to OMT choice', why: 'They signal a root lesion.' },
         { text: 'Muscle energy with maximal force', why: 'Force is never maximal in MET.' },

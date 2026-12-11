@@ -17,6 +17,8 @@ export default function Analytics() {
   if (!bank) return <Spinner />
 
   const qs = bank.questions
+  // Review counts follow the Hide-OMM setting, like the Quiz Hub; mastery always uses everything.
+  const reviewable = s.settings.hideOmm ? qs.filter((q) => !q.omm) : qs
   const answered = qs.filter((q) => s.answers[q.qid])
   const totalAttempts = Object.values(s.answers).reduce((n, a) => n + a.attempts, 0)
   const totalCorrect = Object.values(s.answers).reduce((n, a) => n + a.correct, 0)
@@ -25,7 +27,7 @@ export default function Analytics() {
 
   const forecast = Array.from({ length: 7 }, (_, i) => {
     const d = addDays(today, i)
-    const n = qs.filter((q) => {
+    const n = reviewable.filter((q) => {
       const c = s.srs[q.qid]
       if (!c) return false
       return i === 0 ? c.due <= d : c.due === d
@@ -34,7 +36,7 @@ export default function Analytics() {
   })
   const maxF = Math.max(1, ...forecast.map((f) => f.n))
 
-  const missed = qs.filter((q) => s.answers[q.qid]?.lastCorrect === false)
+  const missed = reviewable.filter((q) => s.answers[q.qid]?.lastCorrect === false)
   const byBlock = (ids) => qs.filter((q) => ids.includes(q.blockId)).map((q) => q.qid)
 
   const courseRows = COURSES.map((c) => {
@@ -124,7 +126,8 @@ export default function Analytics() {
                   await navigator.clipboard.writeText(`Issues to fix in the study app:\n${reportText}`)
                   setMsg('Copied — paste it to Claude.')
                 } catch {
-                  downloadText('reported-issues.txt', reportText, 'text/plain')
+                  downloadText('reported-issues.txt', `Issues to fix in the study app:\n${reportText}`, 'text/plain')
+                  setMsg('Clipboard unavailable — saved as reported-issues.txt instead.')
                 }
               }}
               className="w-full rounded-xl bg-slate-900 py-2.5 text-sm font-semibold text-white dark:bg-slate-700"

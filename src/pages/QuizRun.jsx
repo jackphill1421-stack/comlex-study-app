@@ -44,8 +44,13 @@ function Session({ config }) {
   const [hlMode, setHlMode] = useState(false)
   const [phase, setPhase] = useState('question') // question | review | results
   const [confirmQuit, setConfirmQuit] = useState(false)
-  const [left, setLeft] = useState(questions.length * SECONDS_PER_Q)
-  const [elapsed, setElapsed] = useState(0)
+  // The clock runs on wall time, so it keeps counting while the phone is locked or the app
+  // is in the background (an interval alone pauses there and would give free time).
+  const t0 = useRef(Date.now())
+  const [now, setNow] = useState(() => Date.now())
+  const [frozenAt, setFrozenAt] = useState(null)
+  const elapsed = Math.floor(((frozenAt ?? now) - t0.current) / 1000)
+  const left = questions.length * SECONDS_PER_Q - elapsed
   const recorded = useRef(new Set())
 
   const q = questions[idx]
@@ -53,17 +58,19 @@ function Session({ config }) {
 
   useEffect(() => {
     if (phase === 'results') return
-    const t = setInterval(() => {
-      setElapsed((e) => e + 1)
-      if (timed) setLeft((l) => l - 1)
-    }, 1000)
-    return () => clearInterval(t)
-  }, [phase, timed])
+    const tick = () => setNow(Date.now())
+    const t = setInterval(tick, 500)
+    document.addEventListener('visibilitychange', tick)
+    return () => {
+      clearInterval(t)
+      document.removeEventListener('visibilitychange', tick)
+    }
+  }, [phase])
 
   useEffect(() => {
     if (timed && left <= 0 && phase !== 'results') finish()
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [left])
+  }, [left <= 0])
 
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -83,6 +90,7 @@ function Session({ config }) {
 
   function finish() {
     if (timed) questions.forEach((x) => record(x, picks[x.qid]))
+    setFrozenAt(Date.now())
     setPhase('results')
   }
 
@@ -93,7 +101,8 @@ function Session({ config }) {
     })
 
   if (phase === 'results') {
-    return <Results questions={timed ? questions : questions.filter((x) => revealed[x.qid])} picks={picks} timed={timed} elapsed={elapsed} title={title} navigate={navigate} />
+    const used = timed ? Math.min(elapsed, questions.length * SECONDS_PER_Q) : elapsed
+    return <Results questions={timed ? questions : questions.filter((x) => revealed[x.qid])} picks={picks} timed={timed} elapsed={used} title={title} navigate={navigate} />
   }
 
   const answeredCount = questions.filter((x) => picks[x.qid] != null).length

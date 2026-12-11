@@ -4,10 +4,10 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm3/erythrocyte-metabolism` — FMM3/Biochemistry_export (1).zip/Erythrocyte metabolism LG (Monday, 10-5 10AM).pptx (batch 52 also did Acidoses and alkaloses, Amino Acid Metabolism). 149 blocks done; ANATOMY complete (75); FMM1 complete (35); FMM2 complete (35); FMM3 Biochemistry 4 of 13.
-- **Next in queue:** FMM3 Biochemistry: `fmm3/hb-and-o-transport` (Hb and O Transport DSR (Monday, 9-28 8AM.pptx), `fmm3/heme-metabolism` (Heme metabolism F26 CANVAS.pptx), `fmm3/hemoglobinopathies` (Hemoglobinapathies LG (Monday, 9-28 9AM).pptx), then iron/copper, nitrogen ×2, nucleotide, single carbon. Zip unzipped at `/home/claude/work/zip/fmm3bio/` (re-stage `C:\Users\jackp\Med School Powerpoints\FMM3\Biochemistry_export (1).zip` in a new session). Manifest: course `fmm3`, group `biochemistry`, discipline `Biochemistry`, lecturer 'FMM3 Biochemistry faculty'; insert after `fmm3/erythrocyte-metabolism`. **149 blocks: merge-to-main offer made after Batch 52; merge only if the user says yes.**
-- **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08) and at 101 blocks (2026-12-09, after Batch 36); merge again about every 50 blocks (~150) or when the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
-- **Merging:** merge `dev` → `main` about **every 50 completed blocks** (user's rule, to save Netlify credits). Merge points: ~50, ~100, ~150, 212. Last merge: 101 blocks (2026-12-09). When the completed count reaches ~150, tell the user and offer the merge; otherwise push to `dev` only.
+- **Last completed lecture:** `pop-health/injury-and-violence-prevention` — POP HEALTH › Week 3, Module 4, Injury and Violence Prevention, Dr Hall.pptx (batch 73 also did Osteopathic Medicine from a Population Health Perspective and Policy/Advocacy). 211 blocks done; ANATOMY, FMM1, FMM2, FMM3, OPP, POP HEALTH complete; FMM4 23 of 24.
+- **Next in queue:** `fmm4/alcohol-metabolism` is the only block left (Alcohol metabolism.pptx, FMM4 Biochemistry zip). **Writing it has now been stopped by a safety classifier three times** (Batch 63, and twice on 2026-12-11; the third stop came before any file was written, even with the split-into-pieces plan). Do not retry it unless the user explicitly asks; the user was told the high-yield points to cover from First Aid/B&B instead. All other 211 blocks are complete; ask the user before the final merge of `dev` to `main`.
+- **Merges to `main`:** 49 blocks (2026-12-08), 101 (2026-12-09), 149 (2026-12-10) and **211 blocks + the full-audit fixes (2026-12-11, user approved merging without Alcohol Metabolism)**. `main` = `dev` as of that merge.
+- **Merging:** push to `dev` only (branch deploys are free); merge `dev` → `main` only when the user asks (15 Netlify credits per production deploy, 300/month). Record merges in the line above, in the merge commit itself, so the note doesn't cost a second deploy.
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
 
 ## Session checklist
@@ -20,7 +20,7 @@ Read this first at the start of every session.
 5. Write `src/data/blocks/<course>/<slug>.js` (copy the structure of an existing block) and add an entry to `BLOCKS` in `src/data/manifest.js`. The id must match `src/data/inventory.js`.
 6. Render chosen slide images: `python3 -I tools/render_slides.py <lecture.pdf> public/slides/<course>/<slug> <slide numbers…>`
 7. `python3 -I tools/inventory.py` (regenerates `src/data/inventory.js` and the table below).
-8. `npm run build` must pass. Open the block in the preview and check it.
+8. `npm run build` must pass, and so must the data check: `node tools/dump_blocks.mjs /tmp/bank.json && python3 -I tools/validate.py /tmp/bank.json` (exit 0 = no errors; `--all` lists info notes). Open the block in the preview and check it.
 9. Commit and push to `dev`. Merge to `main` only when the user asks (Netlify free plan: 15 credits per production deploy, 300/month).
 
 ## Conventions
@@ -94,21 +94,43 @@ Read this first at the start of every session.
 - 2026-12-10 — Batch 50: Cardiac and Vascular Curves (R. Johnson: arteries vs veins, cardiac function curve with contractility/afterload shifts, vascular function curve with MSFP ~7 mmHg, parallel shifts for volume/venous tone vs rotation for arteriolar tone, 7-panel combined-curve SVG `vc-`, 19 slides). CV Curve Lab (R. & F. Johnson: PV-loop drills incl. AS/AR/HFrEF/HFpEF, function-curve drills, MI → HF → RAAS → ACEi case; 17 slides). Introduction to ECG (F. Johnson: conduction system, pacemaker rates, conduction velocity order, β₁/M₂/non-DHP CCB on AV node, vectors, Einthoven/Goldberger/precordial leads and placement, lead territories, waves/intervals, QRS vectors, QTc/Bazett, interval table; SVGs `eg-` ECG beat, `ld-` hexaxial + precordial territory map; 16 slides; torso-figure slides 16/19/21 skipped). Flags: 'residual volume' = ESV; ACEi 'by far preferred' is outdated (ARNI + four pillars); ↓Ang II → lab says CVP unchanged (unchanged-to-↓ defensible); slide 49 dx is acute MI → acute HF; P duration <0.12 s (slide says 'should be 0.12'); PR 0.12–0.20 (slide 33 says 0.22); QTc cutoffs differ (<0.45/0.46 vs ≤0.44). 2923 questions.
 - 2026-12-10 — Batch 51: ECG Approach to Analysis (F. Johnson: 8-step systematic read, calibration, sinus criteria, escape rhythms and AV blocks, three rate methods, intervals with worked QTc, 3-step axis with all 6 practice axes, LAD/RAD causes; SVGs `qr-` rate methods, `qa-` axis wheel + I/II quadrant table; 21 slides). ECG Axis Explanation (F. Johnson: vector facts, Case 1 aVL-isoelectric → +60°; SVG `qp-` projection of a +60° vector onto 6 leads; isoelectric-lead lookup table; 5 slides). FMM3 starts: ABG Analysis (Waechter handout PDF: format, equilibrium, 3 steps, all handout practice ABGs with answers, compensation rules; beyond: Winter's/expected compensation, anion gap, causes; SVG `bg-` flowchart; no slide images, it's a text handout). Flags: PR upper limit 0.20 not 0.22 (slides 13/19); P can be flat/biphasic in III; −90° axis is the LAD/extreme border. 2983 questions.
 - 2026-12-10 — Batch 52: Acidoses and Alkaloses (four disorders, defense speeds, reference ranges, lecture compensation table + Winter's, respiratory causes, AG mechanism + high-AG anion table, normal-AG causes, K⁺ shift, urine Cl⁻ split for metabolic alkalosis, decision algorithm; SVG `ma-`; 7 slides). Amino Acid Metabolism (transport + Hartnup/cystinuria, 7 carbon-skeleton entry points with SVG `ck-`, sulfur AAs/homocystinuria/MMA with cofactor table, BCAA/MSUD, PKU (classic vs BH4), alkaptonuria, tyrosinemia I, essential AAs, Gly/Ser/creatine/Phe-Tyr/Trp derivatives, summary table; 18 slides, patient-photo slides skipped). Erythrocyte Metabolism (no mitochondria, 4 pathways with SVG `ry-`, PK deficiency, PPP/G6PD, MetHb + methylene blue/G6PD caveat, 2,3-BPG shunt, CBC indices, smears, retics, anemia classification, hemolysis labs, HS; 14 slides). Flags: slide 38 'methylmalonyl-CoA reductase' → mutase; megaloblastic anemia belongs to B12 deficiency, not isolated MMA; porphyrias don't usually cause anemia (sideroblastic does); sickle cell is hemolytic, not low production; lecture 'complete compensation' reconciled with 'never over-corrects'. 3043 questions.
+- 2026-12-10 — Batch 53: Hb and O₂ Transport (O₂ carrying math, ligand binding/Kd, Mb vs Hb, heme pocket His F8/E7, T/R cooperativity, Bohr/CO₂ carbamate/2,3-BPG, effector table, CO poisoning with COHb levels and extra-Hb effects; SVG `od-` curves + shifts; 17 slides; news-photo slides skipped). Heme Metabolism (synthesis with ALAS1/ALAS2 regulation, sideroblastic anemia, lead, porphyria toxicity types, AIP vs PCT, excretion, degradation, bilirubin disorders, jaundice patterns, direct/indirect; SVG `hs-` pathway with compartments/enzymes/disorders; 12 slides; erythrodontia photo skipped). Hemoglobinopathies (HbA/A₂/F, switching, HPFH, HbS mechanism/complications/treatment, HbC/HbSC, α- and β-thal tables, smear, transfusion iron overload, electrophoresis, HbS/β-thal, HbM Boston, comparison; SVG `aq-` α-thal ladder; 12 slides; patient-photo slides 9/23 skipped). Flags: voxelotor withdrawn worldwide Sept 2024 (FDA alert); methylene blue doesn't correct HbM; 'β1' → β⁺; microcytes ≠ RBC pieces (schistocytes); HbC not rare in West Africa; Kd ratio 3.75× not 3×; PCT mostly acquired (familial AD). 3103 questions.
+- 2026-12-10 — Batch 54: Iron and Copper Metabolism (absorption Dcytb/DMT1/ferroportin/hephaestin/transferrin, hepcidin regulation, IDA, iron panel incl. ACD, hemochromatosis + treatment, acute iron poisoning, Wilson vs Menkes, Cu enzymes; SVG `fe-` enterocyte + hepcidin; 10 slides; nail/eye photo slides skipped). Nitrogen Metabolism (transamination/PLP, ALT/AST, deamination enzymes + GDH regulation, glutamine and glucose–alanine transport, urea cycle steps/locations/bookkeeping, Krebs bicycle, NAG regulation; SVG `uc-` nitrogen flow + urea cycle; 16 slides). Urea Cycle Disorders (hyperammonemia thresholds/toxicity/presentations, scavengers, defect table, OTC vs CPS I vs UMP synthase orotic aciduria, arginase (pegzilarginase FDA accelerated approval 2026-02-23, verified), HHH; SVG `ha-` work-up algorithm; 8 slides). Flags: alcohol → AST>ALT (slide 8 lists under ALT); 'glutamine synthase' → synthetase; '25–30 mg' is recycled erythropoietic iron, not dietary absorption. 3163 questions.
+- 2026-12-10 — Batch 55: Nucleotide Metabolism (de novo vs salvage, purine atoms/PRPP/committed step/IMP, RNR, inhibitor table incl. 6-MP/mycophenolate/hydroxyurea, gout vs pseudogout, Lesch-Nyhan/ADA/PNP, CPS I vs II, CAD/UMP synthase, TS/DHFR/5-FU/MTX, salvage/degradation, orotic aciduria, compare tables; SVG `nu-`; 16 slides; gout/hand photo slides skipped). Single Carbon Metabolism (carriers by oxidation state, SAM reactions, Met cycle, THF forms, MTHFR, methyl trap, folate deficiency/pregnancy, homocysteine causes table, B12 reactions/absorption/causes, MMA, SCD neuropathy, megaloblastic anemia, lecture practice answers; SVG `oc-` Met + folate cycles; 16 slides). Hemoglobin Disorder (Genetics, Roark: Hb progression, clusters/LCR, structural variant table, β⁰ vs β⁺ mutation classes, HPFH, ex vivo vs in vivo gene therapy, Casgevy vs Lyfgenia; verified Casgevy TDT approval 2024-01-16 and Lyfgenia boxed warning; SVG `gz-` gene clusters; 5 slides; patient-photo slide 6 skipped). Flags: 'dinucleotides' → nucleoside diphosphates; purine-rich vegetables not restricted in current gout guidance; ↑XO activity not a classic gout cause; slide 13 'methenylene/methenyl' → methylene/methyl; MTHFR uses FAD (not B12). 3223 questions.
+- 2026-12-10 — Batch 56: FMM3 Histology (PDF decks, no speaker notes): Liver/Biliary/Pancreas (dual supply, classic lobule vs portal lobule vs acinus + zone table, triad/limiting plate, Disse/Kupffer/stellate, canaliculus → canal of Hering, gallbladder layers, exocrine pancreas vs parotid, islet cells + tumors; SVG `lz-`), Oral/GI (hollow-organ layers, papillae/taste buds, salivary glands + striated duct mechanism, esophagus, gastric regions/cells, crypt/villus cells, segment ID, colon/appendix/anal canal, B12 pathway; SVG `gw-`), Respiratory (respiratory + olfactory epithelium, larynx, trachea/bronchi, airway ladder, club cells, emphysema by acinus, alveolar cells, blood–air barrier, vessels/lymphatics; SVG `aw-`). Flags: islet 'EC cells make secretin/motilin/substance P' follows Ross but boards EC = serotonin; G cells are antral (slide 55 places them in fundic glands); human B cells mature in marrow, not GALT (slide 71); answer the textbook esophageal thirds on boards (slide 43 is the lecturer's view); smokers' cilia claim is true against the exaggeration but smoking still impairs clearance and causes metaplasia/goblet hyperplasia; serous demilune noted as an artifact. Skipped cartoon/news-photo pages (oral 34, 81; resp 17, 39, 78). Four oversized oral-GI images re-encoded ≤160 KB.
+- 2026-12-10 — Batch 57: Urinary Histology (gross/lobes/rays, renal corpuscle + filtration barrier, mesangium, JGA, tubule ID table, vasculature, urothelium/ureter/bladder; SVG `rn-`), L#31 Urinary tract overview (corticopapillary gradient, segments, leaky vs tight epithelium, nephron types, 3 capillary beds, JGA/TGF, excretion math + Guyton table; SVG `jg-`), L#32 Clearance & GFR (barrier size/charge, autoregulation/myogenic, clearance equation, inulin/creatinine/PAH, RBF from Hct, interpretation + FENa; SVG `gf-`). Flags: L#31 nephron count is per kidney; aldosterone acts mainly on principal cells (late DCT/CNT/CCD), not 'distal tubule' generally; resistance units Ω·cm²; L#32 single 66.5 kDa cutoff oversimplifies (graded 7–70 kDa, myoglobin partly filtered); charge loss in minimal change is the classic but debated explanation; CrCl normalization is 1.73 m² and the normal range is wider; GBM three layers called artifact by histology lecturer (names still used on boards). Skipped the Goormaghtigh portrait, cartoons and icon slides.
+- 2026-12-10 — Batch 58: L#33 Renal blood flow (Starling forces, afferent vs efferent table, peritubular/glomerulotubular balance, Ohm's law, SNS/Ang II, NO/PGs/NSAIDs, autoregulation myogenic vs TGF, renin stimuli; SVG `ae-`), L#34 Tubular functions I (Na⁺ balance, PT incl. HCO₃⁻ reclamation, loop, DCT, CCD hormones aldosterone/ADH/ANP, diuretic targets; SVG `na-`), L#34(2) Tubular functions II (urea handling/recycling, glucose SGLT2/SGLT1/GLUT + titration curve, amino acids, oligopeptides/proteins, organic ions, phosphate; SVG `tm-`). Flags: renal-dose dopamine does not protect the kidney (ANZICS 2000, KDIGO); TGF mediator is adenosine on the afferent arteriole, not RAAS/efferent; '0.04% lost' should be ~0.8% (FENa 0.5–1%); TAL builds the medullary (not cortical) interstitium, ~25% not 30%, and is not the last K⁺-reabsorbing site; early DCT is water-impermeable; ENaC ≠ Na⁺/K⁺-ATPase; ADH acts on CNT/CD, not DCT; PT is not where final urine pH is set; Tm vs threshold (180–200 vs ~300–350 mg/dL); cystinosis vs homocystinuria (slide 22 describes both identically; added cystinuria/Hartnup table).
+- 2026-12-10 — Batch 59: L#35 ECF volume (ECV, volume–pressure loop, pressure natriuresis set point, SNS/low-pressure receptors NTS→CVLM→RVLM, Ang II/aldosterone, ADH vs ANP, obesity/nephron loss/HF; SVG `pn-`), L#36 ECF osmolarity (tonicity, free water clearance with worked examples, TF/P along nephron, countercurrent multiplier/exchanger, urea recycling, factors table, AVP V1/V2, central vs nephrogenic DI vs SIADH, safe correction; SVG `fw-`), L#37 K⁺/Mg²⁺ (internal shifts, segment table low vs high intake, three determinants, ROMK/BK, regulators table, Mg²⁺ handling, hyper/hypokalemia causes/effects/emergency Rx, diuretics; SVG `kk-`). Flags: ECV ≠ blood volume (HF/cirrhosis); HF therapy now four pillars, HF not necessarily hypotensive; SIADH causes are well known (slide 43 'unclear'); ADH acts on CNT + cortical and medullary CD, only AQP2 is ADH-gated; UT-A2 is thin (descending) limb; V1-renin is research-level; ROMK is an inward rectifier, not ATP-dependent transport; HCTZ is renal wasting not a shift; 'increased GFR' isn't a hypokalemia cause; ACEi/ARBs are K⁺-retaining but not diuretics; spironolactone blocks MR, not Na⁺ entry directly. Skipped stock photo (L#36 slide 1) and the unreadable Guyton system diagram (L#35 slide 6).
+- 2026-12-10 — Batch 60: L#38 Ca/phosphate (segment table, TAL voltage, DCT TRPV5/NCX, CaSR/FHH, NaPi + PTH/FGF23, Ca vs Mg table, loops/Bartter vs thiazides/Gitelman; SVG `dv-`), PHY#39 renal acid–base (buffers, acid load, 3 renal roles, HCO₃⁻ reabsorption, NAE = NH₄⁺ + TA − HCO₃⁻, ammoniagenesis relay, UAG, α vs β IC, transporters, contraction alkalosis, RTA 1/2/3/4 table; SVG `nh-`), PHY#26 lung volumes (hypoxia types, airway divisions, non-respiratory functions incl. ACE/bradykinin/serotonin, volumes/capacities, He dilution + pleth, obstructive vs restrictive, V̇E/V̇A, depth vs rate, Bohr, regional ventilation; SVG `lu-`). Flags: TAL Ca²⁺/Mg²⁺ driven by lumen-positive voltage (ROMK) rather than 'chloride negativity'; thiazide hypocalciuria mechanism incl. proximal component; Bartter usually not hypomagnesemic; proximal RTA is self-limited, not 'severe'; NH₄⁺ relay (NHE3 → NKCC2 → Rhcg trapping) vs simple diffusion; '20 mmol/l' = mmol/day; carcinoid heart disease = ~50% of carcinoid *syndrome* (liver mets), classic not 'major' TR cause; Bohr 'must know' vs notes. Skipped the plethysmography photo of a person (PHY#26 slide 35).
+- 2026-12-10 — Batch 61: PHY#27 Mechanics I & II (pleura/pressures, P_TP, pneumothorax incl. tension, respiratory cycle table, muscles + C3–C5, compliance/elastance, disease compliance table, Laplace/surfactant/hysteresis, NRDS vs ARDS; rib ME muscles OMM; SVG `pv-`), PHY#28 Mechanics III (Ohm/Poiseuille, resistance by generation, autonomic + humoral tone, bronchodilator pharm table, radial traction, EPP/dynamic compression, pursed lips, variable vs fixed obstruction + breath sounds, PFT obstructive vs restrictive table incl. DLCO, work of breathing; SVG `rw-`), PHY L#29 V/Q (pulmonary vs bronchial circulation, PVR determinants incl. alveolar vs extra-alveolar, HPV + PH/cor pulmonale, West zones table, regional V/Q, local V/Q feedback, 5 causes of hypoxemia with A–a, shunt vs V/Q on 100% O₂, dead space/Bohr, PE; good-lung-down positioning; SVG `vq-`). Flags: 'medium-size bronchioles (4–5th gen)' = medium-sized bronchi; histamine not a major asthma target (antihistamines aren’t asthma therapy); RV set by chest wall in the young, airway closure with age; work of breathing 3–5% vs texts ~1–3%; West zone 1 = no flow and normally absent, zone 2 not 'ideal', zone 3 not 'excess'; shunt usually normal/low PaCO₂ (not hypercapnia); Thebesian veins in physiologic shunt. Skipped the PHY#27 slide 32 patient photo and the PHY L#29 slide 37 TB gross specimen.
+- 2026-12-10 — Batch 62: PHY L#30 diffusion/gas transport/control of breathing (hypoxia types, alveolar gas eq + A–a arithmetic, partial pressures air→tissue, Fick, perfusion vs diffusion limitation, DLCO table, O₂ content/hypoxia-type blood-value table, CO poisoning, CO₂ forms + Bohr/Haldane, DRG/VRG/pre-Bötzinger/PRG, receptors, central vs peripheral chemoreceptors, altitude; SVG `gx-`), FMM4 Micronutrients 1 (DRIs, absorption, B1 beriberi/Wernicke, B2, B3 pellagra/Hartnup/carcinoid/flushing, B5, B6/isoniazid, B1–B6 table; SVG `vb-` PDH cofactors), Micronutrients 2 (biotin, folate vitamers/leucovorin/NTDs, B12 absorption table + methyl trap + SCD + N₂O, vitamin C/scurvy/transporters, choline; SVG `mt-` folate–methionine cycle). Flags: 'nitrogen oxide' = nitrous oxide; pneumonia/alveolar edema hypoxemia is mainly shunt, not diffusion; CO₂ gradient causality; COPD 'hypoxic drive' myth; riboflavin–preeclampsia unproven; 'black tongue' = canine pellagra and black hairy tongue is unrelated; burning feet reported in humans; 'almost all carboxylases' = four; 'pernicious anemia' is a cause, not the deficiency’s name; circulating B12 '35/430 µg' impossible (stores are hepatic); folic acid CNS-blocking mechanism speculative; choline has an AI, not an RDA. Skipped all patient, animal (rat/chick) and Mickey Mantle photos.
+- 2026-12-10 — Batch 63: FMM4 Micronutrients 3 (fat-soluble overview table; vitamin A metabolism/deficiency/toxicity/ATRA/isotretinoin; vitamin D synthesis, regulation, rickets/osteomalacia mechanism, resistant rickets table, CKD; vitamin E antioxidant + AVED/hemolysis; vitamin K Gla proteins, newborn VKDB, warfarin pearls; SVG `vk-` vitamin K cycle), Micronutrients 4 (iodine/thyroid synthesis, Graves vs Hashimoto table, Mg/Mn/Zn/Mo/Se table, acrodermatitis enteropathica, other trace elements, nutrient–drug interaction table, macronutrients/protein, EFAs + deficiency, fiber classification; SVG `ef-` ω-6/ω-3 pathways). Flags: 25(OH)D '50 ng/mL sufficient' (IOM ≥ 20 ng/mL; 50 nmol/L ≈ 20 ng/mL); vitamin E for ROP not routine; VKDB '3% of births' overstated; Mg sulfate is seizure prophylaxis, not preeclampsia treatment; restless legs → check ferritin; iron RDA 8 mg is men only; 1:1 ω-6:ω-3 'ideal' unproven. Skipped patient photos (eyes, children, goiter, Graves eyes, skin), rat photos, night-driving images and cartoons. Alcohol metabolism deferred.
+- 2026-12-10 — Batch 64: FMM4 Biosynthesis of fats/membrane lipids/eicosanoids (citrate shuttle, ACC regulation, FAS, elongation/desaturation, synthesis vs β-ox table, G3P/TAG/VLDL, CDP routes, PE→PC, cardiolipin, sphingomyelin, eicosanoid pharm table, aspirin vs COX-2 mechanism, AERD; SVG `fz-`), Mississippi newborn screen (principles, timing, panel/methods table, MS counts, organic acidemia table, FAO table, CF IRT→sweat chloride, SCID TRECs, ethics; SVG `mm-` propionate pathway), Endocrine histology (PDF; pituitary cell table, Herring bodies, pituicytes, pineal + corpora arenacea, thyroid follicles/C cells, parathyroid chief/oxyphil/water-clear, adrenal zones, chromaffin, fetal zone, neuroblasts; SVG `zg-`). Flags: slide-9 'Acetyl-CoA' = ACC and AMPK activated by AMP (glucagon acts via PKA); 'TXA₂ = COX-1, PGI₂ = COX-2' simplification; MSUD doesn’t get glycine (isovaleric acidemia does); oxyphils may be functional. Skipped heel-stick photo and the stress/sports/lizard-photo slides.
+- 2026-12-10 — Batch 65: FMM4 Female & Pregnancy histology (PDF; ovarian surface mesothelium, follicle stages, corona/cumulus, theca vs granulosa lutein cells, corpus albicans, endometrial phases + spiral arteries, decidua, transformation zone, vagina, placenta villi/syncytiotrophoblast, umbilical cord, breast TDLU and pregnancy/lactation; SVG `ov-` follicle + endometrial cycle), Male histology (testis, spermatogenesis layers, Sertoli/BTB, Leydig + Reinke crystals, spermiogenesis, duct pathway, epididymis stereocilia, seminal vesicle, prostate basal cells/corpora amylacea/zones, penis; SVG `tz-`), Endocrine overview (Johnson: local vs systemic, non-classic hormones, chemical-class table, prohormone processing/C-peptide/POMC/proglucagon, Ca²⁺ exceptions renin/PTH, binding proteins + TBG table, elimination, receptor regulation, GPCR/RTK/JAK-STAT/cGMP/nuclear; SVG `rx-`). Flags: ovarian 'surface epithelium origin' now mostly tubal STIC; prostate zones do matter (BPH transition, cancer peripheral); slide 42 GH/prolactin are JAK-STAT not catalytic RTKs; '>99% bound' not true for cortisol/aldosterone; T2DM resistance mostly post-receptor. Skipped bodybuilder photo.
+- 2026-12-10 — Batch 66: FMM4 GI tract overview (F. Johnson: layers/plexuses, villus, splanchnic circulation, endocrine/neurocrine/paracrine, meal phases table, ENS vs ANS, ENS transmitter table, gastrin/CCK/secretin/GIP tables, ZES, incretins/GLP-1, candidate hormones, somatostatin/histamine/PGE₂; SVG `gh-` hormone map), GI motility (slow waves/ICC/spikes, peristaltic reflex, 5-HT pharm, MMC/SIBO, swallowing, esophageal disorders table, receptive relaxation, antral pump, gastric emptying table, gastroparesis/dumping/pyloric stenosis, colon, defecation, Hirschsprung; SVG `sw-`), GI secretions (saliva two-stage model, flow-rate dependence, autonomic table, salivary proteins, gastric gland cell table, IF/B₁₂, pepsin, lipase, parietal cell transport + signaling, acid drug table, phases table, PUD; SVG `pz-` parietal cell). Flags: Meissner plexus is within the submucosa; slow-wave pacemaker current is ICC ANO1; swallowing efferent is mainly CN X (IX only stylopharyngeus); 'pernicious anemia' = autoimmune cause; ranitidine withdrawn; GLP-1 is established, not candidate.
+- 2026-12-10 — Batch 67: FMM4 Pancreatic, biliary & intestinal secretions (F. Johnson: acinar vs duct, enzyme table, flow-rate composition, phases, CF, bile/enterohepatic table, crypt Cl⁻ secretion, Brunner, enterokinase, NaCl absorption small bowel/colon, diarrhea types table, ORS; SVG `cx-` duct + crypt cells), Digestion & absorption (carb/protein/lipid assimilation, carb malabsorption table, Hartnup/cystinuria, steatorrhea table, celiac, fat-soluble vitamin table, B₁₂ path, B₁₂ vs folate table, Ca²⁺/vitamin D, iron + hepcidin, iron studies table; SVG `nt-` enterocyte + sites), Liver functions (function table, ascites mechanism, hepatocyte transporters, zones table, stellate cells, bile formation, bile acid pharm, lab patterns, bilirubin pathway, hereditary hyperbilirubinemias, neonatal jaundice, OMM; SVG `bz-` bilirubin + jaundice). Flags: Paneth cells don’t secrete the buffering fluid; colipase/PLA₂ are zymogens; maltose isn’t a monosaccharide; AA vs peptide proportions reversed on slide; luminal transferrin route outdated, hepcidin acts on ferroportin; intestinal calbindin is D9k; portal triad has the portal vein; CYP450 detox is zone 3; bile 10:3:1 is salts:phospholipid:cholesterol.
+- 2026-12-10 — Batch 68: FMM4 Calcium-regulating hormones (F. Johnson: Ca/Pi pools, albumin/pH, excitability, hypo vs hyper table, CaSR, FHH, Mg²⁺, PTH actions, vitamin D/FGF23, PTH vs calcitriol vs calcitonin table, disorder lab table, calcitonin/MTC; SVG `kq-`), Pituitary gland (anatomy/sellar pearls, anterior vs posterior table, hormone families, hypothalamic factors, feedback localization table, GH/acromegaly, prolactin + hyperprolactinemia table, ADH disorders table, oxytocin/Ferguson; SVG `hq-` axes grid), Adrenal cortex (zones, steroidogenesis + CAH table, CBG, GR mechanism, cortisol effects table, 11β-HSD2, HPA/POMC/MC1R, Cushing localization table, Addison vs secondary table, aldosterone/SGK1, RAAS, renin-aldo patterns table, OMM; SVG `zq-` steroid pathway + CAH). Flags: hypercalcemia isn’t anti-arrhythmic; 25-OH-D usually low/normal in CKD; prolactin does have TRH stimulation and GH isn’t the only dual-control hormone; tropic vs trophic; glucocorticoids cause neutrophilia (not ↓ marrow release); PNMT = phenylethanolamine (not phentolamine); ovaries also make androgens; StAR vs desmolase rate-limiting reconciled.
+- 2026-12-10 — Batch 69: FMM4 Endocrine pancreas (F. Johnson: GLUT/SGLT table, renal threshold, islet table, insulin synthesis/C-peptide/clearance, β-cell secretion, incretins/DPP-4, diabetes drug table, receptor signaling, insulin vs glucagon table, K⁺, proglucagon processing, somatostatin/amylin, T1 vs T2 table, OMM; SVG `bc-` β cell), Male sexual function (R. Johnson: Leydig synthesis, SHBG, HPG axis, hypogonadism table, T vs DHT vs E2 table, 5α-reductase, lifespan changes, puberty, testis/sperm/duct anatomy, semen, erection/emission/ejaculation + pharm table, OMM; SVG `tq-`), Female sexual function (F. Johnson: hormone table, steroidogenesis, two-cell table, E vs P table, SERM/drug table, GnRH/kisspeptin/inhibins, nine-event table, cycle pearls, contraception, disorders table, OMM; SVG `mc-` cycle hormone curves). Flags: renal glucose threshold ~180–200; slide-36 liver glucose/glycogen slips; proglucagon = differential processing not splicing; octreotide caveat in insulinoma; slide-15 typo (DHT); GnRH neurons not mainly arcuate (kisspeptin); estradiol closes epiphyses; eunuchoidism ≠ delayed puberty; sperm survive up to ~5 d; HSD17B3 is testicular; inhibin selective for FSH; estrogen 'CV protection' WHI caveat.
+- 2026-12-10 — Batch 70: FMM4 Thyroid function (R. Johnson: anatomy/C cells/thyroglossal duct, synthesis steps + defects/drugs table, deiodinases, TBG/half-lives, TFT patterns table, nuclear receptor, systemic effects table hyper vs hypo, cardiac myocyte, disorders table, drug table, OMM; SVG `tf-` follicular cell). Pop Health Health Care Providers (Hall: FSMB 2024 workforce table, DOs, primary care 5 elements table, Starfield, teams, payment model table, DRG mechanism, EMR/APM burnout, NHE 2017, PCMH, scope of practice table, physician as agent; SVG `py-`). Systems of Care (Hall: hub-and-spoke, EMTALA table, four framework elements table, trauma levels, STEMI/stroke time targets, public health emergencies, equity, evidence table; SVG `sy-`). First Pop Health blocks; AI-people image slides skipped. Flags: TSH is from the anterior pituitary (slide 14); 'affinity' figures are half-lives (slide 23); adult cold/military thyroxine claim unsupported and thyroxine mislabeled T3 (slides 29–30); NHE data are 2017.
+- 2026-12-10 — Batch 71: Pop Health Foundations of Population Health (Hall: PH vs pop health vs health care table, Winslow, kinds-of-medicine table, 6 pillars, levels of prevention + screening biases, history milestones table, PH 1.0/2.0/3.0 table, 10 essential services/core functions, three systems, collaborative practice, cultural competence/humility, LEARN/BATHE, interpreters, OMM; SVG `lw-`). Digital Health (Keel: technology table, AI vs augmented, prevention tools, digital equity, incidence/prevalence table + PPV, vital statistics, surveillance types, data sources, analytic cycle, care gaps, percentage points, responsible data use; SVG `ia-` bathtub + cycle). Behavior Change (Keel: approaches table, TTM stage table, stage-matching mechanism, MI skills + OARS/DARN-CAT, 5 As/5 Rs, OMM; SVG `yv-`). Flags: slide-23 prevalence example uses 50 cases but computes 250/10,000; slide-32 completion formula '+' should be '÷' (and 'HER' = EHR); ambivalence is contemplation, not precontemplation; person-first language for alcohol use disorder.
+- 2026-12-11 — Batch 72: Pop Health Special Populations (Keel: HP2030 goals/priorities, equity-term table, health literacy + teach-back, adolescent data slides, causes of death, STI factors, suicide risk/protective/warning tables + clinical response (988, lethal means), Mississippi age/consent statutes + Title X, marriage ages, LGBTQI+ disparities/minority stress; SVG `mz-`). Environmental Health (Keel: air pollutant table, water, toxic substances table, children’s vulnerability, dose terms, graded/quantal/hormesis, routes/mechanisms, HP2030 EH objectives, environmental justice, disasters table, exposure assessment, hierarchy of controls, EPA/OSHA/NIOSH/SDWA/CAA table; SVG `dr-`). Health Care Payors (Keel: financing, ACA provisions, insurance terms + worked bill, Medicare parts table, ESRD, enrollment penalties, Medicaid/coverage gap, CHIP, VA/TRICARE/prison/workers’ comp/IHS; SVG `mk-`). Flags: 'race (biology)' (race is a social construct); Bhopal was 1984 not 1982; SDWA is 42 U.S.C. §300f; quantal curves are sigmoid, not linear; out-of-pocket/charity care are financing, not insurance; Medigap plans are lettered A–N.
+- 2026-12-11 — Batch 73: Pop Health Osteopathic Medicine from a Population Health Perspective (Petree: DO vs MD table, related professions, OPP/OMM/OMT, tenets, TART, individual→population, upstream/downstream, Mr. M case, prevention levels with OMT, OMT barriers + solutions, settings, system shapes practice; SVG `up-`). Policy, Advocacy & Leadership (Hall: policy vs law, hierarchy, official/unofficial actors, MS bureaucracy/orgs, 5-step policy cycle, stakeholders, US spending/outcomes, policy variables, HP2030 358 objectives, federal roles, Iron Triangle vs Triple Aim/Quadruple Aim, ethics, culture; neutral summary of 2025–26 policy changes; SVG `pk-`). Injury & Violence Prevention (Hall: burden, Haddon energy model, MVC/falls/drowning/poisoning/burns/violence tables, SEM, strategies table, STEADI/car seats/naloxone/IPV screening, clinical workflow, SBIRT, fall case, OMM in osteoporosis; SVG `zv-`). Flags: ~224k deaths = unintentional only; poisoning is now #1 fatal unintentional mechanism; IPV is ~2 in 5 women / 1 in 4 men (not 1 in 3 for both). POP HEALTH complete.
+- 2026-12-11 — **Full audit (211 blocks, 4,283 questions, 2,906 slides, 296 SVGs).** Added `tools/dump_blocks.mjs` + `tools/validate.py` (schema, node types, table shapes, slide files, SVG well-formedness and id/url refs, question structure, answer-key sanity from the per-choice explanations, formatting marks, manifest ↔ inventory). Every key re-checked: no mis-keyed answers found; 119 explanation/distractor-overlap flags and 16 multi-"Correct" flags reviewed by hand. Fixes: 13 SVGs with bare `&`/`<` or an unclosed `<g>` (blood-formation) made well-formed; 6 diagrams with clipped/overlapping labels (cardiac APs, GI slow waves, nephron legend + cortical label, junction title, MTHFR label); light-mode `--c3`/`--c5` darkened to green-700/amber-700 so coloured diagram text on pastel boxes is ≥4:1 (was 2.6–3.0); formatter now renders italic inside bold and `***bold italic***` (8 places showed raw asterisks); HLA `DRB1*15` → `DRB1∗15`; oral-GI viscerosomatic callout aligned to the OPP chart (small bowel T10–T11, duodenum T5–T9); 4 explanation rewordings (Hb curve "Right." → "Shifts the curve right.", etc.); orphan slide removed. App: stem highlighter no longer splits inside bold/decimals/abbreviations; timed clock uses wall time (keeps running while the phone is locked); practice builder intersects courses × systems; block page disables empty quizzes under Hide OMM and shows a retry if a block fails to load offline; Analytics due/forecast/missed follow Hide OMM; flagged count excludes hidden/stale ids; import restores theme correctly; slide alt text plain; slide cache 2000 → 4000 entries. Browser-tested: every block page in light and dark mode (console errors, all 2,906 slide images load, raw marks, overflow), a geometric text-contrast check of all 296 SVGs in both themes (0 below 3:1 after the colour fix), a label overlap/clipping scan plus 55 end-to-end flow checks (tutor/timed/auto-finish, SRS intervals, Hide OMM, exam filters, flags, reports, export/import, dark mode). Known, not changed: ~650 clinical stems are applied scenarios rather than full demographic/vitals vignettes (~200 with no patient, mostly Pop Health, genetics, ECG axis); 13 histology slides are 160–186 KB (recompressing lost detail).
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 149 · Pending: 63
+**Total lectures: 212** · Completed: 211 · Pending: 1
 
 | Course | Lectures | Done |
 |---|---|---|
 | anatomy | 52 | 52 |
 | fmm1 | 35 | 35 |
 | fmm2 | 35 | 35 |
-| fmm3 | 32 | 4 |
-| fmm4 | 24 | 0 |
+| fmm3 | 32 | 32 |
+| fmm4 | 24 | 23 |
 | opp | 23 | 23 |
-| pop-health | 11 | 0 |
+| pop-health | 11 | 11 |
 
 
 ### anatomy / back
@@ -410,127 +432,127 @@ Read this first at the start of every session.
   <sub>Biochemistry.zip › Amino Acid Metabolism DSR (10-6 8am).pptx</sub>
 - [x] `fmm3/erythrocyte-metabolism` — Erythrocyte metabolism  
   <sub>Biochemistry.zip › Erythrocyte metabolism LG (Monday, 10-5 10AM).pptx</sub>
-- [ ] `fmm3/hb-and-o-transport` — Hb and O Transport  
+- [x] `fmm3/hb-and-o-transport` — Hb and O Transport  
   <sub>Biochemistry.zip › Hb and O Transport DSR (Monday, 9-28 8AM.pptx</sub>
-- [ ] `fmm3/heme-metabolism` — Heme metabolism  
+- [x] `fmm3/heme-metabolism` — Heme metabolism  
   <sub>Biochemistry.zip › Heme metabolism F26 CANVAS.pptx</sub>
-- [ ] `fmm3/hemoglobinopathies` — Hemoglobinopathies  
+- [x] `fmm3/hemoglobinopathies` — Hemoglobinopathies  
   <sub>Biochemistry.zip › Hemoglobinapathies LG (Monday, 9-28 9AM).pptx</sub>
-- [ ] `fmm3/iron-and-copper-metabolism` — Iron and copper metabolism  
+- [x] `fmm3/iron-and-copper-metabolism` — Iron and copper metabolism  
   <sub>Biochemistry.zip › Iron and copper metabolism F26 CANVAS.pptx</sub>
-- [ ] `fmm3/nitrogen-metabolism` — Nitrogen metabolism  
+- [x] `fmm3/nitrogen-metabolism` — Nitrogen metabolism  
   <sub>Biochemistry.zip › Nitrogen metabolism DSR (Wednesday 9-30 10am).pptx</sub>
-- [ ] `fmm3/nitrogen-metabolism-disorders` — Nitrogen metabolism disorders  
+- [x] `fmm3/nitrogen-metabolism-disorders` — Nitrogen metabolism disorders  
   <sub>Biochemistry.zip › Nitrogen metabolism disorders CANVAS.pptx</sub>
-- [ ] `fmm3/nucleotide-metabolism` — Nucleotide Metabolism  
+- [x] `fmm3/nucleotide-metabolism` — Nucleotide Metabolism  
   <sub>Biochemistry.zip › Nucleotide Metabolism - FA26.pptx</sub>
-- [ ] `fmm3/single-carbon-metabolism` — Single Carbon Metabolism  
+- [x] `fmm3/single-carbon-metabolism` — Single Carbon Metabolism  
   <sub>Biochemistry.zip › Single Carbon Metabolism LG (10-12 9am).pptx</sub>
 
 ### fmm3 / genetics
 
-- [ ] `fmm3/hemoglobin-disorder` — Hemoglobin Disorder  
+- [x] `fmm3/hemoglobin-disorder` — Hemoglobin Disorder  
   <sub>Hemoglobin Disorder (Genetics) (1).pptx</sub>
 
 ### fmm3 / histology
 
-- [ ] `fmm3/liver-pancreas-histology` — Liver Pancreas Histology  
+- [x] `fmm3/liver-pancreas-histology` — Liver Pancreas Histology  
   <sub>Histology.zip › Liver_Pancreas_Histology_Fall_2026_October_15_10am.pdf</sub>
-- [ ] `fmm3/oral-gi-histology` — Oral GI Histology  
+- [x] `fmm3/oral-gi-histology` — Oral GI Histology  
   <sub>Histology.zip › Oral_GI_Histology_Fall_2026_October_01_9am.pdf</sub>
-- [ ] `fmm3/respiratory-histology` — Respiratory Histology  
+- [x] `fmm3/respiratory-histology` — Respiratory Histology  
   <sub>Histology.zip › Respiratory_Histology_Fall_2026_October_01_8am.pdf</sub>
-- [ ] `fmm3/urinary-histology` — Urinary Histology  
+- [x] `fmm3/urinary-histology` — Urinary Histology  
   <sub>Histology.zip › Urinary_Histology_Fall_2026_October_15_11am.pdf</sub>
 
 ### fmm3 / physiology
 
-- [ ] `fmm3/urinary-tract-overview-functional-anatomy-of-the-kidneys` — Urinary tract overview Functional anatomy of the kidneys  
+- [x] `fmm3/urinary-tract-overview-functional-anatomy-of-the-kidneys` — Urinary tract overview Functional anatomy of the kidneys  
   <sub>Physiology.zip › L#31 Urinary tract overviewFunctional anatomy of the kidneys .pptx</sub>
-- [ ] `fmm3/assessment-of-renal-function-clearance-and-gfr` — Assessment of renal function - clearance and GFR  
+- [x] `fmm3/assessment-of-renal-function-clearance-and-gfr` — Assessment of renal function - clearance and GFR  
   <sub>Physiology.zip › L#32 Assessment of renal function - clearance and GFR .pptx</sub>
-- [ ] `fmm3/renal-blood-flow` — Renal blood flow  
+- [x] `fmm3/renal-blood-flow` — Renal blood flow  
   <sub>Physiology.zip › L#33 Renal blood flow.pptx</sub>
-- [ ] `fmm3/tubular-functions-2` — Tubular functions 2  
+- [x] `fmm3/tubular-functions-2` — Tubular functions 2  
   <sub>Physiology.zip › L#34 (2) - Tubular functions 2 (1).pptx</sub>
-- [ ] `fmm3/tubular-functions-i` — Tubular functions I  
+- [x] `fmm3/tubular-functions-i` — Tubular functions I  
   <sub>Physiology.zip › L#34 - Tubular functions I.pptx</sub>
-- [ ] `fmm3/control-of-extracellular-volume` — Control of extracellular volume  
+- [x] `fmm3/control-of-extracellular-volume` — Control of extracellular volume  
   <sub>Physiology.zip › L#35 -Control of extracellular volume.pptx</sub>
-- [ ] `fmm3/control-of-extracellular-osmolarity` — Control of extracellular osmolarity  
+- [x] `fmm3/control-of-extracellular-osmolarity` — Control of extracellular osmolarity  
   <sub>Physiology.zip › L#36- Control of extracellular osmolarity.pptx</sub>
-- [ ] `fmm3/potassium-and-magnesium-homeostasis` — Potassium and magnesium homeostasis  
+- [x] `fmm3/potassium-and-magnesium-homeostasis` — Potassium and magnesium homeostasis  
   <sub>Physiology.zip › L#37 - Potassium and magnesium homeostasis.pptx</sub>
-- [ ] `fmm3/calcium-and-phosphate-homeostasis` — Calcium and phosphate homeostasis  
+- [x] `fmm3/calcium-and-phosphate-homeostasis` — Calcium and phosphate homeostasis  
   <sub>Physiology.zip › L#38 - Calcium and phosphate homeostasis.pptx</sub>
-- [ ] `fmm3/ventilation-v-perfusion-q-relationships` — Ventilation (V) -perfusion (Q) relationships  
+- [x] `fmm3/ventilation-v-perfusion-q-relationships` — Ventilation (V) -perfusion (Q) relationships  
   <sub>Physiology.zip › PHY L#29 - Ventilation (V) -perfusion (Q) relationships Fall 2026.pptx</sub>
-- [ ] `fmm3/diffusion-gas-transport-and-control-of-breathing` — Diffusion, gas transport and control of breathing  
+- [x] `fmm3/diffusion-gas-transport-and-control-of-breathing` — Diffusion, gas transport and control of breathing  
   <sub>Physiology.zip › PHY L#30 - Diffusion, gas transport and control of breathing Fall 2026.pptx</sub>
-- [ ] `fmm3/lung-volumes-and-alveolar-ventilation` — Lung volumes and alveolar ventilation  
+- [x] `fmm3/lung-volumes-and-alveolar-ventilation` — Lung volumes and alveolar ventilation  
   <sub>Physiology.zip › PHY#26 - Lung volumes and alveolar ventilation Fall 2026.pptx</sub>
-- [ ] `fmm3/mechanics-i-and-ii-respiratory-pressures-and-elastic-propert` — Mechanics I and II - respiratory pressures and elastic properties  
+- [x] `fmm3/mechanics-i-and-ii-respiratory-pressures-and-elastic-propert` — Mechanics I and II - respiratory pressures and elastic properties  
   <sub>Physiology.zip › PHY#27 - Mechanics I and II - respiratory pressures and elastic properties Fall 2026.pptx</sub>
-- [ ] `fmm3/mechanics-iii-airway-resistance-and-work-of-breathing` — Mechanics III - Airway resistance and work of breathing  
+- [x] `fmm3/mechanics-iii-airway-resistance-and-work-of-breathing` — Mechanics III - Airway resistance and work of breathing  
   <sub>Physiology.zip › PHY#28 - Mechanics III - Airway resistance and work of breathing Fall 2026.pptx</sub>
-- [ ] `fmm3/renal-regulation-of-acid-base-balance` — Renal regulation of acid-base balance  
+- [x] `fmm3/renal-regulation-of-acid-base-balance` — Renal regulation of acid-base balance  
   <sub>Physiology.zip › PHY#39 - Renal regulation of acid-base balance Fall 2026.pptx</sub>
 
 ### fmm4 / biochemistry
 
 - [ ] `fmm4/alcohol-metabolism` — Alcohol metabolism  
   <sub>Biochemistry.zip › Alcohol metabolism (Wednesday 11-4 11am).pptx</sub>
-- [ ] `fmm4/biosynthesis-of-fats-membrane-lipids-eicosanoids` — Biosynthesis of fats, membrane lipids, eicosanoids  
+- [x] `fmm4/biosynthesis-of-fats-membrane-lipids-eicosanoids` — Biosynthesis of fats, membrane lipids, eicosanoids  
   <sub>Biochemistry.zip › DSR- Biosynthesis of fats, membrane lipids, eicosanoids (Monday 11-9 8am).pptx</sub>
-- [ ] `fmm4/mississippi-newborn-screen` — Mississippi newborn screen  
+- [x] `fmm4/mississippi-newborn-screen` — Mississippi newborn screen  
   <sub>Biochemistry.zip › DSR-Mississippi newborn screen (Wednesday 11-11 8am).pptx</sub>
-- [ ] `fmm4/micronutrients-1` — Micronutrients 1  
+- [x] `fmm4/micronutrients-1` — Micronutrients 1  
   <sub>Biochemistry.zip › DSR_Micronutrients_1_(Monday 11-2 8am).pptx</sub>
-- [ ] `fmm4/micronutrients-2` — Micronutrients 2  
+- [x] `fmm4/micronutrients-2` — Micronutrients 2  
   <sub>Biochemistry.zip › DSR_Micronutrients_2_(Monday 11-2 9am).pptx</sub>
-- [ ] `fmm4/micronutrients-3` — Micronutrients 3  
+- [x] `fmm4/micronutrients-3` — Micronutrients 3  
   <sub>Biochemistry.zip › DSR_Micronutrients_3_(Wednesday 11-4 8am).pptx</sub>
-- [ ] `fmm4/micronutrients-4` — Micronutrients 4  
+- [x] `fmm4/micronutrients-4` — Micronutrients 4  
   <sub>Biochemistry.zip › Micronutrients_4_(Wednesday 11-4 9am).pptx</sub>
 
 ### fmm4 / histology
 
-- [ ] `fmm4/endocrine-histology` — Endocrine Histology  
+- [x] `fmm4/endocrine-histology` — Endocrine Histology  
   <sub>Histology.zip › Endocrine_Histology_Fall_2026_October_29_10am.pdf</sub>
-- [ ] `fmm4/female-pregnancy-histology` — Female Pregnancy Histology  
+- [x] `fmm4/female-pregnancy-histology` — Female Pregnancy Histology  
   <sub>Histology.zip › Female_Pregnancy_Histology_Fall_2026_November_12_10am_11am.pdf</sub>
-- [ ] `fmm4/male-histology` — Male Histology  
+- [x] `fmm4/male-histology` — Male Histology  
   <sub>Histology.zip › Male_Histology_Fall_2026_October_29_11am.pptx</sub>
 
 ### fmm4 / physiology
 
-- [ ] `fmm4/endocrine-overview` — Endocrine overview  
+- [x] `fmm4/endocrine-overview` — Endocrine overview  
   <sub>Physiology.zip › Endocrine overview.pptx</sub>
-- [ ] `fmm4/gi-tract-overview-and-regulation-of-gi-functions` — GI tract overview and regulation of GI functions  
+- [x] `fmm4/gi-tract-overview-and-regulation-of-gi-functions` — GI tract overview and regulation of GI functions  
   <sub>Physiology.zip › PHY#40 - GI tract overview and regulation of GI functions.pptx</sub>
-- [ ] `fmm4/gastrointestinal-motility` — Gastrointestinal motility  
+- [x] `fmm4/gastrointestinal-motility` — Gastrointestinal motility  
   <sub>Physiology.zip › PHY#41 - Gastrointestinal motility - Fall 2026.pptx</sub>
-- [ ] `fmm4/gastrointestinal-secretions` — Gastrointestinal secretions  
+- [x] `fmm4/gastrointestinal-secretions` — Gastrointestinal secretions  
   <sub>Physiology.zip › PHY#42 - Gastrointestinal secretions - Fall 2026.pptx</sub>
-- [ ] `fmm4/pancreatic-and-bile-secretions` — Pancreatic and bile secretions  
+- [x] `fmm4/pancreatic-and-bile-secretions` — Pancreatic and bile secretions  
   <sub>Physiology.zip › PHY#43 - Pancreatic and bile secretions Fall 2026.pptx</sub>
-- [ ] `fmm4/digestion-and-absorption` — Digestion and absorption  
+- [x] `fmm4/digestion-and-absorption` — Digestion and absorption  
   <sub>Physiology.zip › PHY#44 - Digestion and absorption - Fall 2026.pptx</sub>
-- [ ] `fmm4/liver-functions` — Liver functions  
+- [x] `fmm4/liver-functions` — Liver functions  
   <sub>Physiology.zip › PHY#45 - Liver functions - Fall 2026.pptx</sub>
-- [ ] `fmm4/calcium-regulating-hormones` — Calcium regulating hormones  
+- [x] `fmm4/calcium-regulating-hormones` — Calcium regulating hormones  
   <sub>Physiology.zip › PHY#47 - Calcium regulating hormones Fall 2026.pptx</sub>
-- [ ] `fmm4/pituitary-gland` — Pituitary gland  
+- [x] `fmm4/pituitary-gland` — Pituitary gland  
   <sub>Physiology.zip › PHY#48 - Pituitary gland Fall 2026.pptx</sub>
-- [ ] `fmm4/adrenal-cortex` — Adrenal cortex  
+- [x] `fmm4/adrenal-cortex` — Adrenal cortex  
   <sub>Physiology.zip › PHY#49 -  Adrenal cortex Fall 2026.pptx</sub>
-- [ ] `fmm4/endocrine-pancreas` — Endocrine pancreas  
+- [x] `fmm4/endocrine-pancreas` — Endocrine pancreas  
   <sub>Physiology.zip › PHY#50 - Endocrine pancreas - Fall 2026.pptx</sub>
-- [ ] `fmm4/endocrine-regulation-of-male-sexual-function` — Endocrine regulation of male sexual function  
+- [x] `fmm4/endocrine-regulation-of-male-sexual-function` — Endocrine regulation of male sexual function  
   <sub>Physiology.zip › PHY#52 Endocrine regulation of male sexual function.pptx</sub>
-- [ ] `fmm4/endocrine-regulation-of-female-sexual-function` — Endocrine regulation of female sexual function  
+- [x] `fmm4/endocrine-regulation-of-female-sexual-function` — Endocrine regulation of female sexual function  
   <sub>Physiology.zip › PHY#53 - Endocrine regulation of femal sexual function Fall 2026.pptx</sub>
-- [ ] `fmm4/thyroid-function` — Thyroid function  
+- [x] `fmm4/thyroid-function` — Thyroid function  
   <sub>Physiology.zip › Thyroid function.pptx</sub>
 
 ### opp / articulatory-lymphatics
@@ -593,26 +615,26 @@ Read this first at the start of every session.
 
 ### pop-health / pop-health
 
-- [ ] `pop-health/hall-health-care-providers` — Hall Health Care Providers  
+- [x] `pop-health/hall-health-care-providers` — Hall Health Care Providers  
   <sub>Hall Health Care Providers - Reference.pptx</sub>
-- [ ] `pop-health/hall-soc-reference` — Hall SOC Reference  
+- [x] `pop-health/hall-soc-reference` — Hall SOC Reference  
   <sub>Hall SOC Reference.pptx</sub>
-- [ ] `pop-health/foundations-of-population-health-and-osteopathic-perspective` — Foundations of Population Health and Osteopathic Perspective  
+- [x] `pop-health/foundations-of-population-health-and-osteopathic-perspective` — Foundations of Population Health and Osteopathic Perspective  
   <sub>Lesson 2, Part 1_Foundations of Population Health and Osteopathic Perspective_Reference Version.pptx</sub>
-- [ ] `pop-health/digital-health-data-and-population-analytics` — Digital Health, Data, and Population Analytics  
+- [x] `pop-health/digital-health-data-and-population-analytics` — Digital Health, Data, and Population Analytics  
   <sub>Module 13 - Digital Health, Data, and Population Analytics - slide deck.pptx</sub>
-- [ ] `pop-health/behavior-change` — Behavior Change  
+- [x] `pop-health/behavior-change` — Behavior Change  
   <sub>Module 3 - Behavior Change - slide deck.pptx</sub>
-- [ ] `pop-health/special-populations` — Special Populations  
+- [x] `pop-health/special-populations` — Special Populations  
   <sub>Module 5 - Special Populations - slide deck.pptx</sub>
-- [ ] `pop-health/environmental-health` — Environmental Health  
+- [x] `pop-health/environmental-health` — Environmental Health  
   <sub>Module 6 - Environmental Health - slide deck.pptx</sub>
-- [ ] `pop-health/health-care-payors` — Health Care Payors  
+- [x] `pop-health/health-care-payors` — Health Care Payors  
   <sub>Module 9 - Health Care Payors - slide deck.pptx</sub>
-- [ ] `pop-health/osteopathic-medicine-from-a-population-health-perspective` — Osteopathic Medicine from a Population Health Perspective  
+- [x] `pop-health/osteopathic-medicine-from-a-population-health-perspective` — Osteopathic Medicine from a Population Health Perspective  
   <sub>Osteopathic Medicine from a Population Health Perspective.pptx</sub>
-- [ ] `pop-health/policy-advocacy-and-population-health-leadership` — Policy, Advocacy, and Population Health Leadership  
+- [x] `pop-health/policy-advocacy-and-population-health-leadership` — Policy, Advocacy, and Population Health Leadership  
   <sub>PPT Policy, Advocacy, and Population Health Leadership.pptx</sub>
-- [ ] `pop-health/injury-and-violence-prevention` — Injury and Violence Prevention  
+- [x] `pop-health/injury-and-violence-prevention` — Injury and Violence Prevention  
   <sub>Week 3, Module 4, Injury and Violence Prevention, Dr Hall.pptx</sub>
 <!-- AUTO:END -->

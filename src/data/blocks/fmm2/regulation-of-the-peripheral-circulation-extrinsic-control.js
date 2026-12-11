@@ -438,7 +438,7 @@ export default {
         { text: 'Vasopressin increases contractility through β₁', why: 'Vasopressin is not a β agonist.' },
         { text: 'V₂ receptors rapidly expand blood volume', why: 'Too slow to explain the rapid rise.' },
         { text: 'Vasopressin blocks NO', why: 'Not its mechanism.' },
-        { text: 'Vasopressin inhibits renin', why: 'True via V₁ but not the reason MAP rose.' },
+        { text: 'Vasopressin inhibits renin', why: 'Not the reason MAP rose; the rise reflects direct V₁ vasoconstriction.' },
       ],
       answer: 0,
       explanation: 'Vasopressin levels can be relatively deficient in prolonged septic shock.',

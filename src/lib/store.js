@@ -127,8 +127,13 @@ export function importBackup(text) {
     throw new Error('This file is not a study app backup.')
   }
   const base = empty()
-  setState({ ...base, ...parsed, settings: { ...base.settings, ...(parsed.settings || {}) } })
-  document.documentElement.classList.toggle('dark', !!getState().settings.dark)
+  const { exportedAt, ...rest } = parsed
+  setState({ ...base, ...rest, settings: { ...base.settings, ...(parsed.settings || {}) } })
+  const dark = getState().settings.dark
+  document.documentElement.classList.toggle(
+    'dark',
+    typeof dark === 'boolean' ? dark : window.matchMedia('(prefers-color-scheme: dark)').matches,
+  )
 }
 
 // ---------- derived ----------

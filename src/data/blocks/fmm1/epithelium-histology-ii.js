@@ -14,7 +14,7 @@ const jxSvg = `
 <rect x="40" y="40" width="110" height="300" rx="8" fill="var(--fill1)" stroke="var(--line)"/>
 <rect x="154" y="40" width="110" height="300" rx="8" fill="var(--fill1)" stroke="var(--line)"/>
 <path d="M44,40 v-10 M54,40 v-10 M64,40 v-10 M74,40 v-10 M84,40 v-10 M94,40 v-10 M104,40 v-10 M114,40 v-10 M124,40 v-10 M134,40 v-10 M144,40 v-10 M160,40 v-10 M170,40 v-10 M180,40 v-10 M190,40 v-10 M200,40 v-10 M210,40 v-10 M220,40 v-10 M230,40 v-10 M240,40 v-10 M250,40 v-10 M260,40 v-10" stroke="var(--c6)" stroke-width="1.5"/>
-<text class="jx-s" x="152" y="26" text-anchor="middle">apical surface (microvilli)</text>
+<text class="jx-s" x="272" y="36" text-anchor="start">← apical surface (microvilli)</text>
 <rect x="144" y="52" width="16" height="16" fill="var(--c1)"/>
 <rect x="144" y="84" width="16" height="16" fill="var(--c4)"/>
 <path d="M144,100 h-30 M160,100 h30" stroke="var(--c4)" stroke-width="2"/>

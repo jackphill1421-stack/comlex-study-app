@@ -36,7 +36,7 @@ export default defineConfig({
               // host is down can't get cached in place of a slide for a year.
               cacheName: 'slide-images-v2',
               cacheableResponse: { statuses: [200] },
-              expiration: { maxEntries: 2000, maxAgeSeconds: 60 * 60 * 24 * 365 },
+              expiration: { maxEntries: 4000, maxAgeSeconds: 60 * 60 * 24 * 365 },
               plugins: [
                 {
                   cacheWillUpdate: async ({ response }) =>
