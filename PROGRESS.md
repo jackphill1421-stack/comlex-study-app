@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm4/liver-functions` — FMM4/Physiology_export (1).zip › PHY#45 - Liver functions - Fall 2026.pptx (batch 67 also did PHY#43 pancreatic/bile secretions and PHY#44 digestion and absorption). 193 blocks done; ANATOMY, FMM1, FMM2, FMM3 complete; FMM4 16 of 24 (`fmm4/alcohol-metabolism` still pending: deferred after a safety stop in Batch 63).
-- **Next in queue:** FMM4 Physiology: `fmm4/calcium-regulating-hormones` (PHY#47), `fmm4/pituitary-gland` (PHY#48), `fmm4/adrenal-cortex` (PHY#49); then PHY#50, 52, 53 and Thyroid function; then OPP and Pop Health. Revisit `fmm4/alcohol-metabolism` at the end.
+- **Last completed lecture:** `fmm4/adrenal-cortex` — FMM4/Physiology_export (1).zip › PHY#49 - Adrenal cortex Fall 2026.pptx (batch 68 also did PHY#47 calcium-regulating hormones and PHY#48 pituitary gland). 196 blocks done; ANATOMY, FMM1, FMM2, FMM3 complete; FMM4 19 of 24 (`fmm4/alcohol-metabolism` still pending: deferred after a safety stop in Batch 63).
+- **Next in queue:** FMM4 Physiology: `fmm4/endocrine-pancreas` (PHY#50), `fmm4/endocrine-regulation-of-male-sexual-function` (PHY#52), `fmm4/endocrine-regulation-of-female-sexual-function` (PHY#53); then `fmm4/thyroid-function`; then OPP and Pop Health. Revisit `fmm4/alcohol-metabolism` at the end.
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08), 101 blocks (2026-12-09, after Batch 36) and 149 blocks (2026-12-10, after Batch 52); **next merge only when all 212 blocks are complete** (user's rule, 2026-12-10) or if the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** **do not merge `dev` → `main` until all 212 blocks are complete** (user's rule, set 2026-12-10 after the 149-block merge); then offer one final merge. Last merge: 149 blocks (2026-12-10, commit 4f87a77). Merge earlier only if the user asks. Push to `dev` only (branch deploys are free).
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -109,11 +109,12 @@ Read this first at the start of every session.
 - 2026-12-10 — Batch 65: FMM4 Female & Pregnancy histology (PDF; ovarian surface mesothelium, follicle stages, corona/cumulus, theca vs granulosa lutein cells, corpus albicans, endometrial phases + spiral arteries, decidua, transformation zone, vagina, placenta villi/syncytiotrophoblast, umbilical cord, breast TDLU and pregnancy/lactation; SVG `ov-` follicle + endometrial cycle), Male histology (testis, spermatogenesis layers, Sertoli/BTB, Leydig + Reinke crystals, spermiogenesis, duct pathway, epididymis stereocilia, seminal vesicle, prostate basal cells/corpora amylacea/zones, penis; SVG `tz-`), Endocrine overview (Johnson: local vs systemic, non-classic hormones, chemical-class table, prohormone processing/C-peptide/POMC/proglucagon, Ca²⁺ exceptions renin/PTH, binding proteins + TBG table, elimination, receptor regulation, GPCR/RTK/JAK-STAT/cGMP/nuclear; SVG `rx-`). Flags: ovarian 'surface epithelium origin' now mostly tubal STIC; prostate zones do matter (BPH transition, cancer peripheral); slide 42 GH/prolactin are JAK-STAT not catalytic RTKs; '>99% bound' not true for cortisol/aldosterone; T2DM resistance mostly post-receptor. Skipped bodybuilder photo.
 - 2026-12-10 — Batch 66: FMM4 GI tract overview (F. Johnson: layers/plexuses, villus, splanchnic circulation, endocrine/neurocrine/paracrine, meal phases table, ENS vs ANS, ENS transmitter table, gastrin/CCK/secretin/GIP tables, ZES, incretins/GLP-1, candidate hormones, somatostatin/histamine/PGE₂; SVG `gh-` hormone map), GI motility (slow waves/ICC/spikes, peristaltic reflex, 5-HT pharm, MMC/SIBO, swallowing, esophageal disorders table, receptive relaxation, antral pump, gastric emptying table, gastroparesis/dumping/pyloric stenosis, colon, defecation, Hirschsprung; SVG `sw-`), GI secretions (saliva two-stage model, flow-rate dependence, autonomic table, salivary proteins, gastric gland cell table, IF/B₁₂, pepsin, lipase, parietal cell transport + signaling, acid drug table, phases table, PUD; SVG `pz-` parietal cell). Flags: Meissner plexus is within the submucosa; slow-wave pacemaker current is ICC ANO1; swallowing efferent is mainly CN X (IX only stylopharyngeus); 'pernicious anemia' = autoimmune cause; ranitidine withdrawn; GLP-1 is established, not candidate.
 - 2026-12-10 — Batch 67: FMM4 Pancreatic, biliary & intestinal secretions (F. Johnson: acinar vs duct, enzyme table, flow-rate composition, phases, CF, bile/enterohepatic table, crypt Cl⁻ secretion, Brunner, enterokinase, NaCl absorption small bowel/colon, diarrhea types table, ORS; SVG `cx-` duct + crypt cells), Digestion & absorption (carb/protein/lipid assimilation, carb malabsorption table, Hartnup/cystinuria, steatorrhea table, celiac, fat-soluble vitamin table, B₁₂ path, B₁₂ vs folate table, Ca²⁺/vitamin D, iron + hepcidin, iron studies table; SVG `nt-` enterocyte + sites), Liver functions (function table, ascites mechanism, hepatocyte transporters, zones table, stellate cells, bile formation, bile acid pharm, lab patterns, bilirubin pathway, hereditary hyperbilirubinemias, neonatal jaundice, OMM; SVG `bz-` bilirubin + jaundice). Flags: Paneth cells don’t secrete the buffering fluid; colipase/PLA₂ are zymogens; maltose isn’t a monosaccharide; AA vs peptide proportions reversed on slide; luminal transferrin route outdated, hepcidin acts on ferroportin; intestinal calbindin is D9k; portal triad has the portal vein; CYP450 detox is zone 3; bile 10:3:1 is salts:phospholipid:cholesterol.
+- 2026-12-10 — Batch 68: FMM4 Calcium-regulating hormones (F. Johnson: Ca/Pi pools, albumin/pH, excitability, hypo vs hyper table, CaSR, FHH, Mg²⁺, PTH actions, vitamin D/FGF23, PTH vs calcitriol vs calcitonin table, disorder lab table, calcitonin/MTC; SVG `kq-`), Pituitary gland (anatomy/sellar pearls, anterior vs posterior table, hormone families, hypothalamic factors, feedback localization table, GH/acromegaly, prolactin + hyperprolactinemia table, ADH disorders table, oxytocin/Ferguson; SVG `hq-` axes grid), Adrenal cortex (zones, steroidogenesis + CAH table, CBG, GR mechanism, cortisol effects table, 11β-HSD2, HPA/POMC/MC1R, Cushing localization table, Addison vs secondary table, aldosterone/SGK1, RAAS, renin-aldo patterns table, OMM; SVG `zq-` steroid pathway + CAH). Flags: hypercalcemia isn’t anti-arrhythmic; 25-OH-D usually low/normal in CKD; prolactin does have TRH stimulation and GH isn’t the only dual-control hormone; tropic vs trophic; glucocorticoids cause neutrophilia (not ↓ marrow release); PNMT = phenylethanolamine (not phentolamine); ovaries also make androgens; StAR vs desmolase rate-limiting reconciled.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 193 · Pending: 19
+**Total lectures: 212** · Completed: 196 · Pending: 16
 
 | Course | Lectures | Done |
 |---|---|---|
@@ -121,7 +122,7 @@ Read this first at the start of every session.
 | fmm1 | 35 | 35 |
 | fmm2 | 35 | 35 |
 | fmm3 | 32 | 32 |
-| fmm4 | 24 | 16 |
+| fmm4 | 24 | 19 |
 | opp | 23 | 23 |
 | pop-health | 11 | 0 |
 
@@ -533,11 +534,11 @@ Read this first at the start of every session.
   <sub>Physiology.zip › PHY#44 - Digestion and absorption - Fall 2026.pptx</sub>
 - [x] `fmm4/liver-functions` — Liver functions  
   <sub>Physiology.zip › PHY#45 - Liver functions - Fall 2026.pptx</sub>
-- [ ] `fmm4/calcium-regulating-hormones` — Calcium regulating hormones  
+- [x] `fmm4/calcium-regulating-hormones` — Calcium regulating hormones  
   <sub>Physiology.zip › PHY#47 - Calcium regulating hormones Fall 2026.pptx</sub>
-- [ ] `fmm4/pituitary-gland` — Pituitary gland  
+- [x] `fmm4/pituitary-gland` — Pituitary gland  
   <sub>Physiology.zip › PHY#48 - Pituitary gland Fall 2026.pptx</sub>
-- [ ] `fmm4/adrenal-cortex` — Adrenal cortex  
+- [x] `fmm4/adrenal-cortex` — Adrenal cortex  
   <sub>Physiology.zip › PHY#49 -  Adrenal cortex Fall 2026.pptx</sub>
 - [ ] `fmm4/endocrine-pancreas` — Endocrine pancreas  
   <sub>Physiology.zip › PHY#50 - Endocrine pancreas - Fall 2026.pptx</sub>
