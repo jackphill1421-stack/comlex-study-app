@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `pop-health/health-care-payors` — POP HEALTH › Module 9 - Health Care Payors - slide deck.pptx (batch 72 also did Special Populations and Environmental Health). 208 blocks done; ANATOMY, FMM1, FMM2, FMM3, OPP complete; FMM4 23 of 24 (`fmm4/alcohol-metabolism` still pending: deferred after a safety stop in Batch 63); Pop Health 8 of 11.
-- **Next in queue:** Pop Health `pop-health/osteopathic-medicine-from-a-population-health-perspective`, `pop-health/policy-advocacy-and-population-health-leadership`, `pop-health/injury-and-violence-prevention` (files staged from the device to /mnt/user-data/uploads/Med School Powerpoints/POP HEALTH/; re-stage in a new session). Then revisit `fmm4/alcohol-metabolism` (last block), then offer the final merge to main.
+- **Last completed lecture:** `pop-health/injury-and-violence-prevention` — POP HEALTH › Week 3, Module 4, Injury and Violence Prevention, Dr Hall.pptx (batch 73 also did Osteopathic Medicine from a Population Health Perspective and Policy/Advocacy). 211 blocks done; ANATOMY, FMM1, FMM2, FMM3, OPP, POP HEALTH complete; FMM4 23 of 24.
+- **Next in queue:** `fmm4/alcohol-metabolism` (Alcohol metabolism.pptx in the FMM4 Biochemistry zip) — the last block; deferred after a safety stop in Batch 63, so write it fresh and clinically (biochemistry of ethanol oxidation, NADH effects, AUD treatment), not the earlier draft. Then offer the one final merge of `dev` to `main`.
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08), 101 blocks (2026-12-09, after Batch 36) and 149 blocks (2026-12-10, after Batch 52); **next merge only when all 212 blocks are complete** (user's rule, 2026-12-10) or if the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** **do not merge `dev` → `main` until all 212 blocks are complete** (user's rule, set 2026-12-10 after the 149-block merge); then offer one final merge. Last merge: 149 blocks (2026-12-10, commit 4f87a77). Merge earlier only if the user asks. Push to `dev` only (branch deploys are free).
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -114,11 +114,12 @@ Read this first at the start of every session.
 - 2026-12-10 — Batch 70: FMM4 Thyroid function (R. Johnson: anatomy/C cells/thyroglossal duct, synthesis steps + defects/drugs table, deiodinases, TBG/half-lives, TFT patterns table, nuclear receptor, systemic effects table hyper vs hypo, cardiac myocyte, disorders table, drug table, OMM; SVG `tf-` follicular cell). Pop Health Health Care Providers (Hall: FSMB 2024 workforce table, DOs, primary care 5 elements table, Starfield, teams, payment model table, DRG mechanism, EMR/APM burnout, NHE 2017, PCMH, scope of practice table, physician as agent; SVG `py-`). Systems of Care (Hall: hub-and-spoke, EMTALA table, four framework elements table, trauma levels, STEMI/stroke time targets, public health emergencies, equity, evidence table; SVG `sy-`). First Pop Health blocks; AI-people image slides skipped. Flags: TSH is from the anterior pituitary (slide 14); 'affinity' figures are half-lives (slide 23); adult cold/military thyroxine claim unsupported and thyroxine mislabeled T3 (slides 29–30); NHE data are 2017.
 - 2026-12-10 — Batch 71: Pop Health Foundations of Population Health (Hall: PH vs pop health vs health care table, Winslow, kinds-of-medicine table, 6 pillars, levels of prevention + screening biases, history milestones table, PH 1.0/2.0/3.0 table, 10 essential services/core functions, three systems, collaborative practice, cultural competence/humility, LEARN/BATHE, interpreters, OMM; SVG `lw-`). Digital Health (Keel: technology table, AI vs augmented, prevention tools, digital equity, incidence/prevalence table + PPV, vital statistics, surveillance types, data sources, analytic cycle, care gaps, percentage points, responsible data use; SVG `ia-` bathtub + cycle). Behavior Change (Keel: approaches table, TTM stage table, stage-matching mechanism, MI skills + OARS/DARN-CAT, 5 As/5 Rs, OMM; SVG `yv-`). Flags: slide-23 prevalence example uses 50 cases but computes 250/10,000; slide-32 completion formula '+' should be '÷' (and 'HER' = EHR); ambivalence is contemplation, not precontemplation; person-first language for alcohol use disorder.
 - 2026-12-11 — Batch 72: Pop Health Special Populations (Keel: HP2030 goals/priorities, equity-term table, health literacy + teach-back, adolescent data slides, causes of death, STI factors, suicide risk/protective/warning tables + clinical response (988, lethal means), Mississippi age/consent statutes + Title X, marriage ages, LGBTQI+ disparities/minority stress; SVG `mz-`). Environmental Health (Keel: air pollutant table, water, toxic substances table, children’s vulnerability, dose terms, graded/quantal/hormesis, routes/mechanisms, HP2030 EH objectives, environmental justice, disasters table, exposure assessment, hierarchy of controls, EPA/OSHA/NIOSH/SDWA/CAA table; SVG `dr-`). Health Care Payors (Keel: financing, ACA provisions, insurance terms + worked bill, Medicare parts table, ESRD, enrollment penalties, Medicaid/coverage gap, CHIP, VA/TRICARE/prison/workers’ comp/IHS; SVG `mk-`). Flags: 'race (biology)' (race is a social construct); Bhopal was 1984 not 1982; SDWA is 42 U.S.C. §300f; quantal curves are sigmoid, not linear; out-of-pocket/charity care are financing, not insurance; Medigap plans are lettered A–N.
+- 2026-12-11 — Batch 73: Pop Health Osteopathic Medicine from a Population Health Perspective (Petree: DO vs MD table, related professions, OPP/OMM/OMT, tenets, TART, individual→population, upstream/downstream, Mr. M case, prevention levels with OMT, OMT barriers + solutions, settings, system shapes practice; SVG `up-`). Policy, Advocacy & Leadership (Hall: policy vs law, hierarchy, official/unofficial actors, MS bureaucracy/orgs, 5-step policy cycle, stakeholders, US spending/outcomes, policy variables, HP2030 358 objectives, federal roles, Iron Triangle vs Triple Aim/Quadruple Aim, ethics, culture; neutral summary of 2025–26 policy changes; SVG `pk-`). Injury & Violence Prevention (Hall: burden, Haddon energy model, MVC/falls/drowning/poisoning/burns/violence tables, SEM, strategies table, STEADI/car seats/naloxone/IPV screening, clinical workflow, SBIRT, fall case, OMM in osteoporosis; SVG `zv-`). Flags: ~224k deaths = unintentional only; poisoning is now #1 fatal unintentional mechanism; IPV is ~2 in 5 women / 1 in 4 men (not 1 in 3 for both). POP HEALTH complete.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 208 · Pending: 4
+**Total lectures: 212** · Completed: 211 · Pending: 1
 
 | Course | Lectures | Done |
 |---|---|---|
@@ -128,7 +129,7 @@ Read this first at the start of every session.
 | fmm3 | 32 | 32 |
 | fmm4 | 24 | 23 |
 | opp | 23 | 23 |
-| pop-health | 11 | 8 |
+| pop-health | 11 | 11 |
 
 
 ### anatomy / back
@@ -629,10 +630,10 @@ Read this first at the start of every session.
   <sub>Module 6 - Environmental Health - slide deck.pptx</sub>
 - [x] `pop-health/health-care-payors` — Health Care Payors  
   <sub>Module 9 - Health Care Payors - slide deck.pptx</sub>
-- [ ] `pop-health/osteopathic-medicine-from-a-population-health-perspective` — Osteopathic Medicine from a Population Health Perspective  
+- [x] `pop-health/osteopathic-medicine-from-a-population-health-perspective` — Osteopathic Medicine from a Population Health Perspective  
   <sub>Osteopathic Medicine from a Population Health Perspective.pptx</sub>
-- [ ] `pop-health/policy-advocacy-and-population-health-leadership` — Policy, Advocacy, and Population Health Leadership  
+- [x] `pop-health/policy-advocacy-and-population-health-leadership` — Policy, Advocacy, and Population Health Leadership  
   <sub>PPT Policy, Advocacy, and Population Health Leadership.pptx</sub>
-- [ ] `pop-health/injury-and-violence-prevention` — Injury and Violence Prevention  
+- [x] `pop-health/injury-and-violence-prevention` — Injury and Violence Prevention  
   <sub>Week 3, Module 4, Injury and Violence Prevention, Dr Hall.pptx</sub>
 <!-- AUTO:END -->
