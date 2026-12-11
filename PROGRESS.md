@@ -4,8 +4,8 @@ Read this first at the start of every session.
 
 ## Where we are
 
-- **Last completed lecture:** `fmm4/endocrine-regulation-of-female-sexual-function` — FMM4/Physiology_export (1).zip › PHY#53 - Endocrine regulation of femal sexual function Fall 2026.pptx (batch 69 also did PHY#50 endocrine pancreas and PHY#52 male sexual function). 199 blocks done; ANATOMY, FMM1, FMM2, FMM3 complete; FMM4 22 of 24 (`fmm4/alcohol-metabolism` still pending: deferred after a safety stop in Batch 63).
-- **Next in queue:** `fmm4/thyroid-function` (Thyroid function.pptx, Physiology zip), then Pop Health (11 lectures, starting `pop-health/hall-health-care-providers`). OPP is complete. Revisit `fmm4/alcohol-metabolism` at the end.
+- **Last completed lecture:** `pop-health/hall-soc-reference` — POP HEALTH › Hall SOC Reference.pptx (batch 70 also did FMM4 Thyroid function and Pop Health Health Care Providers). 202 blocks done; ANATOMY, FMM1, FMM2, FMM3, OPP complete; FMM4 23 of 24 (`fmm4/alcohol-metabolism` still pending: deferred after a safety stop in Batch 63); Pop Health 2 of 11.
+- **Next in queue:** Pop Health `pop-health/foundations-of-population-health-and-osteopathic-perspective`, `pop-health/digital-health-data-and-population-analytics`, `pop-health/behavior-change` (files staged from the device to /mnt/user-data/uploads/Med School Powerpoints/POP HEALTH/; re-stage in a new session). Then the remaining 6 Pop Health lectures. Revisit `fmm4/alcohol-metabolism` at the end.
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08), 101 blocks (2026-12-09, after Batch 36) and 149 blocks (2026-12-10, after Batch 52); **next merge only when all 212 blocks are complete** (user's rule, 2026-12-10) or if the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** **do not merge `dev` → `main` until all 212 blocks are complete** (user's rule, set 2026-12-10 after the 149-block merge); then offer one final merge. Last merge: 149 blocks (2026-12-10, commit 4f87a77). Merge earlier only if the user asks. Push to `dev` only (branch deploys are free).
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
@@ -111,11 +111,12 @@ Read this first at the start of every session.
 - 2026-12-10 — Batch 67: FMM4 Pancreatic, biliary & intestinal secretions (F. Johnson: acinar vs duct, enzyme table, flow-rate composition, phases, CF, bile/enterohepatic table, crypt Cl⁻ secretion, Brunner, enterokinase, NaCl absorption small bowel/colon, diarrhea types table, ORS; SVG `cx-` duct + crypt cells), Digestion & absorption (carb/protein/lipid assimilation, carb malabsorption table, Hartnup/cystinuria, steatorrhea table, celiac, fat-soluble vitamin table, B₁₂ path, B₁₂ vs folate table, Ca²⁺/vitamin D, iron + hepcidin, iron studies table; SVG `nt-` enterocyte + sites), Liver functions (function table, ascites mechanism, hepatocyte transporters, zones table, stellate cells, bile formation, bile acid pharm, lab patterns, bilirubin pathway, hereditary hyperbilirubinemias, neonatal jaundice, OMM; SVG `bz-` bilirubin + jaundice). Flags: Paneth cells don’t secrete the buffering fluid; colipase/PLA₂ are zymogens; maltose isn’t a monosaccharide; AA vs peptide proportions reversed on slide; luminal transferrin route outdated, hepcidin acts on ferroportin; intestinal calbindin is D9k; portal triad has the portal vein; CYP450 detox is zone 3; bile 10:3:1 is salts:phospholipid:cholesterol.
 - 2026-12-10 — Batch 68: FMM4 Calcium-regulating hormones (F. Johnson: Ca/Pi pools, albumin/pH, excitability, hypo vs hyper table, CaSR, FHH, Mg²⁺, PTH actions, vitamin D/FGF23, PTH vs calcitriol vs calcitonin table, disorder lab table, calcitonin/MTC; SVG `kq-`), Pituitary gland (anatomy/sellar pearls, anterior vs posterior table, hormone families, hypothalamic factors, feedback localization table, GH/acromegaly, prolactin + hyperprolactinemia table, ADH disorders table, oxytocin/Ferguson; SVG `hq-` axes grid), Adrenal cortex (zones, steroidogenesis + CAH table, CBG, GR mechanism, cortisol effects table, 11β-HSD2, HPA/POMC/MC1R, Cushing localization table, Addison vs secondary table, aldosterone/SGK1, RAAS, renin-aldo patterns table, OMM; SVG `zq-` steroid pathway + CAH). Flags: hypercalcemia isn’t anti-arrhythmic; 25-OH-D usually low/normal in CKD; prolactin does have TRH stimulation and GH isn’t the only dual-control hormone; tropic vs trophic; glucocorticoids cause neutrophilia (not ↓ marrow release); PNMT = phenylethanolamine (not phentolamine); ovaries also make androgens; StAR vs desmolase rate-limiting reconciled.
 - 2026-12-10 — Batch 69: FMM4 Endocrine pancreas (F. Johnson: GLUT/SGLT table, renal threshold, islet table, insulin synthesis/C-peptide/clearance, β-cell secretion, incretins/DPP-4, diabetes drug table, receptor signaling, insulin vs glucagon table, K⁺, proglucagon processing, somatostatin/amylin, T1 vs T2 table, OMM; SVG `bc-` β cell), Male sexual function (R. Johnson: Leydig synthesis, SHBG, HPG axis, hypogonadism table, T vs DHT vs E2 table, 5α-reductase, lifespan changes, puberty, testis/sperm/duct anatomy, semen, erection/emission/ejaculation + pharm table, OMM; SVG `tq-`), Female sexual function (F. Johnson: hormone table, steroidogenesis, two-cell table, E vs P table, SERM/drug table, GnRH/kisspeptin/inhibins, nine-event table, cycle pearls, contraception, disorders table, OMM; SVG `mc-` cycle hormone curves). Flags: renal glucose threshold ~180–200; slide-36 liver glucose/glycogen slips; proglucagon = differential processing not splicing; octreotide caveat in insulinoma; slide-15 typo (DHT); GnRH neurons not mainly arcuate (kisspeptin); estradiol closes epiphyses; eunuchoidism ≠ delayed puberty; sperm survive up to ~5 d; HSD17B3 is testicular; inhibin selective for FSH; estrogen 'CV protection' WHI caveat.
+- 2026-12-10 — Batch 70: FMM4 Thyroid function (R. Johnson: anatomy/C cells/thyroglossal duct, synthesis steps + defects/drugs table, deiodinases, TBG/half-lives, TFT patterns table, nuclear receptor, systemic effects table hyper vs hypo, cardiac myocyte, disorders table, drug table, OMM; SVG `tf-` follicular cell). Pop Health Health Care Providers (Hall: FSMB 2024 workforce table, DOs, primary care 5 elements table, Starfield, teams, payment model table, DRG mechanism, EMR/APM burnout, NHE 2017, PCMH, scope of practice table, physician as agent; SVG `py-`). Systems of Care (Hall: hub-and-spoke, EMTALA table, four framework elements table, trauma levels, STEMI/stroke time targets, public health emergencies, equity, evidence table; SVG `sy-`). First Pop Health blocks; AI-people image slides skipped. Flags: TSH is from the anterior pituitary (slide 14); 'affinity' figures are half-lives (slide 23); adult cold/military thyroxine claim unsupported and thyroxine mislabeled T3 (slides 29–30); NHE data are 2017.
 
 ## Lecture inventory
 
 <!-- AUTO:START -->
-**Total lectures: 212** · Completed: 199 · Pending: 13
+**Total lectures: 212** · Completed: 202 · Pending: 10
 
 | Course | Lectures | Done |
 |---|---|---|
@@ -123,9 +124,9 @@ Read this first at the start of every session.
 | fmm1 | 35 | 35 |
 | fmm2 | 35 | 35 |
 | fmm3 | 32 | 32 |
-| fmm4 | 24 | 22 |
+| fmm4 | 24 | 23 |
 | opp | 23 | 23 |
-| pop-health | 11 | 0 |
+| pop-health | 11 | 2 |
 
 
 ### anatomy / back
@@ -547,7 +548,7 @@ Read this first at the start of every session.
   <sub>Physiology.zip › PHY#52 Endocrine regulation of male sexual function.pptx</sub>
 - [x] `fmm4/endocrine-regulation-of-female-sexual-function` — Endocrine regulation of female sexual function  
   <sub>Physiology.zip › PHY#53 - Endocrine regulation of femal sexual function Fall 2026.pptx</sub>
-- [ ] `fmm4/thyroid-function` — Thyroid function  
+- [x] `fmm4/thyroid-function` — Thyroid function  
   <sub>Physiology.zip › Thyroid function.pptx</sub>
 
 ### opp / articulatory-lymphatics
@@ -610,9 +611,9 @@ Read this first at the start of every session.
 
 ### pop-health / pop-health
 
-- [ ] `pop-health/hall-health-care-providers` — Hall Health Care Providers  
+- [x] `pop-health/hall-health-care-providers` — Hall Health Care Providers  
   <sub>Hall Health Care Providers - Reference.pptx</sub>
-- [ ] `pop-health/hall-soc-reference` — Hall SOC Reference  
+- [x] `pop-health/hall-soc-reference` — Hall SOC Reference  
   <sub>Hall SOC Reference.pptx</sub>
 - [ ] `pop-health/foundations-of-population-health-and-osteopathic-perspective` — Foundations of Population Health and Osteopathic Perspective  
   <sub>Lesson 2, Part 1_Foundations of Population Health and Osteopathic Perspective_Reference Version.pptx</sub>
