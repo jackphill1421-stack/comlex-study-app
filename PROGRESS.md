@@ -5,7 +5,7 @@ Read this first at the start of every session.
 ## Where we are
 
 - **Last completed lecture:** `fmm4/endocrine-regulation-of-female-sexual-function` — FMM4/Physiology_export (1).zip › PHY#53 - Endocrine regulation of femal sexual function Fall 2026.pptx (batch 69 also did PHY#50 endocrine pancreas and PHY#52 male sexual function). 199 blocks done; ANATOMY, FMM1, FMM2, FMM3 complete; FMM4 22 of 24 (`fmm4/alcohol-metabolism` still pending: deferred after a safety stop in Batch 63).
-- **Next in queue:** `fmm4/thyroid-function` (Thyroid function.pptx, Physiology zip); then OPP and Pop Health (check PROGRESS list for remaining slugs). Revisit `fmm4/alcohol-metabolism` at the end.
+- **Next in queue:** `fmm4/thyroid-function` (Thyroid function.pptx, Physiology zip), then Pop Health (11 lectures, starting `pop-health/hall-health-care-providers`). OPP is complete. Revisit `fmm4/alcohol-metabolism` at the end.
 - **Then:** FMM2–FMM4, OPP, Pop Health. Merged to `main` at 49 blocks (2026-12-08), 101 blocks (2026-12-09, after Batch 36) and 149 blocks (2026-12-10, after Batch 52); **next merge only when all 212 blocks are complete** (user's rule, 2026-12-10) or if the user asks. The image-cache fix and answer-choice shuffle are live on `main` as of the 101-block merge.
 - **Merging:** **do not merge `dev` → `main` until all 212 blocks are complete** (user's rule, set 2026-12-10 after the 149-block merge); then offer one final merge. Last merge: 149 blocks (2026-12-10, commit 4f87a77). Merge earlier only if the user asks. Push to `dev` only (branch deploys are free).
 - **Queue plan:** finish the Upper Limb group, interleaving OPP Foundations lectures, then move through the remaining courses. Reorder whenever the user asks.
