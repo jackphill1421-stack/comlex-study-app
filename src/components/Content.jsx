@@ -170,25 +170,51 @@ function Callout({ node, beyond }) {
   )
 }
 
+const FAILURE_TEXT = {
+  offline: "You're offline, and this slide hasn't been saved on this device yet. It will load once you're back online.",
+  signin:
+    'The site asked for a sign-in instead of sending the image. The study site is protected by Netlify team login, and that login has expired on this device. Open the site in your browser (Safari on iPhone), sign in to Netlify, then come back and tap Retry.',
+  missing: "This slide image isn't on the site. Use the report button so it can be fixed.",
+  unreachable: "Couldn't reach the site to load this slide. Check your connection and tap Retry.",
+}
+
 function SlideFigure({ node, block }) {
   const [zoom, setZoom] = useState(false)
-  const [missing, setMissing] = useState(false)
+  // null = loading/shown; otherwise why the image failed: 'offline' | 'signin' | 'missing' | 'unreachable'
+  const [failure, setFailure] = useState(null)
   const [retry, setRetry] = useState(0)
   const n = String(node.n).padStart(2, '0')
-  const src = `${import.meta.env.BASE_URL}slides/${block.id}/slide-${n}.webp`
+  const base = `${import.meta.env.BASE_URL}slides/${block.id}/slide-${n}.webp`
+  // A new query string on each retry forces a real network request (the service worker
+  // strips it again before caching, so the slide is stored under one key).
+  const src = retry ? `${base}?r=${retry}` : base
+  const missing = failure !== null
+
+  const diagnose = async () => {
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) return setFailure('offline')
+    try {
+      const res = await fetch(`${base}?probe=${Date.now()}`, { cache: 'no-store', credentials: 'include', redirect: 'manual' })
+      // A redirect (to a login page) shows up as an opaque redirect.
+      if (res.type === 'opaqueredirect') return setFailure('signin')
+      const type = res.headers.get('content-type') || ''
+      if (res.status === 401 || res.status === 403 || (res.ok && !type.startsWith('image/'))) return setFailure('signin')
+      if (res.status === 404) return setFailure('missing')
+      setFailure('unreachable')
+    } catch {
+      setFailure(navigator.onLine === false ? 'offline' : 'unreachable')
+    }
+  }
   const sourceName = block.source.split('/').pop()
 
   return (
     <figure className="overflow-hidden rounded-xl border border-slate-200 dark:border-slate-700">
       {missing ? (
         <div className="space-y-2 bg-slate-100 p-4 text-xs text-slate-500 dark:bg-slate-800">
-          <p>
-            Couldn't load this slide image. You may be offline, or the site may be unavailable.
-          </p>
+          <p>{FAILURE_TEXT[failure] || FAILURE_TEXT.unreachable}</p>
           <button
             onClick={() => {
               setRetry((r) => r + 1)
-              setMissing(false)
+              setFailure(null)
             }}
             className="rounded-lg border border-slate-300 px-3 py-1 font-semibold text-slate-700 dark:border-slate-600 dark:text-slate-200"
           >
@@ -197,7 +223,7 @@ function SlideFigure({ node, block }) {
         </div>
       ) : (
         <button onClick={() => setZoom(true)} className="block w-full bg-white" aria-label="Enlarge slide">
-          <img key={retry} src={src} alt={plain(node.caption)} loading="lazy" className="w-full" onError={() => setMissing(true)} />
+          <img key={retry} src={src} alt={plain(node.caption)} loading="lazy" className="w-full" onError={diagnose} />
         </button>
       )}
       <figcaption className="space-y-1.5 bg-slate-50 p-3 text-sm dark:bg-slate-800/60">
