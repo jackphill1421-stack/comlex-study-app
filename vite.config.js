@@ -39,6 +39,12 @@ export default defineConfig({
               expiration: { maxEntries: 4000, maxAgeSeconds: 60 * 60 * 24 * 365 },
               plugins: [
                 {
+                  // Retry adds ?r=N to force a fresh request; store every copy under the plain URL.
+                  cacheKeyWillBeUsed: async ({ request }) => {
+                    const url = new URL(request.url)
+                    url.search = ''
+                    return url.href
+                  },
                   cacheWillUpdate: async ({ response }) =>
                     response && response.ok && (response.headers.get('content-type') || '').startsWith('image/')
                       ? response

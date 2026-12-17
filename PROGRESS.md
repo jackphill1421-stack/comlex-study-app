@@ -638,3 +638,5 @@ Read this first at the start of every session.
 - [x] `pop-health/injury-and-violence-prevention` — Injury and Violence Prevention  
   <sub>Week 3, Module 4, Injury and Violence Prevention, Dr Hall.pptx</sub>
 <!-- AUTO:END -->
+
+- 2026-12-16 — Slide images: Retry now forces a real refetch (`?r=N`, stripped from the service-worker cache key), and a failed image is diagnosed (offline / Netlify sign-in required / 404 / unreachable) with a matching message. Cause of the user's blank slides on 2026-12-16: the whole site sits behind Netlify team login (SSO, all deploys); the installed iPhone app had a cached app shell but no valid login, so every not-yet-cached slide got a 401.
