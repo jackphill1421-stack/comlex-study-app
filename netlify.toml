@@ -1,6 +1,9 @@
 [build]
   command = "npm run build"
   publish = "dist"
+  # The app moved to GitHub Pages (2026-12-16). Skip every Netlify build so pushes
+  # don't spend deploy credits; the last Netlify deploy stays up unchanged.
+  ignore = "exit 0"
 
 [build.environment]
   NODE_VERSION = "20"
